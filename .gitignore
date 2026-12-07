@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+chroma_db/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
