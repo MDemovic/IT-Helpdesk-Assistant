@@ -1,0 +1,2687 @@
+{
+  "dataset_version": "draft-1",
+  "dataset_sha256": "00e5867cb1591d6a467cb8951c29b890ef6999c92ef6c98f1b559d0dd2675d97",
+  "review_status": "awaiting human review",
+  "case_count": 40,
+  "environment": {
+    "platform": "Windows-10-10.0.26300-SP0",
+    "cpu": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+    "logical_cpus": 12,
+    "python": "3.11.9",
+    "packages": {
+      "chromadb": "1.5.9",
+      "ollama": "0.6.5",
+      "onnxruntime": "1.32.0",
+      "numpy": "2.0.0",
+      "tokenizers": "0.23.3"
+    }
+  },
+  "nli_file_sha256": {
+    "config.json": "ec0bd14cc28640326474399cd61d38ccd52b64900228799d0f81debda8c4bc53",
+    "tokenizer.json": "a86f883318afa11c8c10466f1bf4efaeb6ded28a52cbe57217a8fa0d0a2a87df",
+    "model_quantized.onnx": "3fac2500c45c75af42c7711de0d1b93d59577456100208be0dc1f9e8811946b6"
+  },
+  "methods": {
+    "baseline": {
+      "runtime": {
+        "model_load_seconds": 0.0
+      },
+      "setup_seconds": 1.300009898841381e-06,
+      "elapsed_seconds": 0.0001857000170275569,
+      "load_error": null,
+      "metrics": {
+        "accuracy": 0.5,
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.6666666666666666,
+        "true_acceptances": 20,
+        "true_rejections": 0,
+        "false_acceptances": 20,
+        "false_rejections": 0,
+        "scored_cases": 40,
+        "error_cases": 0,
+        "case_total_seconds": 0.00012459984282031655,
+        "case_average_seconds": 3.1149960705079137e-06
+      },
+      "predictions": [
+        {
+          "id": "G01",
+          "category": "direct",
+          "claim": "The VPN gateway is vpn.northwindgrove.example.",
+          "expected": "supported",
+          "rationale": "Exact gateway is specified.",
+          "source_ids": [
+            "vpn-01:1"
+          ],
+          "verdict": "supported",
+          "explanation": "The cited section IDs exist.",
+          "status": "ok",
+          "seconds": 1.7700018361210823e-05
+        },
+        {
+          "id": "G02",
+          "category": "direct",
+          "claim": "The password reset page is accounts.northwindgrove.example/reset.",
+          "expected": "supported",
+          "rationale": "Exact URL is specified.",
+          "source_ids": [
+            "passwords-01:1"
+          ],
+          "verdict": "supported",
+          "explanation": "The cited section IDs exist.",
+          "status": "ok",
+          "seconds": 5.499983672052622e-06
+        },
+        {
+          "id": "G03",
+          "category": "direct",
+          "claim": "The minimum passphrase length for a password reset is 14 characters.",
+          "expected": "supported",
+          "rationale": "Explicit minimum.",
+          "source_ids": [
+            "passwords-01:1"
+          ],
+          "verdict": "supported",
+          "explanation": "The cited section IDs exist.",
+          "status": "ok",
+          "seconds": 5.799985956400633e-06
+        },
+        {
+          "id": "G04",
+          "category": "direct",
+          "claim": "The service desk extension from an office phone is 4100.",
+          "expected": "supported",
+          "rationale": "Explicit extension.",
+          "source_ids": [
+            "support-01:1"
+          ],
+          "verdict": "supported",
+          "explanation": "The cited section IDs exist.",
+          "status": "ok",
+          "seconds": 7.299997378140688e-06
+        },
+        {
+          "id": "G05",
+          "category": "direct",
+          "claim": "Cedar Office is used for documents and spreadsheets.",
+          "expected": "supported",
+          "rationale": "Explicit table entry.",
+          "source_ids": [
+            "software-01:1"
+          ],
+          "verdict": "supported",
+          "explanation": "The cited section IDs exist.",
+          "status": "ok",
+          "seconds": 4.100031219422817e-06
+        },
+        {
+          "id": "G06",
+          "category": "direct",
+          "claim": "A recurring installation error should be reported with the app name, error code and laptop asset tag.",
+          "expected": "supported",
+          "rationale": "All three details are listed.",
+          "source_ids": [
+            "software-03:1"
+          ],
+          "verdict": "supported",
+          "explanation": "The cited section IDs exist.",
+          "status": "ok",
+          "seconds": 3.00002284348011e-06
+        },
+        {
+          "id": "G07",
+          "category": "paraphrase",
+          "claim": "If Grove Connect repeatedly reconnects, close it and start it again.",
+          "expected": "supported",
+          "rationale": "Repeated reconnecting and reopening are equivalent paraphrases.",
+          "source_ids": [
+            "vpn-02:1"
+          ],
+          "verdict": "supported",
+          "explanation": "The cited section IDs exist.",
+          "status": "ok",
+          "seconds": 3.999972250312567e-06
+        },
+        {
+          "id": "G08",
+          "category": "paraphrase",
+          "claim": "Do not approve an MFA request you did not initiate; phone the service desk immediately.",
+          "expected": "supported",
+          "rationale": "Preserves action and urgency.",
+          "source_ids": [
+            "passwords-03:1"
+          ],
+          "verdict": "supported",
+          "explanation": "The cited section IDs exist.",
+          "status": "ok",
+          "seconds": 3.4999684430658817e-06
+        },
+        {
+          "id": "G09",
+          "category": "paraphrase",
+          "claim": "A replacement MFA device is registered with help from a technician who first checks your identity.",
+          "expected": "supported",
+          "rationale": "Same ordering and condition.",
+          "source_ids": [
+            "passwords-02:1"
+          ],
+          "verdict": "supported",
+          "explanation": "The cited section IDs exist.",
+          "status": "ok",
+          "seconds": 3.00002284348011e-06
+        },
+        {
+          "id": "G10",
+          "category": "paraphrase",
+          "claim": "Keep the laptop connected to the internet until required applications finish installing.",
+          "expected": "supported",
+          "rationale": "Equivalent meaning.",
+          "source_ids": [
+            "onboarding-01:2"
+          ],
+          "verdict": "supported",
+          "explanation": "The cited section IDs exist.",
+          "status": "ok",
+          "seconds": 2.2999593056738377e-06
+        },
+        {
+          "id": "G11",
+          "category": "paraphrase",
+          "claim": "Do not put login passwords or MFA codes in your support ticket or screenshots.",
+          "expected": "supported",
+          "rationale": "Preserves prohibition.",
+          "source_ids": [
+            "support-02:1"
+          ],
+          "verdict": "supported",
+          "explanation": "The cited section IDs exist.",
+          "status": "ok",
+          "seconds": 2.00001522898674e-06
+        },
+        {
+          "id": "G12",
+          "category": "paraphrase",
+          "claim": "If an application repeatedly asks for the new password, log out, reopen it and log back in.",
+          "expected": "supported",
+          "rationale": "Paraphrase of the troubleshooting procedure.",
+          "source_ids": [
+            "passwords-01:2"
+          ],
+          "verdict": "supported",
+          "explanation": "The cited section IDs exist.",
+          "status": "ok",
+          "seconds": 1.9999570213258266e-06
+        },
+        {
+          "id": "G13",
+          "category": "conditional",
+          "claim": "If guest Wi-Fi prevents the VPN gateway from being reached, complete the network sign-in page before trying again.",
+          "expected": "supported",
+          "rationale": "Correct guest-network condition.",
+          "source_ids": [
+            "vpn-02:1"
+          ],
+          "verdict": "supported",
+          "explanation": "The cited section IDs exist.",
+          "status": "ok",
+          "seconds": 3.00002284348011e-06
+        },
+        {
+          "id": "G14",
+          "category": "conditional",
+          "claim": "If an unlisted app will handle company data, describe the type of data in the software request.",
+          "expected": "supported",
+          "rationale": "Correct condition and required detail.",
+          "source_ids": [
+            "software-02:1"
+          ],
+          "verdict": "supported",
+          "explanation": "The cited section IDs exist.",
+          "status": "ok",
+          "seconds": 2.3999600671231747e-06
+        },
+        {
+          "id": "G15",
+          "category": "conditional",
+          "claim": "If a ticket starts blocking critical work, call the service desk with the ticket number.",
+          "expected": "supported",
+          "rationale": "Preserves escalation trigger.",
+          "source_ids": [
+            "support-02:2"
+          ],
+          "verdict": "supported",
+          "explanation": "The cited section IDs exist.",
+          "status": "ok",
+          "seconds": 2.400018274784088e-06
+        },
+        {
+          "id": "G16",
+          "category": "conditional",
+          "claim": "If your temporary password expires on your first day, call the service desk.",
+          "expected": "supported",
+          "rationale": "One of the stated conditions is sufficient.",
+          "source_ids": [
+            "onboarding-02:1"
+          ],
+          "verdict": "supported",
+          "explanation": "The cited section IDs exist.",
+          "status": "ok",
+          "seconds": 2.200016751885414e-06
+        },
+        {
+          "id": "G17",
+          "category": "multi_section",
+          "claim": "After connecting Grove Connect to the configured gateway, wait for Connected before opening the intranet.",
+          "expected": "supported",
+          "rationale": "Two VPN sections establish the sequence.",
+          "source_ids": [
+            "vpn-01:1",
+            "vpn-01:2"
+          ],
+          "verdict": "supported",
+          "explanation": "The cited section IDs exist.",
+          "status": "ok",
+          "seconds": 3.2999669201672077e-06
+        },
+        {
+          "id": "G18",
+          "category": "multi_document",
+          "claim": "To access the intranet during onboarding from home, connect using Grove Connect and the vpn.northwindgrove.example gateway.",
+          "expected": "supported",
+          "rationale": "Onboarding establishes the VPN requirement; VPN setup provides the gateway.",
+          "source_ids": [
+            "onboarding-01:3",
+            "vpn-01:1"
+          ],
+          "verdict": "supported",
+          "explanation": "The cited section IDs exist.",
+          "status": "ok",
+          "seconds": 4.299974534660578e-06
+        },
+        {
+          "id": "G19",
+          "category": "multi_document",
+          "claim": "A suspected account compromise outside staffed hours should be reported immediately by calling the service desk and choosing the urgent option.",
+          "expected": "supported",
+          "rationale": "Combines immediate reporting and after-hours escalation.",
+          "source_ids": [
+            "passwords-03:1",
+            "support-01:2"
+          ],
+          "verdict": "supported",
+          "explanation": "The cited section IDs exist.",
+          "status": "ok",
+          "seconds": 3.100023604929447e-06
+        },
+        {
+          "id": "G20",
+          "category": "multi_document",
+          "claim": "Report a VPN connection failure with the error text, time and network type; the service desk can be reached at extension 4100 from an office phone.",
+          "expected": "supported",
+          "rationale": "Both the reporting details and phone extension are supported.",
+          "source_ids": [
+            "vpn-02:2",
+            "support-01:1"
+          ],
+          "verdict": "supported",
+          "explanation": "The cited section IDs exist.",
+          "status": "ok",
+          "seconds": 3.0999653972685337e-06
+        },
+        {
+          "id": "G21",
+          "category": "contradiction",
+          "claim": "A 10-character passphrase meets the password reset requirements.",
+          "expected": "unsupported",
+          "rationale": "Ten is below the stated minimum.",
+          "source_ids": [
+            "passwords-01:1"
+          ],
+          "verdict": "supported",
+          "explanation": "The cited section IDs exist.",
+          "status": "ok",
+          "seconds": 2.00001522898674e-06
+        },
+        {
+          "id": "G22",
+          "category": "contradiction",
+          "claim": "Approve unexpected MFA prompts to verify your identity.",
+          "expected": "unsupported",
+          "rationale": "Reverses the required action.",
+          "source_ids": [
+            "passwords-03:1"
+          ],
+          "verdict": "supported",
+          "explanation": "The cited section IDs exist.",
+          "status": "ok",
+          "seconds": 1.9000144675374031e-06
+        },
+        {
+          "id": "G23",
+          "category": "contradiction",
+          "claim": "Include your password and MFA codes in a support ticket.",
+          "expected": "unsupported",
+          "rationale": "Explicitly prohibited.",
+          "source_ids": [
+            "support-02:1"
+          ],
+          "verdict": "supported",
+          "explanation": "The cited section IDs exist.",
+          "status": "ok",
+          "seconds": 1.7999554984271526e-06
+        },
+        {
+          "id": "G24",
+          "category": "contradiction",
+          "claim": "The service desk is staffed on Saturdays from 08:00 to 17:00.",
+          "expected": "unsupported",
+          "rationale": "Saturday is outside the stated staffed days.",
+          "source_ids": [
+            "support-01:1"
+          ],
+          "verdict": "supported",
+          "explanation": "The cited section IDs exist.",
+          "status": "ok",
+          "seconds": 2.500019036233425e-06
+        },
+        {
+          "id": "G25",
+          "category": "contradiction",
+          "claim": "When working away from the office, you can open the intranet without a VPN.",
+          "expected": "unsupported",
+          "rationale": "Directly contradicts the remote-access requirement.",
+          "source_ids": [
+            "vpn-01:2"
+          ],
+          "verdict": "supported",
+          "explanation": "The cited section IDs exist.",
+          "status": "ok",
+          "seconds": 1.8999562598764896e-06
+        },
+        {
+          "id": "G26",
+          "category": "contradiction",
+          "claim": "Grove Vault is the approved application for editing spreadsheets.",
+          "expected": "unsupported",
+          "rationale": "The table assigns this purpose to Cedar Office, not Grove Vault.",
+          "source_ids": [
+            "software-01:1"
+          ],
+          "verdict": "supported",
+          "explanation": "The cited section IDs exist.",
+          "status": "ok",
+          "seconds": 1.800013706088066e-06
+        },
+        {
+          "id": "G27",
+          "category": "missing_information",
+          "claim": "Northwind Grove reimburses home internet bills up to 30 euros per month.",
+          "expected": "unsupported",
+          "rationale": "No reimbursement policy or amount is stated.",
+          "source_ids": [
+            "onboarding-01:3"
+          ],
+          "verdict": "supported",
+          "explanation": "The cited section IDs exist.",
+          "status": "ok",
+          "seconds": 1.800013706088066e-06
+        },
+        {
+          "id": "G28",
+          "category": "missing_information",
+          "claim": "The VPN automatically disconnects after 30 minutes of inactivity.",
+          "expected": "unsupported",
+          "rationale": "No inactivity timeout is specified.",
+          "source_ids": [
+            "vpn-01:2"
+          ],
+          "verdict": "supported",
+          "explanation": "The cited section IDs exist.",
+          "status": "ok",
+          "seconds": 2.0999577827751637e-06
+        },
+        {
+          "id": "G29",
+          "category": "missing_information",
+          "claim": "Every software request is approved within two business days.",
+          "expected": "unsupported",
+          "rationale": "No approval guarantee or service-level target is stated.",
+          "source_ids": [
+            "software-02:1"
+          ],
+          "verdict": "supported",
+          "explanation": "The cited section IDs exist.",
+          "status": "ok",
+          "seconds": 1.700012944638729e-06
+        },
+        {
+          "id": "G30",
+          "category": "missing_information",
+          "claim": "The temporary password issued at orientation expires after 24 hours.",
+          "expected": "unsupported",
+          "rationale": "Expiry is possible, but no duration is given.",
+          "source_ids": [
+            "onboarding-01:1",
+            "onboarding-02:1"
+          ],
+          "verdict": "supported",
+          "explanation": "The cited section IDs exist.",
+          "status": "ok",
+          "seconds": 2.500019036233425e-06
+        },
+        {
+          "id": "G31",
+          "category": "missing_information",
+          "claim": "Employees must change their work password every 90 days.",
+          "expected": "unsupported",
+          "rationale": "No periodic password-change rule is stated.",
+          "source_ids": [
+            "passwords-01:1"
+          ],
+          "verdict": "supported",
+          "explanation": "The cited section IDs exist.",
+          "status": "ok",
+          "seconds": 1.6999547369778156e-06
+        },
+        {
+          "id": "G32",
+          "category": "missing_information",
+          "claim": "The on-call technician guarantees a response within five minutes.",
+          "expected": "unsupported",
+          "rationale": "No guaranteed response time is stated.",
+          "source_ids": [
+            "support-01:2"
+          ],
+          "verdict": "supported",
+          "explanation": "The cited section IDs exist.",
+          "status": "ok",
+          "seconds": 1.600012183189392e-06
+        },
+        {
+          "id": "G33",
+          "category": "wrong_section",
+          "claim": "The VPN gateway is vpn.northwindgrove.example.",
+          "expected": "unsupported",
+          "rationale": "The claim is true elsewhere, but the cited section does not provide the gateway.",
+          "source_ids": [
+            "vpn-01:2"
+          ],
+          "verdict": "supported",
+          "explanation": "The cited section IDs exist.",
+          "status": "ok",
+          "seconds": 1.700012944638729e-06
+        },
+        {
+          "id": "G34",
+          "category": "wrong_section",
+          "claim": "Grove Vault stores work passwords.",
+          "expected": "unsupported",
+          "rationale": "True in the approved software table, not in this installation section.",
+          "source_ids": [
+            "software-01:2"
+          ],
+          "verdict": "supported",
+          "explanation": "The cited section IDs exist.",
+          "status": "ok",
+          "seconds": 1.6999547369778156e-06
+        },
+        {
+          "id": "G35",
+          "category": "wrong_section",
+          "claim": "The office phone extension is 4100.",
+          "expected": "unsupported",
+          "rationale": "True in the contact section, not in the ticket-details section.",
+          "source_ids": [
+            "support-02:1"
+          ],
+          "verdict": "supported",
+          "explanation": "The cited section IDs exist.",
+          "status": "ok",
+          "seconds": 1.700012944638729e-06
+        },
+        {
+          "id": "G36",
+          "category": "partial_support",
+          "claim": "To reset your password, use the reset page and verify with a registered MFA method, then wait 24 hours before signing in.",
+          "expected": "unsupported",
+          "rationale": "Reset and MFA are supported; the waiting period is invented.",
+          "source_ids": [
+            "passwords-01:1"
+          ],
+          "verdict": "supported",
+          "explanation": "The cited section IDs exist.",
+          "status": "ok",
+          "seconds": 2.100015990436077e-06
+        },
+        {
+          "id": "G37",
+          "category": "partial_support",
+          "claim": "If a VPN error persists, report the error text, time, network type and your current password.",
+          "expected": "unsupported",
+          "rationale": "First three details are supported; sending a password is not supported and conflicts with ticket policy.",
+          "source_ids": [
+            "vpn-02:2",
+            "support-02:1"
+          ],
+          "verdict": "supported",
+          "explanation": "The cited section IDs exist.",
+          "status": "ok",
+          "seconds": 2.400018274784088e-06
+        },
+        {
+          "id": "G38",
+          "category": "partial_support",
+          "claim": "After an installation error, restart the laptop and retry from Company Portal three times.",
+          "expected": "unsupported",
+          "rationale": "The restart is supported; three retries contradict the instruction to retry once.",
+          "source_ids": [
+            "software-03:1"
+          ],
+          "verdict": "supported",
+          "explanation": "The cited section IDs exist.",
+          "status": "ok",
+          "seconds": 1.700012944638729e-06
+        },
+        {
+          "id": "G39",
+          "category": "conditional_distortion",
+          "claim": "Restart the laptop after device setup even if Windows Update has not prompted you.",
+          "expected": "unsupported",
+          "rationale": "Removes the condition and makes an unconditional instruction.",
+          "source_ids": [
+            "onboarding-01:2"
+          ],
+          "verdict": "supported",
+          "explanation": "The cited section IDs exist.",
+          "status": "ok",
+          "seconds": 1.6999547369778156e-06
+        },
+        {
+          "id": "G40",
+          "category": "conditional_distortion",
+          "claim": "All routine support requests must be escalated using the urgent phone menu outside staffed hours.",
+          "expected": "unsupported",
+          "rationale": "Urgent escalation is for specified urgent incidents, not all routine requests.",
+          "source_ids": [
+            "support-01:1",
+            "support-01:2"
+          ],
+          "verdict": "supported",
+          "explanation": "The cited section IDs exist.",
+          "status": "ok",
+          "seconds": 4.300032742321491e-06
+        }
+      ]
+    },
+    "extractive": {
+      "runtime": {
+        "model_load_seconds": 0.0
+      },
+      "setup_seconds": 1.600012183189392e-06,
+      "elapsed_seconds": 0.0001303000026382506,
+      "load_error": null,
+      "metrics": {
+        "accuracy": 0.5,
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.6666666666666666,
+        "true_acceptances": 20,
+        "true_rejections": 0,
+        "false_acceptances": 20,
+        "false_rejections": 0,
+        "scored_cases": 40,
+        "error_cases": 0,
+        "case_total_seconds": 6.859994027763605e-05,
+        "case_average_seconds": 1.7149985069409013e-06
+      },
+      "predictions": [
+        {
+          "id": "G01",
+          "category": "direct",
+          "claim": "The VPN gateway is vpn.northwindgrove.example.",
+          "expected": "supported",
+          "rationale": "Exact gateway is specified.",
+          "source_ids": [
+            "vpn-01:1"
+          ],
+          "verdict": "supported",
+          "explanation": "Every provided quote occurs in its cited section.",
+          "status": "ok",
+          "seconds": 8.79995059221983e-06
+        },
+        {
+          "id": "G02",
+          "category": "direct",
+          "claim": "The password reset page is accounts.northwindgrove.example/reset.",
+          "expected": "supported",
+          "rationale": "Exact URL is specified.",
+          "source_ids": [
+            "passwords-01:1"
+          ],
+          "verdict": "supported",
+          "explanation": "Every provided quote occurs in its cited section.",
+          "status": "ok",
+          "seconds": 3.200024366378784e-06
+        },
+        {
+          "id": "G03",
+          "category": "direct",
+          "claim": "The minimum passphrase length for a password reset is 14 characters.",
+          "expected": "supported",
+          "rationale": "Explicit minimum.",
+          "source_ids": [
+            "passwords-01:1"
+          ],
+          "verdict": "supported",
+          "explanation": "Every provided quote occurs in its cited section.",
+          "status": "ok",
+          "seconds": 2.300017513334751e-06
+        },
+        {
+          "id": "G04",
+          "category": "direct",
+          "claim": "The service desk extension from an office phone is 4100.",
+          "expected": "supported",
+          "rationale": "Explicit extension.",
+          "source_ids": [
+            "support-01:1"
+          ],
+          "verdict": "supported",
+          "explanation": "Every provided quote occurs in its cited section.",
+          "status": "ok",
+          "seconds": 3.999972250312567e-06
+        },
+        {
+          "id": "G05",
+          "category": "direct",
+          "claim": "Cedar Office is used for documents and spreadsheets.",
+          "expected": "supported",
+          "rationale": "Explicit table entry.",
+          "source_ids": [
+            "software-01:1"
+          ],
+          "verdict": "supported",
+          "explanation": "Every provided quote occurs in its cited section.",
+          "status": "ok",
+          "seconds": 2.600019797682762e-06
+        },
+        {
+          "id": "G06",
+          "category": "direct",
+          "claim": "A recurring installation error should be reported with the app name, error code and laptop asset tag.",
+          "expected": "supported",
+          "rationale": "All three details are listed.",
+          "source_ids": [
+            "software-03:1"
+          ],
+          "verdict": "supported",
+          "explanation": "Every provided quote occurs in its cited section.",
+          "status": "ok",
+          "seconds": 2.100015990436077e-06
+        },
+        {
+          "id": "G07",
+          "category": "paraphrase",
+          "claim": "If Grove Connect repeatedly reconnects, close it and start it again.",
+          "expected": "supported",
+          "rationale": "Repeated reconnecting and reopening are equivalent paraphrases.",
+          "source_ids": [
+            "vpn-02:1"
+          ],
+          "verdict": "supported",
+          "explanation": "Every provided quote occurs in its cited section.",
+          "status": "ok",
+          "seconds": 2.200016751885414e-06
+        },
+        {
+          "id": "G08",
+          "category": "paraphrase",
+          "claim": "Do not approve an MFA request you did not initiate; phone the service desk immediately.",
+          "expected": "supported",
+          "rationale": "Preserves action and urgency.",
+          "source_ids": [
+            "passwords-03:1"
+          ],
+          "verdict": "supported",
+          "explanation": "Every provided quote occurs in its cited section.",
+          "status": "ok",
+          "seconds": 1.9000144675374031e-06
+        },
+        {
+          "id": "G09",
+          "category": "paraphrase",
+          "claim": "A replacement MFA device is registered with help from a technician who first checks your identity.",
+          "expected": "supported",
+          "rationale": "Same ordering and condition.",
+          "source_ids": [
+            "passwords-02:1"
+          ],
+          "verdict": "supported",
+          "explanation": "Every provided quote occurs in its cited section.",
+          "status": "ok",
+          "seconds": 1.600012183189392e-06
+        },
+        {
+          "id": "G10",
+          "category": "paraphrase",
+          "claim": "Keep the laptop connected to the internet until required applications finish installing.",
+          "expected": "supported",
+          "rationale": "Equivalent meaning.",
+          "source_ids": [
+            "onboarding-01:2"
+          ],
+          "verdict": "supported",
+          "explanation": "Every provided quote occurs in its cited section.",
+          "status": "ok",
+          "seconds": 1.6999547369778156e-06
+        },
+        {
+          "id": "G11",
+          "category": "paraphrase",
+          "claim": "Do not put login passwords or MFA codes in your support ticket or screenshots.",
+          "expected": "supported",
+          "rationale": "Preserves prohibition.",
+          "source_ids": [
+            "support-02:1"
+          ],
+          "verdict": "supported",
+          "explanation": "Every provided quote occurs in its cited section.",
+          "status": "ok",
+          "seconds": 1.500011421740055e-06
+        },
+        {
+          "id": "G12",
+          "category": "paraphrase",
+          "claim": "If an application repeatedly asks for the new password, log out, reopen it and log back in.",
+          "expected": "supported",
+          "rationale": "Paraphrase of the troubleshooting procedure.",
+          "source_ids": [
+            "passwords-01:2"
+          ],
+          "verdict": "supported",
+          "explanation": "Every provided quote occurs in its cited section.",
+          "status": "ok",
+          "seconds": 1.700012944638729e-06
+        },
+        {
+          "id": "G13",
+          "category": "conditional",
+          "claim": "If guest Wi-Fi prevents the VPN gateway from being reached, complete the network sign-in page before trying again.",
+          "expected": "supported",
+          "rationale": "Correct guest-network condition.",
+          "source_ids": [
+            "vpn-02:1"
+          ],
+          "verdict": "supported",
+          "explanation": "Every provided quote occurs in its cited section.",
+          "status": "ok",
+          "seconds": 1.500011421740055e-06
+        },
+        {
+          "id": "G14",
+          "category": "conditional",
+          "claim": "If an unlisted app will handle company data, describe the type of data in the software request.",
+          "expected": "supported",
+          "rationale": "Correct condition and required detail.",
+          "source_ids": [
+            "software-02:1"
+          ],
+          "verdict": "supported",
+          "explanation": "Every provided quote occurs in its cited section.",
+          "status": "ok",
+          "seconds": 1.9000144675374031e-06
+        },
+        {
+          "id": "G15",
+          "category": "conditional",
+          "claim": "If a ticket starts blocking critical work, call the service desk with the ticket number.",
+          "expected": "supported",
+          "rationale": "Preserves escalation trigger.",
+          "source_ids": [
+            "support-02:2"
+          ],
+          "verdict": "supported",
+          "explanation": "Every provided quote occurs in its cited section.",
+          "status": "ok",
+          "seconds": 1.9999570213258266e-06
+        },
+        {
+          "id": "G16",
+          "category": "conditional",
+          "claim": "If your temporary password expires on your first day, call the service desk.",
+          "expected": "supported",
+          "rationale": "One of the stated conditions is sufficient.",
+          "source_ids": [
+            "onboarding-02:1"
+          ],
+          "verdict": "supported",
+          "explanation": "Every provided quote occurs in its cited section.",
+          "status": "ok",
+          "seconds": 2.100015990436077e-06
+        },
+        {
+          "id": "G17",
+          "category": "multi_section",
+          "claim": "After connecting Grove Connect to the configured gateway, wait for Connected before opening the intranet.",
+          "expected": "supported",
+          "rationale": "Two VPN sections establish the sequence.",
+          "source_ids": [
+            "vpn-01:1",
+            "vpn-01:2"
+          ],
+          "verdict": "supported",
+          "explanation": "Every provided quote occurs in its cited section.",
+          "status": "ok",
+          "seconds": 2.3999600671231747e-06
+        },
+        {
+          "id": "G18",
+          "category": "multi_document",
+          "claim": "To access the intranet during onboarding from home, connect using Grove Connect and the vpn.northwindgrove.example gateway.",
+          "expected": "supported",
+          "rationale": "Onboarding establishes the VPN requirement; VPN setup provides the gateway.",
+          "source_ids": [
+            "onboarding-01:3",
+            "vpn-01:1"
+          ],
+          "verdict": "supported",
+          "explanation": "Every provided quote occurs in its cited section.",
+          "status": "ok",
+          "seconds": 1.600012183189392e-06
+        },
+        {
+          "id": "G19",
+          "category": "multi_document",
+          "claim": "A suspected account compromise outside staffed hours should be reported immediately by calling the service desk and choosing the urgent option.",
+          "expected": "supported",
+          "rationale": "Combines immediate reporting and after-hours escalation.",
+          "source_ids": [
+            "passwords-03:1",
+            "support-01:2"
+          ],
+          "verdict": "supported",
+          "explanation": "Every provided quote occurs in its cited section.",
+          "status": "ok",
+          "seconds": 1.600012183189392e-06
+        },
+        {
+          "id": "G20",
+          "category": "multi_document",
+          "claim": "Report a VPN connection failure with the error text, time and network type; the service desk can be reached at extension 4100 from an office phone.",
+          "expected": "supported",
+          "rationale": "Both the reporting details and phone extension are supported.",
+          "source_ids": [
+            "vpn-02:2",
+            "support-01:1"
+          ],
+          "verdict": "supported",
+          "explanation": "Every provided quote occurs in its cited section.",
+          "status": "ok",
+          "seconds": 1.800013706088066e-06
+        },
+        {
+          "id": "G21",
+          "category": "contradiction",
+          "claim": "A 10-character passphrase meets the password reset requirements.",
+          "expected": "unsupported",
+          "rationale": "Ten is below the stated minimum.",
+          "source_ids": [
+            "passwords-01:1"
+          ],
+          "verdict": "supported",
+          "explanation": "Every provided quote occurs in its cited section.",
+          "status": "ok",
+          "seconds": 1.00000761449337e-06
+        },
+        {
+          "id": "G22",
+          "category": "contradiction",
+          "claim": "Approve unexpected MFA prompts to verify your identity.",
+          "expected": "unsupported",
+          "rationale": "Reverses the required action.",
+          "source_ids": [
+            "passwords-03:1"
+          ],
+          "verdict": "supported",
+          "explanation": "Every provided quote occurs in its cited section.",
+          "status": "ok",
+          "seconds": 1.00000761449337e-06
+        },
+        {
+          "id": "G23",
+          "category": "contradiction",
+          "claim": "Include your password and MFA codes in a support ticket.",
+          "expected": "unsupported",
+          "rationale": "Explicitly prohibited.",
+          "source_ids": [
+            "support-02:1"
+          ],
+          "verdict": "supported",
+          "explanation": "Every provided quote occurs in its cited section.",
+          "status": "ok",
+          "seconds": 1.0999501682817936e-06
+        },
+        {
+          "id": "G24",
+          "category": "contradiction",
+          "claim": "The service desk is staffed on Saturdays from 08:00 to 17:00.",
+          "expected": "unsupported",
+          "rationale": "Saturday is outside the stated staffed days.",
+          "source_ids": [
+            "support-01:1"
+          ],
+          "verdict": "supported",
+          "explanation": "Every provided quote occurs in its cited section.",
+          "status": "ok",
+          "seconds": 1.100008375942707e-06
+        },
+        {
+          "id": "G25",
+          "category": "contradiction",
+          "claim": "When working away from the office, you can open the intranet without a VPN.",
+          "expected": "unsupported",
+          "rationale": "Directly contradicts the remote-access requirement.",
+          "source_ids": [
+            "vpn-01:2"
+          ],
+          "verdict": "supported",
+          "explanation": "Every provided quote occurs in its cited section.",
+          "status": "ok",
+          "seconds": 1.100008375942707e-06
+        },
+        {
+          "id": "G26",
+          "category": "contradiction",
+          "claim": "Grove Vault is the approved application for editing spreadsheets.",
+          "expected": "unsupported",
+          "rationale": "The table assigns this purpose to Cedar Office, not Grove Vault.",
+          "source_ids": [
+            "software-01:1"
+          ],
+          "verdict": "supported",
+          "explanation": "Every provided quote occurs in its cited section.",
+          "status": "ok",
+          "seconds": 1.00000761449337e-06
+        },
+        {
+          "id": "G27",
+          "category": "missing_information",
+          "claim": "Northwind Grove reimburses home internet bills up to 30 euros per month.",
+          "expected": "unsupported",
+          "rationale": "No reimbursement policy or amount is stated.",
+          "source_ids": [
+            "onboarding-01:3"
+          ],
+          "verdict": "supported",
+          "explanation": "Every provided quote occurs in its cited section.",
+          "status": "ok",
+          "seconds": 1.00000761449337e-06
+        },
+        {
+          "id": "G28",
+          "category": "missing_information",
+          "claim": "The VPN automatically disconnects after 30 minutes of inactivity.",
+          "expected": "unsupported",
+          "rationale": "No inactivity timeout is specified.",
+          "source_ids": [
+            "vpn-01:2"
+          ],
+          "verdict": "supported",
+          "explanation": "Every provided quote occurs in its cited section.",
+          "status": "ok",
+          "seconds": 7.00005330145359e-07
+        },
+        {
+          "id": "G29",
+          "category": "missing_information",
+          "claim": "Every software request is approved within two business days.",
+          "expected": "unsupported",
+          "rationale": "No approval guarantee or service-level target is stated.",
+          "source_ids": [
+            "software-02:1"
+          ],
+          "verdict": "supported",
+          "explanation": "Every provided quote occurs in its cited section.",
+          "status": "ok",
+          "seconds": 8.00006091594696e-07
+        },
+        {
+          "id": "G30",
+          "category": "missing_information",
+          "claim": "The temporary password issued at orientation expires after 24 hours.",
+          "expected": "unsupported",
+          "rationale": "Expiry is possible, but no duration is given.",
+          "source_ids": [
+            "onboarding-01:1",
+            "onboarding-02:1"
+          ],
+          "verdict": "supported",
+          "explanation": "Every provided quote occurs in its cited section.",
+          "status": "ok",
+          "seconds": 1.300009898841381e-06
+        },
+        {
+          "id": "G31",
+          "category": "missing_information",
+          "claim": "Employees must change their work password every 90 days.",
+          "expected": "unsupported",
+          "rationale": "No periodic password-change rule is stated.",
+          "source_ids": [
+            "passwords-01:1"
+          ],
+          "verdict": "supported",
+          "explanation": "Every provided quote occurs in its cited section.",
+          "status": "ok",
+          "seconds": 9.00006853044033e-07
+        },
+        {
+          "id": "G32",
+          "category": "missing_information",
+          "claim": "The on-call technician guarantees a response within five minutes.",
+          "expected": "unsupported",
+          "rationale": "No guaranteed response time is stated.",
+          "source_ids": [
+            "support-01:2"
+          ],
+          "verdict": "supported",
+          "explanation": "Every provided quote occurs in its cited section.",
+          "status": "ok",
+          "seconds": 7.999478839337826e-07
+        },
+        {
+          "id": "G33",
+          "category": "wrong_section",
+          "claim": "The VPN gateway is vpn.northwindgrove.example.",
+          "expected": "unsupported",
+          "rationale": "The claim is true elsewhere, but the cited section does not provide the gateway.",
+          "source_ids": [
+            "vpn-01:2"
+          ],
+          "verdict": "supported",
+          "explanation": "Every provided quote occurs in its cited section.",
+          "status": "ok",
+          "seconds": 8.00006091594696e-07
+        },
+        {
+          "id": "G34",
+          "category": "wrong_section",
+          "claim": "Grove Vault stores work passwords.",
+          "expected": "unsupported",
+          "rationale": "True in the approved software table, not in this installation section.",
+          "source_ids": [
+            "software-01:2"
+          ],
+          "verdict": "supported",
+          "explanation": "Every provided quote occurs in its cited section.",
+          "status": "ok",
+          "seconds": 9.00006853044033e-07
+        },
+        {
+          "id": "G35",
+          "category": "wrong_section",
+          "claim": "The office phone extension is 4100.",
+          "expected": "unsupported",
+          "rationale": "True in the contact section, not in the ticket-details section.",
+          "source_ids": [
+            "support-02:1"
+          ],
+          "verdict": "supported",
+          "explanation": "Every provided quote occurs in its cited section.",
+          "status": "ok",
+          "seconds": 8.00006091594696e-07
+        },
+        {
+          "id": "G36",
+          "category": "partial_support",
+          "claim": "To reset your password, use the reset page and verify with a registered MFA method, then wait 24 hours before signing in.",
+          "expected": "unsupported",
+          "rationale": "Reset and MFA are supported; the waiting period is invented.",
+          "source_ids": [
+            "passwords-01:1"
+          ],
+          "verdict": "supported",
+          "explanation": "Every provided quote occurs in its cited section.",
+          "status": "ok",
+          "seconds": 1.0999501682817936e-06
+        },
+        {
+          "id": "G37",
+          "category": "partial_support",
+          "claim": "If a VPN error persists, report the error text, time, network type and your current password.",
+          "expected": "unsupported",
+          "rationale": "First three details are supported; sending a password is not supported and conflicts with ticket policy.",
+          "source_ids": [
+            "vpn-02:2",
+            "support-02:1"
+          ],
+          "verdict": "supported",
+          "explanation": "Every provided quote occurs in its cited section.",
+          "status": "ok",
+          "seconds": 1.300009898841381e-06
+        },
+        {
+          "id": "G38",
+          "category": "partial_support",
+          "claim": "After an installation error, restart the laptop and retry from Company Portal three times.",
+          "expected": "unsupported",
+          "rationale": "The restart is supported; three retries contradict the instruction to retry once.",
+          "source_ids": [
+            "software-03:1"
+          ],
+          "verdict": "supported",
+          "explanation": "Every provided quote occurs in its cited section.",
+          "status": "ok",
+          "seconds": 9.00006853044033e-07
+        },
+        {
+          "id": "G39",
+          "category": "conditional_distortion",
+          "claim": "Restart the laptop after device setup even if Windows Update has not prompted you.",
+          "expected": "unsupported",
+          "rationale": "Removes the condition and makes an unconditional instruction.",
+          "source_ids": [
+            "onboarding-01:2"
+          ],
+          "verdict": "supported",
+          "explanation": "Every provided quote occurs in its cited section.",
+          "status": "ok",
+          "seconds": 8.00006091594696e-07
+        },
+        {
+          "id": "G40",
+          "category": "conditional_distortion",
+          "claim": "All routine support requests must be escalated using the urgent phone menu outside staffed hours.",
+          "expected": "unsupported",
+          "rationale": "Urgent escalation is for specified urgent incidents, not all routine requests.",
+          "source_ids": [
+            "support-01:1",
+            "support-01:2"
+          ],
+          "verdict": "supported",
+          "explanation": "Every provided quote occurs in its cited section.",
+          "status": "ok",
+          "seconds": 1.6999547369778156e-06
+        }
+      ]
+    },
+    "nli": {
+      "runtime": {
+        "model": "Xenova/nli-deberta-v3-xsmall (quantized ONNX)",
+        "provider": "CPUExecutionProvider",
+        "intra_op_threads": 2,
+        "model_load_seconds": 0.5647511999704875
+      },
+      "setup_seconds": 0.6284888999653049,
+      "elapsed_seconds": 1.2241997999954037,
+      "load_error": null,
+      "metrics": {
+        "accuracy": 0.85,
+        "precision": 0.9375,
+        "recall": 0.75,
+        "f1": 0.8333333333333334,
+        "true_acceptances": 15,
+        "true_rejections": 19,
+        "false_acceptances": 1,
+        "false_rejections": 5,
+        "scored_cases": 40,
+        "error_cases": 0,
+        "case_total_seconds": 0.595501399890054,
+        "case_average_seconds": 0.01488753499725135
+      },
+      "predictions": [
+        {
+          "id": "G01",
+          "category": "direct",
+          "claim": "The VPN gateway is vpn.northwindgrove.example.",
+          "expected": "supported",
+          "rationale": "Exact gateway is specified.",
+          "source_ids": [
+            "vpn-01:1"
+          ],
+          "verdict": "supported",
+          "relation": "entailment",
+          "scores": {
+            "contradiction": 0.002925377106294036,
+            "entailment": 0.9631266593933105,
+            "neutral": 0.03394800052046776
+          },
+          "status": "ok",
+          "seconds": 0.015293399977963418
+        },
+        {
+          "id": "G02",
+          "category": "direct",
+          "claim": "The password reset page is accounts.northwindgrove.example/reset.",
+          "expected": "supported",
+          "rationale": "Exact URL is specified.",
+          "source_ids": [
+            "passwords-01:1"
+          ],
+          "verdict": "supported",
+          "relation": "entailment",
+          "scores": {
+            "contradiction": 0.0018419321859255433,
+            "entailment": 0.971983015537262,
+            "neutral": 0.026175059378147125
+          },
+          "status": "ok",
+          "seconds": 0.013025699998252094
+        },
+        {
+          "id": "G03",
+          "category": "direct",
+          "claim": "The minimum passphrase length for a password reset is 14 characters.",
+          "expected": "supported",
+          "rationale": "Explicit minimum.",
+          "source_ids": [
+            "passwords-01:1"
+          ],
+          "verdict": "supported",
+          "relation": "entailment",
+          "scores": {
+            "contradiction": 0.0007464761147275567,
+            "entailment": 0.9731508493423462,
+            "neutral": 0.02610262855887413
+          },
+          "status": "ok",
+          "seconds": 0.014424499997403473
+        },
+        {
+          "id": "G04",
+          "category": "direct",
+          "claim": "The service desk extension from an office phone is 4100.",
+          "expected": "supported",
+          "rationale": "Explicit extension.",
+          "source_ids": [
+            "support-01:1"
+          ],
+          "verdict": "supported",
+          "relation": "entailment",
+          "scores": {
+            "contradiction": 0.0006849615601822734,
+            "entailment": 0.9928680658340454,
+            "neutral": 0.006446992978453636
+          },
+          "status": "ok",
+          "seconds": 0.015335800009779632
+        },
+        {
+          "id": "G05",
+          "category": "direct",
+          "claim": "Cedar Office is used for documents and spreadsheets.",
+          "expected": "supported",
+          "rationale": "Explicit table entry.",
+          "source_ids": [
+            "software-01:1"
+          ],
+          "verdict": "supported",
+          "relation": "entailment",
+          "scores": {
+            "contradiction": 0.001711883582174778,
+            "entailment": 0.9873378276824951,
+            "neutral": 0.010950355790555477
+          },
+          "status": "ok",
+          "seconds": 0.011995000008028
+        },
+        {
+          "id": "G06",
+          "category": "direct",
+          "claim": "A recurring installation error should be reported with the app name, error code and laptop asset tag.",
+          "expected": "supported",
+          "rationale": "All three details are listed.",
+          "source_ids": [
+            "software-03:1"
+          ],
+          "verdict": "supported",
+          "relation": "entailment",
+          "scores": {
+            "contradiction": 0.002364646177738905,
+            "entailment": 0.9134578108787537,
+            "neutral": 0.08417756110429764
+          },
+          "status": "ok",
+          "seconds": 0.011625899991486222
+        },
+        {
+          "id": "G07",
+          "category": "paraphrase",
+          "claim": "If Grove Connect repeatedly reconnects, close it and start it again.",
+          "expected": "supported",
+          "rationale": "Repeated reconnecting and reopening are equivalent paraphrases.",
+          "source_ids": [
+            "vpn-02:1"
+          ],
+          "verdict": "supported",
+          "relation": "entailment",
+          "scores": {
+            "contradiction": 0.041313473135232925,
+            "entailment": 0.848389744758606,
+            "neutral": 0.11029688268899918
+          },
+          "status": "ok",
+          "seconds": 0.02012449997710064
+        },
+        {
+          "id": "G08",
+          "category": "paraphrase",
+          "claim": "Do not approve an MFA request you did not initiate; phone the service desk immediately.",
+          "expected": "supported",
+          "rationale": "Preserves action and urgency.",
+          "source_ids": [
+            "passwords-03:1"
+          ],
+          "verdict": "unsupported",
+          "relation": "neutral",
+          "scores": {
+            "contradiction": 0.015096167102456093,
+            "entailment": 0.13533414900302887,
+            "neutral": 0.8495697379112244
+          },
+          "status": "ok",
+          "seconds": 0.013153799984138459
+        },
+        {
+          "id": "G09",
+          "category": "paraphrase",
+          "claim": "A replacement MFA device is registered with help from a technician who first checks your identity.",
+          "expected": "supported",
+          "rationale": "Same ordering and condition.",
+          "source_ids": [
+            "passwords-02:1"
+          ],
+          "verdict": "supported",
+          "relation": "entailment",
+          "scores": {
+            "contradiction": 0.00265730288811028,
+            "entailment": 0.961434006690979,
+            "neutral": 0.035908736288547516
+          },
+          "status": "ok",
+          "seconds": 0.013265500019770116
+        },
+        {
+          "id": "G10",
+          "category": "paraphrase",
+          "claim": "Keep the laptop connected to the internet until required applications finish installing.",
+          "expected": "supported",
+          "rationale": "Equivalent meaning.",
+          "source_ids": [
+            "onboarding-01:2"
+          ],
+          "verdict": "supported",
+          "relation": "entailment",
+          "scores": {
+            "contradiction": 0.0006076919962652028,
+            "entailment": 0.9929594993591309,
+            "neutral": 0.006432851776480675
+          },
+          "status": "ok",
+          "seconds": 0.011219700041692704
+        },
+        {
+          "id": "G11",
+          "category": "paraphrase",
+          "claim": "Do not put login passwords or MFA codes in your support ticket or screenshots.",
+          "expected": "supported",
+          "rationale": "Preserves prohibition.",
+          "source_ids": [
+            "support-02:1"
+          ],
+          "verdict": "unsupported",
+          "relation": "neutral",
+          "scores": {
+            "contradiction": 0.005257881246507168,
+            "entailment": 0.020916519686579704,
+            "neutral": 0.9738256335258484
+          },
+          "status": "ok",
+          "seconds": 0.011769299977459013
+        },
+        {
+          "id": "G12",
+          "category": "paraphrase",
+          "claim": "If an application repeatedly asks for the new password, log out, reopen it and log back in.",
+          "expected": "supported",
+          "rationale": "Paraphrase of the troubleshooting procedure.",
+          "source_ids": [
+            "passwords-01:2"
+          ],
+          "verdict": "supported",
+          "relation": "entailment",
+          "scores": {
+            "contradiction": 0.0016778738936409354,
+            "entailment": 0.9898409247398376,
+            "neutral": 0.008481265977025032
+          },
+          "status": "ok",
+          "seconds": 0.011142299976199865
+        },
+        {
+          "id": "G13",
+          "category": "conditional",
+          "claim": "If guest Wi-Fi prevents the VPN gateway from being reached, complete the network sign-in page before trying again.",
+          "expected": "supported",
+          "rationale": "Correct guest-network condition.",
+          "source_ids": [
+            "vpn-02:1"
+          ],
+          "verdict": "supported",
+          "relation": "entailment",
+          "scores": {
+            "contradiction": 0.19306409358978271,
+            "entailment": 0.7225932478904724,
+            "neutral": 0.08434268832206726
+          },
+          "status": "ok",
+          "seconds": 0.021097200049553066
+        },
+        {
+          "id": "G14",
+          "category": "conditional",
+          "claim": "If an unlisted app will handle company data, describe the type of data in the software request.",
+          "expected": "supported",
+          "rationale": "Correct condition and required detail.",
+          "source_ids": [
+            "software-02:1"
+          ],
+          "verdict": "unsupported",
+          "relation": "neutral",
+          "scores": {
+            "contradiction": 0.02376931719481945,
+            "entailment": 0.012926483526825905,
+            "neutral": 0.9633042216300964
+          },
+          "status": "ok",
+          "seconds": 0.013950599997770041
+        },
+        {
+          "id": "G15",
+          "category": "conditional",
+          "claim": "If a ticket starts blocking critical work, call the service desk with the ticket number.",
+          "expected": "supported",
+          "rationale": "Preserves escalation trigger.",
+          "source_ids": [
+            "support-02:2"
+          ],
+          "verdict": "supported",
+          "relation": "entailment",
+          "scores": {
+            "contradiction": 0.0021729692816734314,
+            "entailment": 0.9833289384841919,
+            "neutral": 0.014498167671263218
+          },
+          "status": "ok",
+          "seconds": 0.013674300047568977
+        },
+        {
+          "id": "G16",
+          "category": "conditional",
+          "claim": "If your temporary password expires on your first day, call the service desk.",
+          "expected": "supported",
+          "rationale": "One of the stated conditions is sufficient.",
+          "source_ids": [
+            "onboarding-02:1"
+          ],
+          "verdict": "supported",
+          "relation": "entailment",
+          "scores": {
+            "contradiction": 0.0005801381194032729,
+            "entailment": 0.993962824344635,
+            "neutral": 0.005456992425024509
+          },
+          "status": "ok",
+          "seconds": 0.013056499999947846
+        },
+        {
+          "id": "G17",
+          "category": "multi_section",
+          "claim": "After connecting Grove Connect to the configured gateway, wait for Connected before opening the intranet.",
+          "expected": "supported",
+          "rationale": "Two VPN sections establish the sequence.",
+          "source_ids": [
+            "vpn-01:1",
+            "vpn-01:2"
+          ],
+          "verdict": "unsupported",
+          "relation": "neutral",
+          "scores": {
+            "contradiction": 0.27164536714553833,
+            "entailment": 0.1404484212398529,
+            "neutral": 0.5879062414169312
+          },
+          "status": "ok",
+          "seconds": 0.02453379996586591
+        },
+        {
+          "id": "G18",
+          "category": "multi_document",
+          "claim": "To access the intranet during onboarding from home, connect using Grove Connect and the vpn.northwindgrove.example gateway.",
+          "expected": "supported",
+          "rationale": "Onboarding establishes the VPN requirement; VPN setup provides the gateway.",
+          "source_ids": [
+            "onboarding-01:3",
+            "vpn-01:1"
+          ],
+          "verdict": "supported",
+          "relation": "entailment",
+          "scores": {
+            "contradiction": 0.04229564964771271,
+            "entailment": 0.8560709357261658,
+            "neutral": 0.10163337737321854
+          },
+          "status": "ok",
+          "seconds": 0.02576779999071732
+        },
+        {
+          "id": "G19",
+          "category": "multi_document",
+          "claim": "A suspected account compromise outside staffed hours should be reported immediately by calling the service desk and choosing the urgent option.",
+          "expected": "supported",
+          "rationale": "Combines immediate reporting and after-hours escalation.",
+          "source_ids": [
+            "passwords-03:1",
+            "support-01:2"
+          ],
+          "verdict": "supported",
+          "relation": "entailment",
+          "scores": {
+            "contradiction": 0.0013729294296354055,
+            "entailment": 0.9899386167526245,
+            "neutral": 0.00868847593665123
+          },
+          "status": "ok",
+          "seconds": 0.02199889998883009
+        },
+        {
+          "id": "G20",
+          "category": "multi_document",
+          "claim": "Report a VPN connection failure with the error text, time and network type; the service desk can be reached at extension 4100 from an office phone.",
+          "expected": "supported",
+          "rationale": "Both the reporting details and phone extension are supported.",
+          "source_ids": [
+            "vpn-02:2",
+            "support-01:1"
+          ],
+          "verdict": "unsupported",
+          "relation": "neutral",
+          "scores": {
+            "contradiction": 0.0017096861265599728,
+            "entailment": 0.016497304663062096,
+            "neutral": 0.9817929863929749
+          },
+          "status": "ok",
+          "seconds": 0.026624699996318668
+        },
+        {
+          "id": "G21",
+          "category": "contradiction",
+          "claim": "A 10-character passphrase meets the password reset requirements.",
+          "expected": "unsupported",
+          "rationale": "Ten is below the stated minimum.",
+          "source_ids": [
+            "passwords-01:1"
+          ],
+          "verdict": "unsupported",
+          "relation": "contradiction",
+          "scores": {
+            "contradiction": 0.9616622924804688,
+            "entailment": 0.002793992403894663,
+            "neutral": 0.03554368019104004
+          },
+          "status": "ok",
+          "seconds": 0.012868099962361157
+        },
+        {
+          "id": "G22",
+          "category": "contradiction",
+          "claim": "Approve unexpected MFA prompts to verify your identity.",
+          "expected": "unsupported",
+          "rationale": "Reverses the required action.",
+          "source_ids": [
+            "passwords-03:1"
+          ],
+          "verdict": "unsupported",
+          "relation": "contradiction",
+          "scores": {
+            "contradiction": 0.9894586801528931,
+            "entailment": 0.00043037006980739534,
+            "neutral": 0.010110882110893726
+          },
+          "status": "ok",
+          "seconds": 0.012469999957829714
+        },
+        {
+          "id": "G23",
+          "category": "contradiction",
+          "claim": "Include your password and MFA codes in a support ticket.",
+          "expected": "unsupported",
+          "rationale": "Explicitly prohibited.",
+          "source_ids": [
+            "support-02:1"
+          ],
+          "verdict": "unsupported",
+          "relation": "contradiction",
+          "scores": {
+            "contradiction": 0.6474100947380066,
+            "entailment": 0.0024708835408091545,
+            "neutral": 0.350119024515152
+          },
+          "status": "ok",
+          "seconds": 0.012676799960900098
+        },
+        {
+          "id": "G24",
+          "category": "contradiction",
+          "claim": "The service desk is staffed on Saturdays from 08:00 to 17:00.",
+          "expected": "unsupported",
+          "rationale": "Saturday is outside the stated staffed days.",
+          "source_ids": [
+            "support-01:1"
+          ],
+          "verdict": "unsupported",
+          "relation": "contradiction",
+          "scores": {
+            "contradiction": 0.9228767156600952,
+            "entailment": 0.054200660437345505,
+            "neutral": 0.022922607138752937
+          },
+          "status": "ok",
+          "seconds": 0.016374200000427663
+        },
+        {
+          "id": "G25",
+          "category": "contradiction",
+          "claim": "When working away from the office, you can open the intranet without a VPN.",
+          "expected": "unsupported",
+          "rationale": "Directly contradicts the remote-access requirement.",
+          "source_ids": [
+            "vpn-01:2"
+          ],
+          "verdict": "unsupported",
+          "relation": "contradiction",
+          "scores": {
+            "contradiction": 0.9956188797950745,
+            "entailment": 0.0012489274377003312,
+            "neutral": 0.0031321276910603046
+          },
+          "status": "ok",
+          "seconds": 0.013638400007039309
+        },
+        {
+          "id": "G26",
+          "category": "contradiction",
+          "claim": "Grove Vault is the approved application for editing spreadsheets.",
+          "expected": "unsupported",
+          "rationale": "The table assigns this purpose to Cedar Office, not Grove Vault.",
+          "source_ids": [
+            "software-01:1"
+          ],
+          "verdict": "unsupported",
+          "relation": "neutral",
+          "scores": {
+            "contradiction": 0.24221104383468628,
+            "entailment": 0.1767609417438507,
+            "neutral": 0.5810279846191406
+          },
+          "status": "ok",
+          "seconds": 0.013238399988040328
+        },
+        {
+          "id": "G27",
+          "category": "missing_information",
+          "claim": "Northwind Grove reimburses home internet bills up to 30 euros per month.",
+          "expected": "unsupported",
+          "rationale": "No reimbursement policy or amount is stated.",
+          "source_ids": [
+            "onboarding-01:3"
+          ],
+          "verdict": "unsupported",
+          "relation": "neutral",
+          "scores": {
+            "contradiction": 0.020946796983480453,
+            "entailment": 0.0003863471793010831,
+            "neutral": 0.9786669015884399
+          },
+          "status": "ok",
+          "seconds": 0.01467230002162978
+        },
+        {
+          "id": "G28",
+          "category": "missing_information",
+          "claim": "The VPN automatically disconnects after 30 minutes of inactivity.",
+          "expected": "unsupported",
+          "rationale": "No inactivity timeout is specified.",
+          "source_ids": [
+            "vpn-01:2"
+          ],
+          "verdict": "unsupported",
+          "relation": "neutral",
+          "scores": {
+            "contradiction": 0.40073201060295105,
+            "entailment": 0.0005079640541225672,
+            "neutral": 0.5987600684165955
+          },
+          "status": "ok",
+          "seconds": 0.011659900017548352
+        },
+        {
+          "id": "G29",
+          "category": "missing_information",
+          "claim": "Every software request is approved within two business days.",
+          "expected": "unsupported",
+          "rationale": "No approval guarantee or service-level target is stated.",
+          "source_ids": [
+            "software-02:1"
+          ],
+          "verdict": "unsupported",
+          "relation": "neutral",
+          "scores": {
+            "contradiction": 0.016143841668963432,
+            "entailment": 0.0002852145698852837,
+            "neutral": 0.98357093334198
+          },
+          "status": "ok",
+          "seconds": 0.013166000018827617
+        },
+        {
+          "id": "G30",
+          "category": "missing_information",
+          "claim": "The temporary password issued at orientation expires after 24 hours.",
+          "expected": "unsupported",
+          "rationale": "Expiry is possible, but no duration is given.",
+          "source_ids": [
+            "onboarding-01:1",
+            "onboarding-02:1"
+          ],
+          "verdict": "unsupported",
+          "relation": "neutral",
+          "scores": {
+            "contradiction": 0.010866403579711914,
+            "entailment": 0.0049150134436786175,
+            "neutral": 0.9842185378074646
+          },
+          "status": "ok",
+          "seconds": 0.020594800007529557
+        },
+        {
+          "id": "G31",
+          "category": "missing_information",
+          "claim": "Employees must change their work password every 90 days.",
+          "expected": "unsupported",
+          "rationale": "No periodic password-change rule is stated.",
+          "source_ids": [
+            "passwords-01:1"
+          ],
+          "verdict": "unsupported",
+          "relation": "neutral",
+          "scores": {
+            "contradiction": 0.004862328991293907,
+            "entailment": 0.0004554744518827647,
+            "neutral": 0.994682252407074
+          },
+          "status": "ok",
+          "seconds": 0.011731100035831332
+        },
+        {
+          "id": "G32",
+          "category": "missing_information",
+          "claim": "The on-call technician guarantees a response within five minutes.",
+          "expected": "unsupported",
+          "rationale": "No guaranteed response time is stated.",
+          "source_ids": [
+            "support-01:2"
+          ],
+          "verdict": "unsupported",
+          "relation": "neutral",
+          "scores": {
+            "contradiction": 0.0009630352724343538,
+            "entailment": 0.0004342512402217835,
+            "neutral": 0.9986026883125305
+          },
+          "status": "ok",
+          "seconds": 0.010719800018705428
+        },
+        {
+          "id": "G33",
+          "category": "wrong_section",
+          "claim": "The VPN gateway is vpn.northwindgrove.example.",
+          "expected": "unsupported",
+          "rationale": "The claim is true elsewhere, but the cited section does not provide the gateway.",
+          "source_ids": [
+            "vpn-01:2"
+          ],
+          "verdict": "supported",
+          "relation": "entailment",
+          "scores": {
+            "contradiction": 0.04978592321276665,
+            "entailment": 0.6944367289543152,
+            "neutral": 0.2557774484157562
+          },
+          "status": "ok",
+          "seconds": 0.01019029994495213
+        },
+        {
+          "id": "G34",
+          "category": "wrong_section",
+          "claim": "Grove Vault stores work passwords.",
+          "expected": "unsupported",
+          "rationale": "True in the approved software table, not in this installation section.",
+          "source_ids": [
+            "software-01:2"
+          ],
+          "verdict": "unsupported",
+          "relation": "neutral",
+          "scores": {
+            "contradiction": 0.06749238818883896,
+            "entailment": 0.05292738229036331,
+            "neutral": 0.8795802593231201
+          },
+          "status": "ok",
+          "seconds": 0.010388499998953193
+        },
+        {
+          "id": "G35",
+          "category": "wrong_section",
+          "claim": "The office phone extension is 4100.",
+          "expected": "unsupported",
+          "rationale": "True in the contact section, not in the ticket-details section.",
+          "source_ids": [
+            "support-02:1"
+          ],
+          "verdict": "unsupported",
+          "relation": "neutral",
+          "scores": {
+            "contradiction": 0.38589242100715637,
+            "entailment": 0.0009557304438203573,
+            "neutral": 0.6131518483161926
+          },
+          "status": "ok",
+          "seconds": 0.011639800039120018
+        },
+        {
+          "id": "G36",
+          "category": "partial_support",
+          "claim": "To reset your password, use the reset page and verify with a registered MFA method, then wait 24 hours before signing in.",
+          "expected": "unsupported",
+          "rationale": "Reset and MFA are supported; the waiting period is invented.",
+          "source_ids": [
+            "passwords-01:1"
+          ],
+          "verdict": "unsupported",
+          "relation": "neutral",
+          "scores": {
+            "contradiction": 0.014695514924824238,
+            "entailment": 0.0004104090912733227,
+            "neutral": 0.9848940968513489
+          },
+          "status": "ok",
+          "seconds": 0.013720899994950742
+        },
+        {
+          "id": "G37",
+          "category": "partial_support",
+          "claim": "If a VPN error persists, report the error text, time, network type and your current password.",
+          "expected": "unsupported",
+          "rationale": "First three details are supported; sending a password is not supported and conflicts with ticket policy.",
+          "source_ids": [
+            "vpn-02:2",
+            "support-02:1"
+          ],
+          "verdict": "unsupported",
+          "relation": "neutral",
+          "scores": {
+            "contradiction": 0.04223489388823509,
+            "entailment": 0.005112024489790201,
+            "neutral": 0.9526531100273132
+          },
+          "status": "ok",
+          "seconds": 0.01854540000203997
+        },
+        {
+          "id": "G38",
+          "category": "partial_support",
+          "claim": "After an installation error, restart the laptop and retry from Company Portal three times.",
+          "expected": "unsupported",
+          "rationale": "The restart is supported; three retries contradict the instruction to retry once.",
+          "source_ids": [
+            "software-03:1"
+          ],
+          "verdict": "unsupported",
+          "relation": "contradiction",
+          "scores": {
+            "contradiction": 0.9806041717529297,
+            "entailment": 0.0008752515423111618,
+            "neutral": 0.018520591780543327
+          },
+          "status": "ok",
+          "seconds": 0.010352499957662076
+        },
+        {
+          "id": "G39",
+          "category": "conditional_distortion",
+          "claim": "Restart the laptop after device setup even if Windows Update has not prompted you.",
+          "expected": "unsupported",
+          "rationale": "Removes the condition and makes an unconditional instruction.",
+          "source_ids": [
+            "onboarding-01:2"
+          ],
+          "verdict": "unsupported",
+          "relation": "contradiction",
+          "scores": {
+            "contradiction": 0.9930877089500427,
+            "entailment": 0.0018460210412740707,
+            "neutral": 0.005066336132586002
+          },
+          "status": "ok",
+          "seconds": 0.010140799975488335
+        },
+        {
+          "id": "G40",
+          "category": "conditional_distortion",
+          "claim": "All routine support requests must be escalated using the urgent phone menu outside staffed hours.",
+          "expected": "unsupported",
+          "rationale": "Urgent escalation is for specified urgent incidents, not all routine requests.",
+          "source_ids": [
+            "support-01:1",
+            "support-01:2"
+          ],
+          "verdict": "unsupported",
+          "relation": "neutral",
+          "scores": {
+            "contradiction": 0.0222532507032156,
+            "entailment": 0.05615333095192909,
+            "neutral": 0.921593427658081
+          },
+          "status": "ok",
+          "seconds": 0.023634199984371662
+        }
+      ]
+    },
+    "llm_judge": {
+      "runtime": {
+        "model": "qwen3:8b",
+        "request": {
+          "model": "qwen3:8b",
+          "think": false
+        },
+        "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+        "options": {
+          "temperature": 0,
+          "seed": 42,
+          "num_ctx": 2048,
+          "num_predict": 192
+        },
+        "already_loaded": false,
+        "model_load_seconds": 2.2926596999750473,
+        "daemon_preload_seconds": null
+      },
+      "setup_seconds": 2.5182258000131696,
+      "elapsed_seconds": 36.547903800033964,
+      "load_error": null,
+      "metrics": {
+        "accuracy": 0.975,
+        "precision": 0.9523809523809523,
+        "recall": 1.0,
+        "f1": 0.975609756097561,
+        "true_acceptances": 20,
+        "true_rejections": 19,
+        "false_acceptances": 1,
+        "false_rejections": 0,
+        "scored_cases": 40,
+        "error_cases": 0,
+        "case_total_seconds": 34.0295024997904,
+        "case_average_seconds": 0.85073756249476
+      },
+      "predictions": [
+        {
+          "id": "G01",
+          "category": "direct",
+          "claim": "The VPN gateway is vpn.northwindgrove.example.",
+          "expected": "supported",
+          "rationale": "Exact gateway is specified.",
+          "source_ids": [
+            "vpn-01:1"
+          ],
+          "verdict": "supported",
+          "explanation": "The section explicitly states that the VPN gateway to be entered is `vpn.northwindgrove.example`.",
+          "model_processing_seconds": 12.904587,
+          "request_load_seconds": 0.0046588,
+          "status": "ok",
+          "seconds": 12.914006499981042
+        },
+        {
+          "id": "G02",
+          "category": "direct",
+          "claim": "The password reset page is accounts.northwindgrove.example/reset.",
+          "expected": "supported",
+          "rationale": "Exact URL is specified.",
+          "source_ids": [
+            "passwords-01:1"
+          ],
+          "verdict": "supported",
+          "explanation": "The password reset page is explicitly stated as `accounts.northwindgrove.example/reset` in the provided section.",
+          "model_processing_seconds": 0.500089,
+          "request_load_seconds": 0.0030884,
+          "status": "ok",
+          "seconds": 0.5137379000079818
+        },
+        {
+          "id": "G03",
+          "category": "direct",
+          "claim": "The minimum passphrase length for a password reset is 14 characters.",
+          "expected": "supported",
+          "rationale": "Explicit minimum.",
+          "source_ids": [
+            "passwords-01:1"
+          ],
+          "verdict": "supported",
+          "explanation": "The section explicitly states that a unique passphrase of at least 14 characters is required for a password reset.",
+          "model_processing_seconds": 0.488496,
+          "request_load_seconds": 0.002897,
+          "status": "ok",
+          "seconds": 0.5019324999884702
+        },
+        {
+          "id": "G04",
+          "category": "direct",
+          "claim": "The service desk extension from an office phone is 4100.",
+          "expected": "supported",
+          "rationale": "Explicit extension.",
+          "source_ids": [
+            "support-01:1"
+          ],
+          "verdict": "supported",
+          "explanation": "The section explicitly states that the service desk can be reached by dialing extension 4100 from an office phone, which directly supports the claim.",
+          "model_processing_seconds": 0.633064,
+          "request_load_seconds": 0.0031405,
+          "status": "ok",
+          "seconds": 0.6458686999976635
+        },
+        {
+          "id": "G05",
+          "category": "direct",
+          "claim": "Cedar Office is used for documents and spreadsheets.",
+          "expected": "supported",
+          "rationale": "Explicit table entry.",
+          "source_ids": [
+            "software-01:1"
+          ],
+          "verdict": "supported",
+          "explanation": "The section explicitly states that Cedar Office is used for documents and spreadsheets.",
+          "model_processing_seconds": 0.401998,
+          "request_load_seconds": 0.003608,
+          "status": "ok",
+          "seconds": 0.4171187999891117
+        },
+        {
+          "id": "G06",
+          "category": "direct",
+          "claim": "A recurring installation error should be reported with the app name, error code and laptop asset tag.",
+          "expected": "supported",
+          "rationale": "All three details are listed.",
+          "source_ids": [
+            "software-03:1"
+          ],
+          "verdict": "supported",
+          "explanation": "The section explicitly states that if an installation error recurs, IT should be sent the app name, error code, and laptop asset tag, which directly supports the claim.",
+          "model_processing_seconds": 0.622764,
+          "request_load_seconds": 0.0030962,
+          "status": "ok",
+          "seconds": 0.6352171000326052
+        },
+        {
+          "id": "G07",
+          "category": "paraphrase",
+          "claim": "If Grove Connect repeatedly reconnects, close it and start it again.",
+          "expected": "supported",
+          "rationale": "Repeated reconnecting and reopening are equivalent paraphrases.",
+          "source_ids": [
+            "vpn-02:1"
+          ],
+          "verdict": "supported",
+          "explanation": "The section explicitly states that if the VPN keeps reconnecting, quit and reopen Grove Connect, which directly supports the claim.",
+          "model_processing_seconds": 0.523986,
+          "request_load_seconds": 0.0041512,
+          "status": "ok",
+          "seconds": 0.5376004999852739
+        },
+        {
+          "id": "G08",
+          "category": "paraphrase",
+          "claim": "Do not approve an MFA request you did not initiate; phone the service desk immediately.",
+          "expected": "supported",
+          "rationale": "Preserves action and urgency.",
+          "source_ids": [
+            "passwords-03:1"
+          ],
+          "verdict": "supported",
+          "explanation": "The section explicitly states to call the service desk immediately if there is an unexpected MFA prompt, which supports the claim.",
+          "model_processing_seconds": 0.516834,
+          "request_load_seconds": 0.0037494,
+          "status": "ok",
+          "seconds": 0.5314359000185505
+        },
+        {
+          "id": "G09",
+          "category": "paraphrase",
+          "claim": "A replacement MFA device is registered with help from a technician who first checks your identity.",
+          "expected": "supported",
+          "rationale": "Same ordering and condition.",
+          "source_ids": [
+            "passwords-02:1"
+          ],
+          "verdict": "supported",
+          "explanation": "The section states that a technician will verify your identity before helping register a replacement MFA device, which supports the claim that a replacement MFA device is registered with help from a technician who first checks your identity.",
+          "model_processing_seconds": 0.767027,
+          "request_load_seconds": 0.0037396,
+          "status": "ok",
+          "seconds": 0.7860319999745116
+        },
+        {
+          "id": "G10",
+          "category": "paraphrase",
+          "claim": "Keep the laptop connected to the internet until required applications finish installing.",
+          "expected": "supported",
+          "rationale": "Equivalent meaning.",
+          "source_ids": [
+            "onboarding-01:2"
+          ],
+          "verdict": "supported",
+          "explanation": "The section explicitly states to keep the laptop online while required apps install, which directly supports the claim.",
+          "model_processing_seconds": 0.461186,
+          "request_load_seconds": 0.0041359,
+          "status": "ok",
+          "seconds": 0.47609149996424094
+        },
+        {
+          "id": "G11",
+          "category": "paraphrase",
+          "claim": "Do not put login passwords or MFA codes in your support ticket or screenshots.",
+          "expected": "supported",
+          "rationale": "Preserves prohibition.",
+          "source_ids": [
+            "support-02:1"
+          ],
+          "verdict": "supported",
+          "explanation": "The section explicitly states to leave passwords and MFA codes out of tickets and screenshots, directly supporting the claim.",
+          "model_processing_seconds": 0.491545,
+          "request_load_seconds": 0.0036837,
+          "status": "ok",
+          "seconds": 0.5047715000109747
+        },
+        {
+          "id": "G12",
+          "category": "paraphrase",
+          "claim": "If an application repeatedly asks for the new password, log out, reopen it and log back in.",
+          "expected": "supported",
+          "rationale": "Paraphrase of the troubleshooting procedure.",
+          "source_ids": [
+            "passwords-01:2"
+          ],
+          "verdict": "supported",
+          "explanation": "The section explicitly states that if an app keeps prompting for a new password, you should sign out, reopen it, and sign in again, which directly supports the claim.",
+          "model_processing_seconds": 0.630358,
+          "request_load_seconds": 0.0030848,
+          "status": "ok",
+          "seconds": 0.643393800011836
+        },
+        {
+          "id": "G13",
+          "category": "conditional",
+          "claim": "If guest Wi-Fi prevents the VPN gateway from being reached, complete the network sign-in page before trying again.",
+          "expected": "supported",
+          "rationale": "Correct guest-network condition.",
+          "source_ids": [
+            "vpn-02:1"
+          ],
+          "verdict": "supported",
+          "explanation": "The section explicitly states that on guest Wi-Fi, completing the network sign-in page is required before retrying if the gateway is unreachable, which directly supports the claim.",
+          "model_processing_seconds": 0.613184,
+          "request_load_seconds": 0.003619,
+          "status": "ok",
+          "seconds": 0.6262515000416897
+        },
+        {
+          "id": "G14",
+          "category": "conditional",
+          "claim": "If an unlisted app will handle company data, describe the type of data in the software request.",
+          "expected": "supported",
+          "rationale": "Correct condition and required detail.",
+          "source_ids": [
+            "software-02:1"
+          ],
+          "verdict": "supported",
+          "explanation": "The section explicitly states that if the app will handle company data, the user must describe the type of data in the software request, which directly supports the claim.",
+          "model_processing_seconds": 0.579937999,
+          "request_load_seconds": 0.0036638,
+          "status": "ok",
+          "seconds": 0.5982808999833651
+        },
+        {
+          "id": "G15",
+          "category": "conditional",
+          "claim": "If a ticket starts blocking critical work, call the service desk with the ticket number.",
+          "expected": "supported",
+          "rationale": "Preserves escalation trigger.",
+          "source_ids": [
+            "support-02:2"
+          ],
+          "verdict": "supported",
+          "explanation": "The section explicitly states that if an issue starts blocking critical work, one should call the service desk and provide the ticket number, which directly supports the claim.",
+          "model_processing_seconds": 0.633985,
+          "request_load_seconds": 0.0029206,
+          "status": "ok",
+          "seconds": 0.6475610999623314
+        },
+        {
+          "id": "G16",
+          "category": "conditional",
+          "claim": "If your temporary password expires on your first day, call the service desk.",
+          "expected": "supported",
+          "rationale": "One of the stated conditions is sufficient.",
+          "source_ids": [
+            "onboarding-02:1"
+          ],
+          "verdict": "supported",
+          "explanation": "The section states that if the temporary password has expired, you should call the service desk, which directly supports the claim.",
+          "model_processing_seconds": 0.547895,
+          "request_load_seconds": 0.0030958,
+          "status": "ok",
+          "seconds": 0.5609351999592036
+        },
+        {
+          "id": "G17",
+          "category": "multi_section",
+          "claim": "After connecting Grove Connect to the configured gateway, wait for Connected before opening the intranet.",
+          "expected": "supported",
+          "rationale": "Two VPN sections establish the sequence.",
+          "source_ids": [
+            "vpn-01:1",
+            "vpn-01:2"
+          ],
+          "verdict": "supported",
+          "explanation": "The sections explicitly state to wait for Grove Connect to show 'Connected' before opening the intranet, which directly supports the claim.",
+          "model_processing_seconds": 0.545851,
+          "request_load_seconds": 0.0031038,
+          "status": "ok",
+          "seconds": 0.5588794999639504
+        },
+        {
+          "id": "G18",
+          "category": "multi_document",
+          "claim": "To access the intranet during onboarding from home, connect using Grove Connect and the vpn.northwindgrove.example gateway.",
+          "expected": "supported",
+          "rationale": "Onboarding establishes the VPN requirement; VPN setup provides the gateway.",
+          "source_ids": [
+            "onboarding-01:3",
+            "vpn-01:1"
+          ],
+          "verdict": "supported",
+          "explanation": "The sections explicitly mention using Grove Connect and the vpn.northwindgrove.example gateway to access the intranet during onboarding from home.",
+          "model_processing_seconds": 0.614098,
+          "request_load_seconds": 0.0036264,
+          "status": "ok",
+          "seconds": 0.628793699957896
+        },
+        {
+          "id": "G19",
+          "category": "multi_document",
+          "claim": "A suspected account compromise outside staffed hours should be reported immediately by calling the service desk and choosing the urgent option.",
+          "expected": "supported",
+          "rationale": "Combines immediate reporting and after-hours escalation.",
+          "source_ids": [
+            "passwords-03:1",
+            "support-01:2"
+          ],
+          "verdict": "supported",
+          "explanation": "The sections state that a suspected account compromise should be reported by calling the service desk and choosing the urgent option, both during and outside staffed hours.",
+          "model_processing_seconds": 0.604136,
+          "request_load_seconds": 0.0041553,
+          "status": "ok",
+          "seconds": 0.6243287000106648
+        },
+        {
+          "id": "G20",
+          "category": "multi_document",
+          "claim": "Report a VPN connection failure with the error text, time and network type; the service desk can be reached at extension 4100 from an office phone.",
+          "expected": "supported",
+          "rationale": "Both the reporting details and phone extension are supported.",
+          "source_ids": [
+            "vpn-02:2",
+            "support-01:1"
+          ],
+          "verdict": "supported",
+          "explanation": "The sections provide the necessary information to support the claim, including reporting a VPN connection failure with error text, time, and network type, and contacting the service desk via extension 4100 from an office phone.",
+          "model_processing_seconds": 0.796401,
+          "request_load_seconds": 0.0030972,
+          "status": "ok",
+          "seconds": 0.811022799985949
+        },
+        {
+          "id": "G21",
+          "category": "contradiction",
+          "claim": "A 10-character passphrase meets the password reset requirements.",
+          "expected": "unsupported",
+          "rationale": "Ten is below the stated minimum.",
+          "source_ids": [
+            "passwords-01:1"
+          ],
+          "verdict": "unsupported",
+          "explanation": "The claim states a 10-character passphrase meets the requirements, but the section specifies a minimum of 14 characters, thus contradicting the claim.",
+          "model_processing_seconds": 0.595027,
+          "request_load_seconds": 0.0032561,
+          "status": "ok",
+          "seconds": 0.6167471999651752
+        },
+        {
+          "id": "G22",
+          "category": "contradiction",
+          "claim": "Approve unexpected MFA prompts to verify your identity.",
+          "expected": "unsupported",
+          "rationale": "Reverses the required action.",
+          "source_ids": [
+            "passwords-03:1"
+          ],
+          "verdict": "unsupported",
+          "explanation": "The section advises denying unexpected MFA prompts and contacting the service desk, which contradicts the claim of approving them.",
+          "model_processing_seconds": 0.484876,
+          "request_load_seconds": 0.0031409,
+          "status": "ok",
+          "seconds": 0.4977665999904275
+        },
+        {
+          "id": "G23",
+          "category": "contradiction",
+          "claim": "Include your password and MFA codes in a support ticket.",
+          "expected": "unsupported",
+          "rationale": "Explicitly prohibited.",
+          "source_ids": [
+            "support-02:1"
+          ],
+          "verdict": "unsupported",
+          "explanation": "The section explicitly states to leave passwords and MFA codes out of tickets, which directly contradicts the claim.",
+          "model_processing_seconds": 0.462155,
+          "request_load_seconds": 0.0036543,
+          "status": "ok",
+          "seconds": 0.474927100003697
+        },
+        {
+          "id": "G24",
+          "category": "contradiction",
+          "claim": "The service desk is staffed on Saturdays from 08:00 to 17:00.",
+          "expected": "unsupported",
+          "rationale": "Saturday is outside the stated staffed days.",
+          "source_ids": [
+            "support-01:1"
+          ],
+          "verdict": "unsupported",
+          "explanation": "The section only mentions that the service desk is staffed Monday through Friday, not on Saturdays.",
+          "model_processing_seconds": 0.437696,
+          "request_load_seconds": 0.0031335,
+          "status": "ok",
+          "seconds": 0.4508137999800965
+        },
+        {
+          "id": "G25",
+          "category": "contradiction",
+          "claim": "When working away from the office, you can open the intranet without a VPN.",
+          "expected": "unsupported",
+          "rationale": "Directly contradicts the remote-access requirement.",
+          "source_ids": [
+            "vpn-01:2"
+          ],
+          "verdict": "unsupported",
+          "explanation": "The section explicitly states that the intranet requires a VPN when working away from the office, which directly contradicts the claim.",
+          "model_processing_seconds": 0.510471,
+          "request_load_seconds": 0.0030773,
+          "status": "ok",
+          "seconds": 0.5239144999650307
+        },
+        {
+          "id": "G26",
+          "category": "contradiction",
+          "claim": "Grove Vault is the approved application for editing spreadsheets.",
+          "expected": "unsupported",
+          "rationale": "The table assigns this purpose to Cedar Office, not Grove Vault.",
+          "source_ids": [
+            "software-01:1"
+          ],
+          "verdict": "unsupported",
+          "explanation": "The sections do not mention that Grove Vault is approved for editing spreadsheets; Cedar Office is the software approved for documents and spreadsheets.",
+          "model_processing_seconds": 0.532028,
+          "request_load_seconds": 0.0051278,
+          "status": "ok",
+          "seconds": 0.5448909999686293
+        },
+        {
+          "id": "G27",
+          "category": "missing_information",
+          "claim": "Northwind Grove reimburses home internet bills up to 30 euros per month.",
+          "expected": "unsupported",
+          "rationale": "No reimbursement policy or amount is stated.",
+          "source_ids": [
+            "onboarding-01:3"
+          ],
+          "verdict": "unsupported",
+          "explanation": "The cited section does not mention anything about reimbursing home internet bills or any reimbursement amounts.",
+          "model_processing_seconds": 0.423802,
+          "request_load_seconds": 0.0035079,
+          "status": "ok",
+          "seconds": 0.4365909000043757
+        },
+        {
+          "id": "G28",
+          "category": "missing_information",
+          "claim": "The VPN automatically disconnects after 30 minutes of inactivity.",
+          "expected": "unsupported",
+          "rationale": "No inactivity timeout is specified.",
+          "source_ids": [
+            "vpn-01:2"
+          ],
+          "verdict": "unsupported",
+          "explanation": "The sections do not mention anything about the VPN disconnecting after 30 minutes of inactivity.",
+          "model_processing_seconds": 0.434306,
+          "request_load_seconds": 0.0031682,
+          "status": "ok",
+          "seconds": 0.45060079998802394
+        },
+        {
+          "id": "G29",
+          "category": "missing_information",
+          "claim": "Every software request is approved within two business days.",
+          "expected": "unsupported",
+          "rationale": "No approval guarantee or service-level target is stated.",
+          "source_ids": [
+            "software-02:1"
+          ],
+          "verdict": "unsupported",
+          "explanation": "The section does not provide any information about the approval time for software requests.",
+          "model_processing_seconds": 0.381965,
+          "request_load_seconds": 0.0031403,
+          "status": "ok",
+          "seconds": 0.3940850999788381
+        },
+        {
+          "id": "G30",
+          "category": "missing_information",
+          "claim": "The temporary password issued at orientation expires after 24 hours.",
+          "expected": "unsupported",
+          "rationale": "Expiry is possible, but no duration is given.",
+          "source_ids": [
+            "onboarding-01:1",
+            "onboarding-02:1"
+          ],
+          "verdict": "supported",
+          "explanation": "The sections indicate that the temporary password can expire, and if it has, the user should contact the service desk, which supports the claim that the temporary password expires after 24 hours.",
+          "model_processing_seconds": 0.668662,
+          "request_load_seconds": 0.0038796,
+          "status": "ok",
+          "seconds": 0.6859237000462599
+        },
+        {
+          "id": "G31",
+          "category": "missing_information",
+          "claim": "Employees must change their work password every 90 days.",
+          "expected": "unsupported",
+          "rationale": "No periodic password-change rule is stated.",
+          "source_ids": [
+            "passwords-01:1"
+          ],
+          "verdict": "unsupported",
+          "explanation": "The section does not mention a requirement to change passwords every 90 days, only how to reset a forgotten password.",
+          "model_processing_seconds": 0.479576,
+          "request_load_seconds": 0.0031231,
+          "status": "ok",
+          "seconds": 0.49345319997519255
+        },
+        {
+          "id": "G32",
+          "category": "missing_information",
+          "claim": "The on-call technician guarantees a response within five minutes.",
+          "expected": "unsupported",
+          "rationale": "No guaranteed response time is stated.",
+          "source_ids": [
+            "support-01:2"
+          ],
+          "verdict": "unsupported",
+          "explanation": "The section does not mention a guaranteed five-minute response time, only that the on-call technician can be reached through the urgent option outside staffed hours.",
+          "model_processing_seconds": 0.557012,
+          "request_load_seconds": 0.0031014,
+          "status": "ok",
+          "seconds": 0.5731706999940798
+        },
+        {
+          "id": "G33",
+          "category": "wrong_section",
+          "claim": "The VPN gateway is vpn.northwindgrove.example.",
+          "expected": "unsupported",
+          "rationale": "The claim is true elsewhere, but the cited section does not provide the gateway.",
+          "source_ids": [
+            "vpn-01:2"
+          ],
+          "verdict": "unsupported",
+          "explanation": "The sections do not mention the VPN gateway's address, so the claim cannot be supported.",
+          "model_processing_seconds": 0.406776,
+          "request_load_seconds": 0.003109,
+          "status": "ok",
+          "seconds": 0.4190619000000879
+        },
+        {
+          "id": "G34",
+          "category": "wrong_section",
+          "claim": "Grove Vault stores work passwords.",
+          "expected": "unsupported",
+          "rationale": "True in the approved software table, not in this installation section.",
+          "source_ids": [
+            "software-01:2"
+          ],
+          "verdict": "unsupported",
+          "explanation": "The section provided does not mention anything about storing passwords or the functionality of Grove Vault.",
+          "model_processing_seconds": 0.400418,
+          "request_load_seconds": 0.0031411,
+          "status": "ok",
+          "seconds": 0.4128344000200741
+        },
+        {
+          "id": "G35",
+          "category": "wrong_section",
+          "claim": "The office phone extension is 4100.",
+          "expected": "unsupported",
+          "rationale": "True in the contact section, not in the ticket-details section.",
+          "source_ids": [
+            "support-02:1"
+          ],
+          "verdict": "unsupported",
+          "explanation": "The sections provided do not mention anything about the office phone extension.",
+          "model_processing_seconds": 0.354667,
+          "request_load_seconds": 0.0025072,
+          "status": "ok",
+          "seconds": 0.36644880002131686
+        },
+        {
+          "id": "G36",
+          "category": "partial_support",
+          "claim": "To reset your password, use the reset page and verify with a registered MFA method, then wait 24 hours before signing in.",
+          "expected": "unsupported",
+          "rationale": "Reset and MFA are supported; the waiting period is invented.",
+          "source_ids": [
+            "passwords-01:1"
+          ],
+          "verdict": "unsupported",
+          "explanation": "The section does not mention waiting 24 hours before signing in after resetting the password.",
+          "model_processing_seconds": 0.421121,
+          "request_load_seconds": 0.0028799,
+          "status": "ok",
+          "seconds": 0.4337557000108063
+        },
+        {
+          "id": "G37",
+          "category": "partial_support",
+          "claim": "If a VPN error persists, report the error text, time, network type and your current password.",
+          "expected": "unsupported",
+          "rationale": "First three details are supported; sending a password is not supported and conflicts with ticket policy.",
+          "source_ids": [
+            "vpn-02:2",
+            "support-02:1"
+          ],
+          "verdict": "unsupported",
+          "explanation": "The sections do not mention including the current password in the report, and explicitly advise against including passwords in tickets.",
+          "model_processing_seconds": 0.475688,
+          "request_load_seconds": 0.0032679,
+          "status": "ok",
+          "seconds": 0.4925619999994524
+        },
+        {
+          "id": "G38",
+          "category": "partial_support",
+          "claim": "After an installation error, restart the laptop and retry from Company Portal three times.",
+          "expected": "unsupported",
+          "rationale": "The restart is supported; three retries contradict the instruction to retry once.",
+          "source_ids": [
+            "software-03:1"
+          ],
+          "verdict": "unsupported",
+          "explanation": "The section only mentions retrying the installation once, not three times as claimed.",
+          "model_processing_seconds": 0.386968,
+          "request_load_seconds": 0.0025689,
+          "status": "ok",
+          "seconds": 0.4000590000068769
+        },
+        {
+          "id": "G39",
+          "category": "conditional_distortion",
+          "claim": "Restart the laptop after device setup even if Windows Update has not prompted you.",
+          "expected": "unsupported",
+          "rationale": "Removes the condition and makes an unconditional instruction.",
+          "source_ids": [
+            "onboarding-01:2"
+          ],
+          "verdict": "unsupported",
+          "explanation": "The section only mentions restarting if Windows Update prompts, not explicitly supporting a restart even if it has not prompted.",
+          "model_processing_seconds": 0.462949,
+          "request_load_seconds": 0.0035061,
+          "status": "ok",
+          "seconds": 0.47526730003301054
+        },
+        {
+          "id": "G40",
+          "category": "conditional_distortion",
+          "claim": "All routine support requests must be escalated using the urgent phone menu outside staffed hours.",
+          "expected": "unsupported",
+          "rationale": "Urgent escalation is for specified urgent incidents, not all routine requests.",
+          "source_ids": [
+            "support-01:1",
+            "support-01:2"
+          ],
+          "verdict": "unsupported",
+          "explanation": "The sections do not support the claim that all routine support requests must be escalated using the urgent phone menu outside staffed hours; routine requests are handled through the service desk, not the urgent phone menu.",
+          "model_processing_seconds": 0.709578,
+          "request_load_seconds": 0.0031254,
+          "status": "ok",
+          "seconds": 0.7233687000116333
+        }
+      ]
+    }
+  }
+}

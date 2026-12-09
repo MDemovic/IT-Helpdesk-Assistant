@@ -1,0 +1,7 @@
+chromadb==1.5.9
+httpx==0.28.1
+langchain-text-splitters==1.2.0
+ollama==0.6.5
+numpy==2.0.0
+onnxruntime==1.32.0
+tokenizers==0.23.3

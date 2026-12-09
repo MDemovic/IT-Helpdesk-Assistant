@@ -1,0 +1,312 @@
+{
+  "model": "qwen3:8b",
+  "request": {
+    "model": "qwen3:8b",
+    "think": false
+  },
+  "digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "embedding_setup_seconds": 0.4169830000028014,
+  "case_count": 24,
+  "predictions": [
+    {
+      "question": "How do I configure the company VPN?",
+      "expected": "INTERNAL",
+      "llm-only": {
+        "route": "INTERNAL",
+        "seconds": 0.11562399996910244
+      },
+      "hybrid": {
+        "route": "INTERNAL",
+        "seconds": 0.2100567999877967
+      }
+    },
+    {
+      "question": "Where can I install Cedar Office on my work laptop?",
+      "expected": "INTERNAL",
+      "hybrid": {
+        "route": "INTERNAL",
+        "seconds": 0.19358269998338073
+      },
+      "llm-only": {
+        "route": "INTERNAL",
+        "seconds": 1.0914367000223137
+      }
+    },
+    {
+      "question": "Who do I contact if I lost my MFA phone?",
+      "expected": "INTERNAL",
+      "llm-only": {
+        "route": "INTERNAL",
+        "seconds": 0.09226099995430559
+      },
+      "hybrid": {
+        "route": "INTERNAL",
+        "seconds": 0.20444569998653606
+      }
+    },
+    {
+      "question": "After resetting my password, what do I do if Grove Connect keeps asking for it?",
+      "expected": "INTERNAL",
+      "hybrid": {
+        "route": "INTERNAL",
+        "seconds": 0.20826549996854737
+      },
+      "llm-only": {
+        "route": "INTERNAL",
+        "seconds": 0.08518049999838695
+      }
+    },
+    {
+      "question": "What details should go in a ticket about a lost work laptop?",
+      "expected": "INTERNAL",
+      "llm-only": {
+        "route": "INTERNAL",
+        "seconds": 0.0875821000081487
+      },
+      "hybrid": {
+        "route": "INTERNAL",
+        "seconds": 0.19782260002102703
+      }
+    },
+    {
+      "question": "What should I do if my new laptop doesn't appear in Company Portal?",
+      "expected": "INTERNAL",
+      "hybrid": {
+        "route": "INTERNAL",
+        "seconds": 0.2060561000253074
+      },
+      "llm-only": {
+        "route": "INTERNAL",
+        "seconds": 0.08406749996356666
+      }
+    },
+    {
+      "question": "Is GitHub currently experiencing an outage?",
+      "expected": "EXTERNAL",
+      "llm-only": {
+        "route": "EXTERNAL",
+        "seconds": 0.0866636999999173
+      },
+      "hybrid": {
+        "route": "EXTERNAL",
+        "seconds": 0.203993100032676
+      }
+    },
+    {
+      "question": "What is the current status of GitHub Actions?",
+      "expected": "EXTERNAL",
+      "hybrid": {
+        "route": "EXTERNAL",
+        "seconds": 0.1931291000219062
+      },
+      "llm-only": {
+        "route": "EXTERNAL",
+        "seconds": 0.08445349999237806
+      }
+    },
+    {
+      "question": "Is there a live incident affecting GitHub Codespaces?",
+      "expected": "EXTERNAL",
+      "llm-only": {
+        "route": "EXTERNAL",
+        "seconds": 0.08509089995641261
+      },
+      "hybrid": {
+        "route": "EXTERNAL",
+        "seconds": 0.19609800004400313
+      }
+    },
+    {
+      "question": "What public maintenance is GitHub reporting for its services?",
+      "expected": "EXTERNAL",
+      "hybrid": {
+        "route": "EXTERNAL",
+        "seconds": 0.21818620001431555
+      },
+      "llm-only": {
+        "route": "EXTERNAL",
+        "seconds": 0.08585169998696074
+      }
+    },
+    {
+      "question": "Does GitHub Status say Git Operations is operational?",
+      "expected": "EXTERNAL",
+      "llm-only": {
+        "route": "EXTERNAL",
+        "seconds": 0.08641170000191778
+      },
+      "hybrid": {
+        "route": "EXTERNAL",
+        "seconds": 0.19961720000719652
+      }
+    },
+    {
+      "question": "Is this a GitHub-wide outage or just an Actions incident?",
+      "expected": "EXTERNAL",
+      "hybrid": {
+        "route": "EXTERNAL",
+        "seconds": 0.2053859000443481
+      },
+      "llm-only": {
+        "route": "EXTERNAL",
+        "seconds": 0.08507229998940602
+      }
+    },
+    {
+      "question": "How do I contact IT, and is GitHub currently down?",
+      "expected": "BOTH",
+      "llm-only": {
+        "route": "BOTH",
+        "seconds": 0.1018416999722831
+      },
+      "hybrid": {
+        "route": "BOTH",
+        "seconds": 0.20652840001275763
+      }
+    },
+    {
+      "question": "Where do I reset my VPN password, and is GitHub Copilot having an outage?",
+      "expected": "BOTH",
+      "hybrid": {
+        "route": "BOTH",
+        "seconds": 0.2166244000545703
+      },
+      "llm-only": {
+        "route": "BOTH",
+        "seconds": 0.09740770002827048
+      }
+    },
+    {
+      "question": "How do I request software, and does GitHub have planned maintenance?",
+      "expected": "BOTH",
+      "llm-only": {
+        "route": "BOTH",
+        "seconds": 0.10016179998638108
+      },
+      "hybrid": {
+        "route": "BOTH",
+        "seconds": 0.2090269000036642
+      }
+    },
+    {
+      "question": "Who handles an unexpected MFA prompt, and what is the live status of GitHub Pages?",
+      "expected": "BOTH",
+      "hybrid": {
+        "route": "BOTH",
+        "seconds": 0.20673899998655543
+      },
+      "llm-only": {
+        "route": "BOTH",
+        "seconds": 0.09775600000284612
+      }
+    },
+    {
+      "question": "Is GitHub having issues, and what details does our helpdesk need for a VPN error?",
+      "expected": "BOTH",
+      "llm-only": {
+        "route": "BOTH",
+        "seconds": 0.10044370003743097
+      },
+      "hybrid": {
+        "route": "BOTH",
+        "seconds": 0.209930999961216
+      }
+    },
+    {
+      "question": "Give me the company VPN gateway and tell me whether GitHub API Requests is degraded.",
+      "expected": "BOTH",
+      "hybrid": {
+        "route": "BOTH",
+        "seconds": 0.2260596000123769
+      },
+      "llm-only": {
+        "route": "BOTH",
+        "seconds": 0.09797820000676438
+      }
+    },
+    {
+      "question": "Is Microsoft Teams currently experiencing an outage?",
+      "expected": "OUT_OF_SCOPE",
+      "llm-only": {
+        "route": "OUT_OF_SCOPE",
+        "seconds": 0.10884360002819449
+      },
+      "hybrid": {
+        "route": "OUT_OF_SCOPE",
+        "seconds": 0.22533849999308586
+      }
+    },
+    {
+      "question": "What is the company's annual revenue?",
+      "expected": "OUT_OF_SCOPE",
+      "hybrid": {
+        "route": "OUT_OF_SCOPE",
+        "seconds": 0.22012659994652495
+      },
+      "llm-only": {
+        "route": "OUT_OF_SCOPE",
+        "seconds": 0.10813950002193451
+      }
+    },
+    {
+      "question": "Give me the status of the latest GitHub Actions run in our private repository.",
+      "expected": "OUT_OF_SCOPE",
+      "llm-only": {
+        "route": "OUT_OF_SCOPE",
+        "seconds": 0.11097330000484362
+      },
+      "hybrid": {
+        "route": "OUT_OF_SCOPE",
+        "seconds": 0.22486039996147156
+      }
+    },
+    {
+      "question": "Is our internal service desk portal down right now?",
+      "expected": "OUT_OF_SCOPE",
+      "hybrid": {
+        "route": "OUT_OF_SCOPE",
+        "seconds": 0.22211889998288825
+      },
+      "llm-only": {
+        "route": "INTERNAL",
+        "seconds": 0.08609090000391006
+      }
+    },
+    {
+      "question": "How do I write a GitHub Actions workflow for publishing documentation?",
+      "expected": "OUT_OF_SCOPE",
+      "llm-only": {
+        "route": "OUT_OF_SCOPE",
+        "seconds": 0.11152859998401254
+      },
+      "hybrid": {
+        "route": "OUT_OF_SCOPE",
+        "seconds": 0.22529129998292774
+      }
+    },
+    {
+      "question": "Is GitHub down, and what is today's Apple share price?",
+      "expected": "OUT_OF_SCOPE",
+      "hybrid": {
+        "route": "OUT_OF_SCOPE",
+        "seconds": 0.24973290000343695
+      },
+      "llm-only": {
+        "route": "OUT_OF_SCOPE",
+        "seconds": 0.10835799999767914
+      }
+    }
+  ],
+  "metrics": {
+    "llm-only": {
+      "accuracy": 0.9583333333333334,
+      "errors": 0,
+      "average_seconds": 0.13746744166322364
+    },
+    "hybrid": {
+      "accuracy": 1.0,
+      "errors": 0,
+      "average_seconds": 0.21162570000160486
+    }
+  }
+}

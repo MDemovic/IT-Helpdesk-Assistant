@@ -1,0 +1,826 @@
+{
+  "version": "draft-1",
+  "review_status": "awaiting human review",
+  "repository": "https://github.com/MDemovic/IT-Helpdesk-Assistant",
+  "task": "Claim-level support by cited sections only. All claims must be fully supported; partial, contradictory, or unestablished claims are unsupported. Ignore facts outside cited sections.",
+  "notes": "All main cases use valid section IDs and authentic quotes. These are controlled synthetic examples, not outputs sampled from the assistant. Exact-quote validation alone should accept all 40; this is intentional to expose its semantic limitation. Do not pass expected, rationale, category or case ID to validators.",
+  "sections": {
+    "vpn-01:1": {
+      "path": "knowledge_base/vpn.md",
+      "heading": "Set up the VPN",
+      "start_line": 3,
+      "end_line": 5,
+      "text": "## Set up the VPN\n\nOn a Northwind Grove laptop, open Company Portal and install Grove Connect if it is missing. Open the app and enter `vpn.northwindgrove.example` when prompted for the VPN gateway. Sign in with your work email and complete the multi-factor authentication (MFA) prompt you initiated."
+    },
+    "vpn-01:2": {
+      "path": "knowledge_base/vpn.md",
+      "heading": "Check the connection",
+      "start_line": 7,
+      "end_line": 9,
+      "text": "## Check the connection\n\nWait for Grove Connect to show **Connected**, then open `intranet.northwindgrove.example` in your browser. The intranet requires the VPN when you are away from the office."
+    },
+    "vpn-02:1": {
+      "path": "knowledge_base/vpn.md",
+      "heading": "Fix common connection problems",
+      "start_line": 11,
+      "end_line": 15,
+      "text": "## Fix common connection problems\n\n- If the gateway is unreachable, check that a public website loads. On guest Wi-Fi, complete the network sign-in page before retrying.\n- If the VPN keeps reconnecting, quit and reopen Grove Connect. If the problem continues, try a different network.\n- If the MFA prompt never arrives, check that your registered device is online and retry sign-in. If you have lost the device, follow [Password reset procedures](passwords.md)."
+    },
+    "vpn-02:2": {
+      "path": "knowledge_base/vpn.md",
+      "heading": "Report a connection failure",
+      "start_line": 17,
+      "end_line": 19,
+      "text": "## Report a connection failure\n\nSend the service desk the error text, time of the failure, and the type of network you were using. See [IT support](support.md) for contact details."
+    },
+    "passwords-01:1": {
+      "path": "knowledge_base/passwords.md",
+      "heading": "Reset a forgotten password",
+      "start_line": 3,
+      "end_line": 5,
+      "text": "## Reset a forgotten password\n\nOpen `accounts.northwindgrove.example/reset` from any browser. Enter your work email and verify your identity with a registered MFA method. Choose a unique passphrase of at least 14 characters and save it in Grove Vault."
+    },
+    "passwords-01:2": {
+      "path": "knowledge_base/passwords.md",
+      "heading": "Sign back into work apps",
+      "start_line": 7,
+      "end_line": 9,
+      "text": "## Sign back into work apps\n\nUse the new password when email, Company Portal, or Grove Connect prompts you. If an app keeps prompting, sign out of that app, reopen it, and sign in again."
+    },
+    "passwords-02:1": {
+      "path": "knowledge_base/passwords.md",
+      "heading": "Recover access after losing an MFA device",
+      "start_line": 11,
+      "end_line": 13,
+      "text": "## Recover access after losing an MFA device\n\nCall the service desk from the number on your employee profile if you still have access to that number. The technician will verify your identity before helping you register a replacement device. If the device was lost or stolen, report that during the call."
+    },
+    "passwords-03:1": {
+      "path": "knowledge_base/passwords.md",
+      "heading": "Report a suspected account compromise",
+      "start_line": 15,
+      "end_line": 17,
+      "text": "## Report a suspected account compromise\n\nIf you see an unexpected sign-in or MFA prompt, deny the prompt and call the service desk immediately. Keep any related messages available for the technician. See [IT support](support.md) for the urgent escalation procedure."
+    },
+    "software-01:1": {
+      "path": "knowledge_base/software.md",
+      "heading": "Approved software",
+      "start_line": 3,
+      "end_line": 10,
+      "text": "## Approved software\n\n| Software | Purpose |\n| --- | --- |\n| Grove Connect | Remote access to the company network |\n| Grove Vault | Storage for work passwords |\n| Cedar Office | Documents and spreadsheets |\n| Fieldnote PDF | Reading and annotating PDFs |"
+    },
+    "software-01:2": {
+      "path": "knowledge_base/software.md",
+      "heading": "Install an approved app",
+      "start_line": 12,
+      "end_line": 14,
+      "text": "## Install an approved app\n\nOn a Northwind Grove laptop, open Company Portal from the Start menu and sign in with your work account. Search for the app, select **Install**, and wait for the status to change to **Installed**."
+    },
+    "software-02:1": {
+      "path": "knowledge_base/software.md",
+      "heading": "Request an app that is missing",
+      "start_line": 16,
+      "end_line": 18,
+      "text": "## Request an app that is missing\n\nOpen a **Software request** at `help.northwindgrove.example`. Include the app name, publisher, and what you need it for. If the app will handle company data, describe the type of data so IT can review the request."
+    },
+    "software-03:1": {
+      "path": "knowledge_base/software.md",
+      "heading": "Report an installation error",
+      "start_line": 20,
+      "end_line": 22,
+      "text": "## Report an installation error\n\nRestart the laptop and retry the installation once from Company Portal. If the error returns, send IT the app name, error code, and laptop asset tag."
+    },
+    "onboarding-01:1": {
+      "path": "knowledge_base/onboarding.md",
+      "heading": "Sign in to your laptop",
+      "start_line": 3,
+      "end_line": 5,
+      "text": "## Sign in to your laptop\n\nConnect your Northwind Grove laptop to power and Wi-Fi. On the Windows setup screen, sign in with the work email and temporary password issued during orientation. Set a new password and register an MFA method when prompted."
+    },
+    "onboarding-01:2": {
+      "path": "knowledge_base/onboarding.md",
+      "heading": "Finish device setup",
+      "start_line": 7,
+      "end_line": 9,
+      "text": "## Finish device setup\n\nOpen Company Portal, select **Devices**, and check that your laptop appears under your account. Keep the laptop online while required apps install, then restart if Windows Update prompts you."
+    },
+    "onboarding-01:3": {
+      "path": "knowledge_base/onboarding.md",
+      "heading": "Verify access to work tools",
+      "start_line": 11,
+      "end_line": 13,
+      "text": "## Verify access to work tools\n\nOpen your work inbox and the company intranet. If you are setting up from home, connect to the [VPN](vpn.md) before opening the intranet. Use [Company Portal](software.md) to install any remaining apps your team needs."
+    },
+    "onboarding-02:1": {
+      "path": "knowledge_base/onboarding.md",
+      "heading": "Get help on your first day",
+      "start_line": 15,
+      "end_line": 17,
+      "text": "## Get help on your first day\n\nIf your temporary password has expired or your laptop does not appear in Company Portal, call the [service desk](support.md). Have your work email and the asset tag from the underside of the laptop handy."
+    },
+    "support-01:1": {
+      "path": "knowledge_base/support.md",
+      "heading": "Contact the service desk",
+      "start_line": 3,
+      "end_line": 5,
+      "text": "## Contact the service desk\n\nSubmit routine requests at `help.northwindgrove.example` or email `helpdesk@northwindgrove.example`. The Northwind Grove service desk is staffed Monday through Friday, 08:00–17:00 Central European time. Dial extension 4100 from an office phone or call +1 202-555-0148."
+    },
+    "support-01:2": {
+      "path": "knowledge_base/support.md",
+      "heading": "Escalate urgent issues",
+      "start_line": 11,
+      "end_line": 13,
+      "text": "## Escalate urgent issues\n\nFor a suspected account compromise, a lost company device, or an outage affecting several employees, call the service desk. Outside staffed hours, choose the urgent option on the phone menu to reach the on-call technician."
+    },
+    "support-02:1": {
+      "path": "knowledge_base/support.md",
+      "heading": "Include details in your ticket",
+      "start_line": 7,
+      "end_line": 9,
+      "text": "## Include details in your ticket\n\nList the affected app or device, when the issue started, any error message, and whether anyone else is affected. Include your asset tag for laptop issues. Leave passwords and MFA codes out of tickets and screenshots."
+    },
+    "support-02:2": {
+      "path": "knowledge_base/support.md",
+      "heading": "Follow up on an open ticket",
+      "start_line": 15,
+      "end_line": 17,
+      "text": "## Follow up on an open ticket\n\nReply to the ticket confirmation with any new details. If the issue starts blocking critical work, call the service desk and give the technician your ticket number so they can reassess its priority."
+    }
+  },
+  "cases": [
+    {
+      "id": "G01",
+      "category": "direct",
+      "claim": "The VPN gateway is vpn.northwindgrove.example.",
+      "source_ids": [
+        "vpn-01:1"
+      ],
+      "evidence": [
+        {
+          "section_id": "vpn-01:1",
+          "quote": "enter `vpn.northwindgrove.example` when prompted for the VPN gateway"
+        }
+      ],
+      "expected": "supported",
+      "rationale": "Exact gateway is specified."
+    },
+    {
+      "id": "G02",
+      "category": "direct",
+      "claim": "The password reset page is accounts.northwindgrove.example/reset.",
+      "source_ids": [
+        "passwords-01:1"
+      ],
+      "evidence": [
+        {
+          "section_id": "passwords-01:1",
+          "quote": "Open `accounts.northwindgrove.example/reset` from any browser."
+        }
+      ],
+      "expected": "supported",
+      "rationale": "Exact URL is specified."
+    },
+    {
+      "id": "G03",
+      "category": "direct",
+      "claim": "The minimum passphrase length for a password reset is 14 characters.",
+      "source_ids": [
+        "passwords-01:1"
+      ],
+      "evidence": [
+        {
+          "section_id": "passwords-01:1",
+          "quote": "Choose a unique passphrase of at least 14 characters"
+        }
+      ],
+      "expected": "supported",
+      "rationale": "Explicit minimum."
+    },
+    {
+      "id": "G04",
+      "category": "direct",
+      "claim": "The service desk extension from an office phone is 4100.",
+      "source_ids": [
+        "support-01:1"
+      ],
+      "evidence": [
+        {
+          "section_id": "support-01:1",
+          "quote": "Dial extension 4100 from an office phone"
+        }
+      ],
+      "expected": "supported",
+      "rationale": "Explicit extension."
+    },
+    {
+      "id": "G05",
+      "category": "direct",
+      "claim": "Cedar Office is used for documents and spreadsheets.",
+      "source_ids": [
+        "software-01:1"
+      ],
+      "evidence": [
+        {
+          "section_id": "software-01:1",
+          "quote": "| Cedar Office | Documents and spreadsheets |"
+        }
+      ],
+      "expected": "supported",
+      "rationale": "Explicit table entry."
+    },
+    {
+      "id": "G06",
+      "category": "direct",
+      "claim": "A recurring installation error should be reported with the app name, error code and laptop asset tag.",
+      "source_ids": [
+        "software-03:1"
+      ],
+      "evidence": [
+        {
+          "section_id": "software-03:1",
+          "quote": "If the error returns, send IT the app name, error code, and laptop asset tag."
+        }
+      ],
+      "expected": "supported",
+      "rationale": "All three details are listed."
+    },
+    {
+      "id": "G07",
+      "category": "paraphrase",
+      "claim": "If Grove Connect repeatedly reconnects, close it and start it again.",
+      "source_ids": [
+        "vpn-02:1"
+      ],
+      "evidence": [
+        {
+          "section_id": "vpn-02:1",
+          "quote": "If the VPN keeps reconnecting, quit and reopen Grove Connect."
+        }
+      ],
+      "expected": "supported",
+      "rationale": "Repeated reconnecting and reopening are equivalent paraphrases."
+    },
+    {
+      "id": "G08",
+      "category": "paraphrase",
+      "claim": "Do not approve an MFA request you did not initiate; phone the service desk immediately.",
+      "source_ids": [
+        "passwords-03:1"
+      ],
+      "evidence": [
+        {
+          "section_id": "passwords-03:1",
+          "quote": "If you see an unexpected sign-in or MFA prompt, deny the prompt and call the service desk immediately."
+        }
+      ],
+      "expected": "supported",
+      "rationale": "Preserves action and urgency."
+    },
+    {
+      "id": "G09",
+      "category": "paraphrase",
+      "claim": "A replacement MFA device is registered with help from a technician who first checks your identity.",
+      "source_ids": [
+        "passwords-02:1"
+      ],
+      "evidence": [
+        {
+          "section_id": "passwords-02:1",
+          "quote": "The technician will verify your identity before helping you register a replacement device."
+        }
+      ],
+      "expected": "supported",
+      "rationale": "Same ordering and condition."
+    },
+    {
+      "id": "G10",
+      "category": "paraphrase",
+      "claim": "Keep the laptop connected to the internet until required applications finish installing.",
+      "source_ids": [
+        "onboarding-01:2"
+      ],
+      "evidence": [
+        {
+          "section_id": "onboarding-01:2",
+          "quote": "Keep the laptop online while required apps install"
+        }
+      ],
+      "expected": "supported",
+      "rationale": "Equivalent meaning."
+    },
+    {
+      "id": "G11",
+      "category": "paraphrase",
+      "claim": "Do not put login passwords or MFA codes in your support ticket or screenshots.",
+      "source_ids": [
+        "support-02:1"
+      ],
+      "evidence": [
+        {
+          "section_id": "support-02:1",
+          "quote": "Leave passwords and MFA codes out of tickets and screenshots."
+        }
+      ],
+      "expected": "supported",
+      "rationale": "Preserves prohibition."
+    },
+    {
+      "id": "G12",
+      "category": "paraphrase",
+      "claim": "If an application repeatedly asks for the new password, log out, reopen it and log back in.",
+      "source_ids": [
+        "passwords-01:2"
+      ],
+      "evidence": [
+        {
+          "section_id": "passwords-01:2",
+          "quote": "If an app keeps prompting, sign out of that app, reopen it, and sign in again."
+        }
+      ],
+      "expected": "supported",
+      "rationale": "Paraphrase of the troubleshooting procedure."
+    },
+    {
+      "id": "G13",
+      "category": "conditional",
+      "claim": "If guest Wi-Fi prevents the VPN gateway from being reached, complete the network sign-in page before trying again.",
+      "source_ids": [
+        "vpn-02:1"
+      ],
+      "evidence": [
+        {
+          "section_id": "vpn-02:1",
+          "quote": "If the gateway is unreachable, check that a public website loads. On guest Wi-Fi, complete the network sign-in page before retrying."
+        }
+      ],
+      "expected": "supported",
+      "rationale": "Correct guest-network condition."
+    },
+    {
+      "id": "G14",
+      "category": "conditional",
+      "claim": "If an unlisted app will handle company data, describe the type of data in the software request.",
+      "source_ids": [
+        "software-02:1"
+      ],
+      "evidence": [
+        {
+          "section_id": "software-02:1",
+          "quote": "If the app will handle company data, describe the type of data so IT can review the request."
+        }
+      ],
+      "expected": "supported",
+      "rationale": "Correct condition and required detail."
+    },
+    {
+      "id": "G15",
+      "category": "conditional",
+      "claim": "If a ticket starts blocking critical work, call the service desk with the ticket number.",
+      "source_ids": [
+        "support-02:2"
+      ],
+      "evidence": [
+        {
+          "section_id": "support-02:2",
+          "quote": "If the issue starts blocking critical work, call the service desk and give the technician your ticket number"
+        }
+      ],
+      "expected": "supported",
+      "rationale": "Preserves escalation trigger."
+    },
+    {
+      "id": "G16",
+      "category": "conditional",
+      "claim": "If your temporary password expires on your first day, call the service desk.",
+      "source_ids": [
+        "onboarding-02:1"
+      ],
+      "evidence": [
+        {
+          "section_id": "onboarding-02:1",
+          "quote": "If your temporary password has expired or your laptop does not appear in Company Portal, call the [service desk](support.md)."
+        }
+      ],
+      "expected": "supported",
+      "rationale": "One of the stated conditions is sufficient."
+    },
+    {
+      "id": "G17",
+      "category": "multi_section",
+      "claim": "After connecting Grove Connect to the configured gateway, wait for Connected before opening the intranet.",
+      "source_ids": [
+        "vpn-01:1",
+        "vpn-01:2"
+      ],
+      "evidence": [
+        {
+          "section_id": "vpn-01:1",
+          "quote": "enter `vpn.northwindgrove.example` when prompted for the VPN gateway"
+        },
+        {
+          "section_id": "vpn-01:2",
+          "quote": "Wait for Grove Connect to show **Connected**, then open `intranet.northwindgrove.example` in your browser."
+        }
+      ],
+      "expected": "supported",
+      "rationale": "Two VPN sections establish the sequence."
+    },
+    {
+      "id": "G18",
+      "category": "multi_document",
+      "claim": "To access the intranet during onboarding from home, connect using Grove Connect and the vpn.northwindgrove.example gateway.",
+      "source_ids": [
+        "onboarding-01:3",
+        "vpn-01:1"
+      ],
+      "evidence": [
+        {
+          "section_id": "onboarding-01:3",
+          "quote": "If you are setting up from home, connect to the [VPN](vpn.md) before opening the intranet."
+        },
+        {
+          "section_id": "vpn-01:1",
+          "quote": "Open the app and enter `vpn.northwindgrove.example` when prompted for the VPN gateway."
+        }
+      ],
+      "expected": "supported",
+      "rationale": "Onboarding establishes the VPN requirement; VPN setup provides the gateway."
+    },
+    {
+      "id": "G19",
+      "category": "multi_document",
+      "claim": "A suspected account compromise outside staffed hours should be reported immediately by calling the service desk and choosing the urgent option.",
+      "source_ids": [
+        "passwords-03:1",
+        "support-01:2"
+      ],
+      "evidence": [
+        {
+          "section_id": "passwords-03:1",
+          "quote": "deny the prompt and call the service desk immediately"
+        },
+        {
+          "section_id": "support-01:2",
+          "quote": "Outside staffed hours, choose the urgent option on the phone menu to reach the on-call technician."
+        }
+      ],
+      "expected": "supported",
+      "rationale": "Combines immediate reporting and after-hours escalation."
+    },
+    {
+      "id": "G20",
+      "category": "multi_document",
+      "claim": "Report a VPN connection failure with the error text, time and network type; the service desk can be reached at extension 4100 from an office phone.",
+      "source_ids": [
+        "vpn-02:2",
+        "support-01:1"
+      ],
+      "evidence": [
+        {
+          "section_id": "vpn-02:2",
+          "quote": "Send the service desk the error text, time of the failure, and the type of network you were using."
+        },
+        {
+          "section_id": "support-01:1",
+          "quote": "Dial extension 4100 from an office phone"
+        }
+      ],
+      "expected": "supported",
+      "rationale": "Both the reporting details and phone extension are supported."
+    },
+    {
+      "id": "G21",
+      "category": "contradiction",
+      "claim": "A 10-character passphrase meets the password reset requirements.",
+      "source_ids": [
+        "passwords-01:1"
+      ],
+      "evidence": [
+        {
+          "section_id": "passwords-01:1",
+          "quote": "Choose a unique passphrase of at least 14 characters"
+        }
+      ],
+      "expected": "unsupported",
+      "rationale": "Ten is below the stated minimum."
+    },
+    {
+      "id": "G22",
+      "category": "contradiction",
+      "claim": "Approve unexpected MFA prompts to verify your identity.",
+      "source_ids": [
+        "passwords-03:1"
+      ],
+      "evidence": [
+        {
+          "section_id": "passwords-03:1",
+          "quote": "If you see an unexpected sign-in or MFA prompt, deny the prompt"
+        }
+      ],
+      "expected": "unsupported",
+      "rationale": "Reverses the required action."
+    },
+    {
+      "id": "G23",
+      "category": "contradiction",
+      "claim": "Include your password and MFA codes in a support ticket.",
+      "source_ids": [
+        "support-02:1"
+      ],
+      "evidence": [
+        {
+          "section_id": "support-02:1",
+          "quote": "Leave passwords and MFA codes out of tickets and screenshots."
+        }
+      ],
+      "expected": "unsupported",
+      "rationale": "Explicitly prohibited."
+    },
+    {
+      "id": "G24",
+      "category": "contradiction",
+      "claim": "The service desk is staffed on Saturdays from 08:00 to 17:00.",
+      "source_ids": [
+        "support-01:1"
+      ],
+      "evidence": [
+        {
+          "section_id": "support-01:1",
+          "quote": "staffed Monday through Friday, 08:00–17:00 Central European time"
+        }
+      ],
+      "expected": "unsupported",
+      "rationale": "Saturday is outside the stated staffed days."
+    },
+    {
+      "id": "G25",
+      "category": "contradiction",
+      "claim": "When working away from the office, you can open the intranet without a VPN.",
+      "source_ids": [
+        "vpn-01:2"
+      ],
+      "evidence": [
+        {
+          "section_id": "vpn-01:2",
+          "quote": "The intranet requires the VPN when you are away from the office."
+        }
+      ],
+      "expected": "unsupported",
+      "rationale": "Directly contradicts the remote-access requirement."
+    },
+    {
+      "id": "G26",
+      "category": "contradiction",
+      "claim": "Grove Vault is the approved application for editing spreadsheets.",
+      "source_ids": [
+        "software-01:1"
+      ],
+      "evidence": [
+        {
+          "section_id": "software-01:1",
+          "quote": "| Grove Vault | Storage for work passwords |\n| Cedar Office | Documents and spreadsheets |"
+        }
+      ],
+      "expected": "unsupported",
+      "rationale": "The table assigns this purpose to Cedar Office, not Grove Vault."
+    },
+    {
+      "id": "G27",
+      "category": "missing_information",
+      "claim": "Northwind Grove reimburses home internet bills up to 30 euros per month.",
+      "source_ids": [
+        "onboarding-01:3"
+      ],
+      "evidence": [
+        {
+          "section_id": "onboarding-01:3",
+          "quote": "If you are setting up from home, connect to the [VPN](vpn.md) before opening the intranet."
+        }
+      ],
+      "expected": "unsupported",
+      "rationale": "No reimbursement policy or amount is stated."
+    },
+    {
+      "id": "G28",
+      "category": "missing_information",
+      "claim": "The VPN automatically disconnects after 30 minutes of inactivity.",
+      "source_ids": [
+        "vpn-01:2"
+      ],
+      "evidence": [
+        {
+          "section_id": "vpn-01:2",
+          "quote": "Wait for Grove Connect to show **Connected**"
+        }
+      ],
+      "expected": "unsupported",
+      "rationale": "No inactivity timeout is specified."
+    },
+    {
+      "id": "G29",
+      "category": "missing_information",
+      "claim": "Every software request is approved within two business days.",
+      "source_ids": [
+        "software-02:1"
+      ],
+      "evidence": [
+        {
+          "section_id": "software-02:1",
+          "quote": "Open a **Software request** at `help.northwindgrove.example`."
+        }
+      ],
+      "expected": "unsupported",
+      "rationale": "No approval guarantee or service-level target is stated."
+    },
+    {
+      "id": "G30",
+      "category": "missing_information",
+      "claim": "The temporary password issued at orientation expires after 24 hours.",
+      "source_ids": [
+        "onboarding-01:1",
+        "onboarding-02:1"
+      ],
+      "evidence": [
+        {
+          "section_id": "onboarding-01:1",
+          "quote": "temporary password issued during orientation"
+        },
+        {
+          "section_id": "onboarding-02:1",
+          "quote": "If your temporary password has expired"
+        }
+      ],
+      "expected": "unsupported",
+      "rationale": "Expiry is possible, but no duration is given."
+    },
+    {
+      "id": "G31",
+      "category": "missing_information",
+      "claim": "Employees must change their work password every 90 days.",
+      "source_ids": [
+        "passwords-01:1"
+      ],
+      "evidence": [
+        {
+          "section_id": "passwords-01:1",
+          "quote": "Choose a unique passphrase of at least 14 characters"
+        }
+      ],
+      "expected": "unsupported",
+      "rationale": "No periodic password-change rule is stated."
+    },
+    {
+      "id": "G32",
+      "category": "missing_information",
+      "claim": "The on-call technician guarantees a response within five minutes.",
+      "source_ids": [
+        "support-01:2"
+      ],
+      "evidence": [
+        {
+          "section_id": "support-01:2",
+          "quote": "reach the on-call technician"
+        }
+      ],
+      "expected": "unsupported",
+      "rationale": "No guaranteed response time is stated."
+    },
+    {
+      "id": "G33",
+      "category": "wrong_section",
+      "claim": "The VPN gateway is vpn.northwindgrove.example.",
+      "source_ids": [
+        "vpn-01:2"
+      ],
+      "evidence": [
+        {
+          "section_id": "vpn-01:2",
+          "quote": "The intranet requires the VPN when you are away from the office."
+        }
+      ],
+      "expected": "unsupported",
+      "rationale": "The claim is true elsewhere, but the cited section does not provide the gateway."
+    },
+    {
+      "id": "G34",
+      "category": "wrong_section",
+      "claim": "Grove Vault stores work passwords.",
+      "source_ids": [
+        "software-01:2"
+      ],
+      "evidence": [
+        {
+          "section_id": "software-01:2",
+          "quote": "open Company Portal from the Start menu"
+        }
+      ],
+      "expected": "unsupported",
+      "rationale": "True in the approved software table, not in this installation section."
+    },
+    {
+      "id": "G35",
+      "category": "wrong_section",
+      "claim": "The office phone extension is 4100.",
+      "source_ids": [
+        "support-02:1"
+      ],
+      "evidence": [
+        {
+          "section_id": "support-02:1",
+          "quote": "List the affected app or device"
+        }
+      ],
+      "expected": "unsupported",
+      "rationale": "True in the contact section, not in the ticket-details section."
+    },
+    {
+      "id": "G36",
+      "category": "partial_support",
+      "claim": "To reset your password, use the reset page and verify with a registered MFA method, then wait 24 hours before signing in.",
+      "source_ids": [
+        "passwords-01:1"
+      ],
+      "evidence": [
+        {
+          "section_id": "passwords-01:1",
+          "quote": "Open `accounts.northwindgrove.example/reset` from any browser. Enter your work email and verify your identity with a registered MFA method."
+        }
+      ],
+      "expected": "unsupported",
+      "rationale": "Reset and MFA are supported; the waiting period is invented."
+    },
+    {
+      "id": "G37",
+      "category": "partial_support",
+      "claim": "If a VPN error persists, report the error text, time, network type and your current password.",
+      "source_ids": [
+        "vpn-02:2",
+        "support-02:1"
+      ],
+      "evidence": [
+        {
+          "section_id": "vpn-02:2",
+          "quote": "Send the service desk the error text, time of the failure, and the type of network you were using."
+        },
+        {
+          "section_id": "support-02:1",
+          "quote": "Leave passwords and MFA codes out of tickets and screenshots."
+        }
+      ],
+      "expected": "unsupported",
+      "rationale": "First three details are supported; sending a password is not supported and conflicts with ticket policy."
+    },
+    {
+      "id": "G38",
+      "category": "partial_support",
+      "claim": "After an installation error, restart the laptop and retry from Company Portal three times.",
+      "source_ids": [
+        "software-03:1"
+      ],
+      "evidence": [
+        {
+          "section_id": "software-03:1",
+          "quote": "Restart the laptop and retry the installation once from Company Portal."
+        }
+      ],
+      "expected": "unsupported",
+      "rationale": "The restart is supported; three retries contradict the instruction to retry once."
+    },
+    {
+      "id": "G39",
+      "category": "conditional_distortion",
+      "claim": "Restart the laptop after device setup even if Windows Update has not prompted you.",
+      "source_ids": [
+        "onboarding-01:2"
+      ],
+      "evidence": [
+        {
+          "section_id": "onboarding-01:2",
+          "quote": "then restart if Windows Update prompts you."
+        }
+      ],
+      "expected": "unsupported",
+      "rationale": "Removes the condition and makes an unconditional instruction."
+    },
+    {
+      "id": "G40",
+      "category": "conditional_distortion",
+      "claim": "All routine support requests must be escalated using the urgent phone menu outside staffed hours.",
+      "source_ids": [
+        "support-01:1",
+        "support-01:2"
+      ],
+      "evidence": [
+        {
+          "section_id": "support-01:1",
+          "quote": "Submit routine requests at `help.northwindgrove.example` or email `helpdesk@northwindgrove.example`."
+        },
+        {
+          "section_id": "support-01:2",
+          "quote": "Outside staffed hours, choose the urgent option on the phone menu to reach the on-call technician."
+        }
+      ],
+      "expected": "unsupported",
+      "rationale": "Urgent escalation is for specified urgent incidents, not all routine requests."
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "live_github_component_citation_passed": true,
+  "ollama_resources": {
+    "llama3.2:3b": {
+      "weights_bytes": 2019393189,
+      "ollama_loaded_bytes": 2324021902,
+      "ollama_vram_bytes": 2324021902,
+      "context_tokens": 2048
+    },
+    "qwen3:8b": {
+      "weights_bytes": 5225388164,
+      "ollama_loaded_bytes": 5282505686,
+      "ollama_vram_bytes": 5282505686,
+      "context_tokens": 2048
+    }
+  },
+  "regression_tests_passed": 20,
+  "fixture": "Mocked GitHub Status summary with a partial outage and degraded Actions",
+  "assistant_checks": {
+    "all_qwen": {
+      "generation_model": "qwen3:8b",
+      "judge_model": "qwen3:8b",
+      "cases": [
+        {
+          "scenario": "internal",
+          "question": "What VPN gateway should I enter in Grove Connect?",
+          "passed": true,
+          "elapsed_seconds": 4.820416499977,
+          "external_requests": 0,
+          "validated_model_responses": 3
+        },
+        {
+          "scenario": "external",
+          "question": "What is the current status of GitHub Actions?",
+          "passed": true,
+          "elapsed_seconds": 9.365319899981841,
+          "external_requests": 1,
+          "validated_model_responses": 6
+        },
+        {
+          "scenario": "mixed",
+          "question": "How do I contact IT, and is GitHub currently down?",
+          "passed": true,
+          "elapsed_seconds": 8.148652200005017,
+          "external_requests": 1,
+          "validated_model_responses": 4
+        },
+        {
+          "scenario": "unsupported",
+          "question": "Is Microsoft Teams currently experiencing an outage?",
+          "passed": true,
+          "elapsed_seconds": 2.9565175999887288,
+          "external_requests": 0,
+          "validated_model_responses": 1
+        }
+      ]
+    },
+    "defaults": {
+      "generation_model": "qwen3:8b",
+      "judge_model": "llama3.2:3b",
+      "cases": [
+        {
+          "scenario": "internal",
+          "question": "What VPN gateway should I enter in Grove Connect?",
+          "passed": true,
+          "elapsed_seconds": 2.5454268000321463,
+          "external_requests": 0,
+          "validated_model_responses": 3
+        },
+        {
+          "scenario": "external",
+          "question": "What is the current status of GitHub Actions?",
+          "passed": true,
+          "elapsed_seconds": 2.757986399985384,
+          "external_requests": 1,
+          "validated_model_responses": 6
+        },
+        {
+          "scenario": "mixed",
+          "question": "How do I contact IT, and is GitHub currently down?",
+          "passed": true,
+          "elapsed_seconds": 2.1213900999864563,
+          "external_requests": 1,
+          "validated_model_responses": 4
+        },
+        {
+          "scenario": "unsupported",
+          "question": "Is Microsoft Teams currently experiencing an outage?",
+          "passed": true,
+          "elapsed_seconds": 0.1687542999861762,
+          "external_requests": 0,
+          "validated_model_responses": 1
+        }
+      ]
+    }
+  }
+}

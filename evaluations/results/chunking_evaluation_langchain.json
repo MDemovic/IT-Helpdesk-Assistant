@@ -1,0 +1,2915 @@
+{
+  "case_count": 20,
+  "top_k_chunks": 3,
+  "max_embedding_tokens": 256,
+  "max_acceptable_drop": 0.05,
+  "acceptance_metrics": [
+    "top1_hit",
+    "recall_at_3",
+    "full_coverage_at_3"
+  ],
+  "langchain_text_splitters_version": "1.2.0",
+  "source_sha256": {
+    "knowledge_base/onboarding.md": "bb00091b77f1239062eb4c8d553846eea98af093cdb076b47463841acbe7cb17",
+    "knowledge_base/passwords.md": "73fafbac235430872bdd1396ee71618befa3210539ba7b144b61f5349e5030b5",
+    "knowledge_base/software.md": "ad593bc81425d9a6453a996c296f77ba8b01ad7e7fb666b24e8b4888be172bb6",
+    "knowledge_base/support.md": "78aeb242880957bb334e4d8ca0fc158da8b0f0bb008cadb98c60973e3668f791",
+    "knowledge_base/vpn.md": "14d348a1e34e27a2ae6e9ce2afae971c5da96a38d717c6104e524d9034a38dfa"
+  },
+  "parser_function_lines_excluding_blank_and_comments": {
+    "deterministic": 60,
+    "experimental_adapter": 45
+  },
+  "methods": {
+    "deterministic": {
+      "metrics": {
+        "top1_hit": 0.75,
+        "recall_at_3": 1.0,
+        "full_coverage_at_3": 1,
+        "precision_at_3": 0.23583333333333334,
+        "mean_chunking_seconds": 0.00615797999004523,
+        "identical_runs": true
+      },
+      "runs": [
+        {
+          "seconds": 0.004848299955483526,
+          "sha256": "9352e82fdf7be568eefca12ef676c7e6cdfc60ae102a4441c29f192e4bf358c0",
+          "chunk_count": 13,
+          "mean_tokens": 94.23076923076923,
+          "max_tokens": 236,
+          "fallbacks": [],
+          "layout": {
+            "onboarding-01": [
+              "Sign in to your laptop"
+            ],
+            "onboarding-02": [
+              "Finish device setup",
+              "Verify access to work tools"
+            ],
+            "onboarding-03": [
+              "Get help on your first day"
+            ],
+            "passwords-01": [
+              "Reset a forgotten password",
+              "Sign back into work apps"
+            ],
+            "passwords-02": [
+              "Recover access after losing an MFA device",
+              "Report a suspected account compromise"
+            ],
+            "software-01": [
+              "Approved software",
+              "Install an approved app"
+            ],
+            "software-02": [
+              "Request an app that is missing"
+            ],
+            "software-03": [
+              "Report an installation error"
+            ],
+            "support-01": [
+              "Contact the service desk"
+            ],
+            "support-02": [
+              "Include details in your ticket"
+            ],
+            "support-03": [
+              "Escalate urgent issues",
+              "Follow up on an open ticket"
+            ],
+            "vpn-01": [
+              "Set up the VPN",
+              "Check the connection",
+              "Fix common connection problems"
+            ],
+            "vpn-02": [
+              "Report a connection failure"
+            ]
+          }
+        },
+        {
+          "seconds": 0.02928379998775199,
+          "sha256": "9352e82fdf7be568eefca12ef676c7e6cdfc60ae102a4441c29f192e4bf358c0",
+          "chunk_count": 13,
+          "mean_tokens": 94.23076923076923,
+          "max_tokens": 236,
+          "fallbacks": []
+        },
+        {
+          "seconds": 0.004849099961575121,
+          "sha256": "9352e82fdf7be568eefca12ef676c7e6cdfc60ae102a4441c29f192e4bf358c0",
+          "chunk_count": 13,
+          "mean_tokens": 94.23076923076923,
+          "max_tokens": 236,
+          "fallbacks": []
+        },
+        {
+          "seconds": 0.004529599973466247,
+          "sha256": "9352e82fdf7be568eefca12ef676c7e6cdfc60ae102a4441c29f192e4bf358c0",
+          "chunk_count": 13,
+          "mean_tokens": 94.23076923076923,
+          "max_tokens": 236,
+          "fallbacks": []
+        },
+        {
+          "seconds": 0.004467999970074743,
+          "sha256": "9352e82fdf7be568eefca12ef676c7e6cdfc60ae102a4441c29f192e4bf358c0",
+          "chunk_count": 13,
+          "mean_tokens": 94.23076923076923,
+          "max_tokens": 236,
+          "fallbacks": []
+        },
+        {
+          "seconds": 0.004664599953684956,
+          "sha256": "9352e82fdf7be568eefca12ef676c7e6cdfc60ae102a4441c29f192e4bf358c0",
+          "chunk_count": 13,
+          "mean_tokens": 94.23076923076923,
+          "max_tokens": 236,
+          "fallbacks": []
+        },
+        {
+          "seconds": 0.004439899988938123,
+          "sha256": "9352e82fdf7be568eefca12ef676c7e6cdfc60ae102a4441c29f192e4bf358c0",
+          "chunk_count": 13,
+          "mean_tokens": 94.23076923076923,
+          "max_tokens": 236,
+          "fallbacks": []
+        },
+        {
+          "seconds": 0.00443139998242259,
+          "sha256": "9352e82fdf7be568eefca12ef676c7e6cdfc60ae102a4441c29f192e4bf358c0",
+          "chunk_count": 13,
+          "mean_tokens": 94.23076923076923,
+          "max_tokens": 236,
+          "fallbacks": []
+        },
+        {
+          "seconds": 0.004703200014773756,
+          "sha256": "9352e82fdf7be568eefca12ef676c7e6cdfc60ae102a4441c29f192e4bf358c0",
+          "chunk_count": 13,
+          "mean_tokens": 94.23076923076923,
+          "max_tokens": 236,
+          "fallbacks": []
+        },
+        {
+          "seconds": 0.004287999996449798,
+          "sha256": "9352e82fdf7be568eefca12ef676c7e6cdfc60ae102a4441c29f192e4bf358c0",
+          "chunk_count": 13,
+          "mean_tokens": 94.23076923076923,
+          "max_tokens": 236,
+          "fallbacks": []
+        },
+        {
+          "seconds": 0.004393800045363605,
+          "sha256": "9352e82fdf7be568eefca12ef676c7e6cdfc60ae102a4441c29f192e4bf358c0",
+          "chunk_count": 13,
+          "mean_tokens": 94.23076923076923,
+          "max_tokens": 236,
+          "fallbacks": []
+        },
+        {
+          "seconds": 0.004318000050261617,
+          "sha256": "9352e82fdf7be568eefca12ef676c7e6cdfc60ae102a4441c29f192e4bf358c0",
+          "chunk_count": 13,
+          "mean_tokens": 94.23076923076923,
+          "max_tokens": 236,
+          "fallbacks": []
+        },
+        {
+          "seconds": 0.0043382000294514,
+          "sha256": "9352e82fdf7be568eefca12ef676c7e6cdfc60ae102a4441c29f192e4bf358c0",
+          "chunk_count": 13,
+          "mean_tokens": 94.23076923076923,
+          "max_tokens": 236,
+          "fallbacks": []
+        },
+        {
+          "seconds": 0.004354099975898862,
+          "sha256": "9352e82fdf7be568eefca12ef676c7e6cdfc60ae102a4441c29f192e4bf358c0",
+          "chunk_count": 13,
+          "mean_tokens": 94.23076923076923,
+          "max_tokens": 236,
+          "fallbacks": []
+        },
+        {
+          "seconds": 0.004459699965082109,
+          "sha256": "9352e82fdf7be568eefca12ef676c7e6cdfc60ae102a4441c29f192e4bf358c0",
+          "chunk_count": 13,
+          "mean_tokens": 94.23076923076923,
+          "max_tokens": 236,
+          "fallbacks": []
+        }
+      ],
+      "predictions": [
+        {
+          "question": "How do I configure Grove Connect for remote access?",
+          "expected": [
+            [
+              "knowledge_base/vpn.md",
+              "Set up the VPN"
+            ]
+          ],
+          "retrieved_sections": [
+            [
+              "knowledge_base/onboarding.md",
+              "Sign in to your laptop"
+            ],
+            [
+              "knowledge_base/software.md",
+              "Approved software"
+            ],
+            [
+              "knowledge_base/software.md",
+              "Install an approved app"
+            ],
+            [
+              "knowledge_base/vpn.md",
+              "Check the connection"
+            ],
+            [
+              "knowledge_base/vpn.md",
+              "Fix common connection problems"
+            ],
+            [
+              "knowledge_base/vpn.md",
+              "Set up the VPN"
+            ]
+          ],
+          "chunk_ids": [
+            "vpn-01",
+            "onboarding-01",
+            "software-01"
+          ],
+          "top1_hit": true,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.16666666666666666,
+          "full_coverage_at_3": true
+        },
+        {
+          "question": "How can I verify that the VPN connection works?",
+          "expected": [
+            [
+              "knowledge_base/vpn.md",
+              "Check the connection"
+            ]
+          ],
+          "retrieved_sections": [
+            [
+              "knowledge_base/support.md",
+              "Escalate urgent issues"
+            ],
+            [
+              "knowledge_base/support.md",
+              "Follow up on an open ticket"
+            ],
+            [
+              "knowledge_base/vpn.md",
+              "Check the connection"
+            ],
+            [
+              "knowledge_base/vpn.md",
+              "Fix common connection problems"
+            ],
+            [
+              "knowledge_base/vpn.md",
+              "Report a connection failure"
+            ],
+            [
+              "knowledge_base/vpn.md",
+              "Set up the VPN"
+            ]
+          ],
+          "chunk_ids": [
+            "vpn-02",
+            "vpn-01",
+            "support-03"
+          ],
+          "top1_hit": false,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.16666666666666666,
+          "full_coverage_at_3": true
+        },
+        {
+          "question": "The VPN keeps reconnecting on guest Wi-Fi. What can I try?",
+          "expected": [
+            [
+              "knowledge_base/vpn.md",
+              "Fix common connection problems"
+            ]
+          ],
+          "retrieved_sections": [
+            [
+              "knowledge_base/onboarding.md",
+              "Sign in to your laptop"
+            ],
+            [
+              "knowledge_base/vpn.md",
+              "Check the connection"
+            ],
+            [
+              "knowledge_base/vpn.md",
+              "Fix common connection problems"
+            ],
+            [
+              "knowledge_base/vpn.md",
+              "Report a connection failure"
+            ],
+            [
+              "knowledge_base/vpn.md",
+              "Set up the VPN"
+            ]
+          ],
+          "chunk_ids": [
+            "vpn-01",
+            "vpn-02",
+            "onboarding-01"
+          ],
+          "top1_hit": true,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.2,
+          "full_coverage_at_3": true
+        },
+        {
+          "question": "What information should I send IT when my VPN fails?",
+          "expected": [
+            [
+              "knowledge_base/vpn.md",
+              "Report a connection failure"
+            ]
+          ],
+          "retrieved_sections": [
+            [
+              "knowledge_base/support.md",
+              "Escalate urgent issues"
+            ],
+            [
+              "knowledge_base/support.md",
+              "Follow up on an open ticket"
+            ],
+            [
+              "knowledge_base/vpn.md",
+              "Check the connection"
+            ],
+            [
+              "knowledge_base/vpn.md",
+              "Fix common connection problems"
+            ],
+            [
+              "knowledge_base/vpn.md",
+              "Report a connection failure"
+            ],
+            [
+              "knowledge_base/vpn.md",
+              "Set up the VPN"
+            ]
+          ],
+          "chunk_ids": [
+            "vpn-02",
+            "vpn-01",
+            "support-03"
+          ],
+          "top1_hit": true,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.16666666666666666,
+          "full_coverage_at_3": true
+        },
+        {
+          "question": "On my first day working from home, how do I open the intranet and which VPN gateway should I enter?",
+          "expected": [
+            [
+              "knowledge_base/onboarding.md",
+              "Verify access to work tools"
+            ],
+            [
+              "knowledge_base/vpn.md",
+              "Set up the VPN"
+            ]
+          ],
+          "retrieved_sections": [
+            [
+              "knowledge_base/onboarding.md",
+              "Finish device setup"
+            ],
+            [
+              "knowledge_base/onboarding.md",
+              "Verify access to work tools"
+            ],
+            [
+              "knowledge_base/vpn.md",
+              "Check the connection"
+            ],
+            [
+              "knowledge_base/vpn.md",
+              "Fix common connection problems"
+            ],
+            [
+              "knowledge_base/vpn.md",
+              "Report a connection failure"
+            ],
+            [
+              "knowledge_base/vpn.md",
+              "Set up the VPN"
+            ]
+          ],
+          "chunk_ids": [
+            "vpn-01",
+            "onboarding-02",
+            "vpn-02"
+          ],
+          "top1_hit": true,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "full_coverage_at_3": true
+        },
+        {
+          "question": "I forgot my work password. What reset page and passphrase length do I use?",
+          "expected": [
+            [
+              "knowledge_base/passwords.md",
+              "Reset a forgotten password"
+            ]
+          ],
+          "retrieved_sections": [
+            [
+              "knowledge_base/onboarding.md",
+              "Get help on your first day"
+            ],
+            [
+              "knowledge_base/passwords.md",
+              "Recover access after losing an MFA device"
+            ],
+            [
+              "knowledge_base/passwords.md",
+              "Report a suspected account compromise"
+            ],
+            [
+              "knowledge_base/passwords.md",
+              "Reset a forgotten password"
+            ],
+            [
+              "knowledge_base/passwords.md",
+              "Sign back into work apps"
+            ]
+          ],
+          "chunk_ids": [
+            "passwords-01",
+            "passwords-02",
+            "onboarding-03"
+          ],
+          "top1_hit": true,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.2,
+          "full_coverage_at_3": true
+        },
+        {
+          "question": "An app keeps prompting for my password after I changed it. What now?",
+          "expected": [
+            [
+              "knowledge_base/passwords.md",
+              "Sign back into work apps"
+            ]
+          ],
+          "retrieved_sections": [
+            [
+              "knowledge_base/onboarding.md",
+              "Get help on your first day"
+            ],
+            [
+              "knowledge_base/passwords.md",
+              "Recover access after losing an MFA device"
+            ],
+            [
+              "knowledge_base/passwords.md",
+              "Report a suspected account compromise"
+            ],
+            [
+              "knowledge_base/passwords.md",
+              "Reset a forgotten password"
+            ],
+            [
+              "knowledge_base/passwords.md",
+              "Sign back into work apps"
+            ]
+          ],
+          "chunk_ids": [
+            "passwords-02",
+            "passwords-01",
+            "onboarding-03"
+          ],
+          "top1_hit": false,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.2,
+          "full_coverage_at_3": true
+        },
+        {
+          "question": "What do I do if I lose the phone I use to approve sign-ins?",
+          "expected": [
+            [
+              "knowledge_base/passwords.md",
+              "Recover access after losing an MFA device"
+            ]
+          ],
+          "retrieved_sections": [
+            [
+              "knowledge_base/passwords.md",
+              "Recover access after losing an MFA device"
+            ],
+            [
+              "knowledge_base/passwords.md",
+              "Report a suspected account compromise"
+            ],
+            [
+              "knowledge_base/support.md",
+              "Escalate urgent issues"
+            ],
+            [
+              "knowledge_base/support.md",
+              "Follow up on an open ticket"
+            ],
+            [
+              "knowledge_base/support.md",
+              "Include details in your ticket"
+            ]
+          ],
+          "chunk_ids": [
+            "passwords-02",
+            "support-02",
+            "support-03"
+          ],
+          "top1_hit": true,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.2,
+          "full_coverage_at_3": true
+        },
+        {
+          "question": "I got an unexpected MFA prompt outside office hours. How do I reach the on-call technician?",
+          "expected": [
+            [
+              "knowledge_base/passwords.md",
+              "Report a suspected account compromise"
+            ],
+            [
+              "knowledge_base/support.md",
+              "Escalate urgent issues"
+            ]
+          ],
+          "retrieved_sections": [
+            [
+              "knowledge_base/onboarding.md",
+              "Get help on your first day"
+            ],
+            [
+              "knowledge_base/passwords.md",
+              "Recover access after losing an MFA device"
+            ],
+            [
+              "knowledge_base/passwords.md",
+              "Report a suspected account compromise"
+            ],
+            [
+              "knowledge_base/support.md",
+              "Escalate urgent issues"
+            ],
+            [
+              "knowledge_base/support.md",
+              "Follow up on an open ticket"
+            ]
+          ],
+          "chunk_ids": [
+            "passwords-02",
+            "support-03",
+            "onboarding-03"
+          ],
+          "top1_hit": true,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.4,
+          "full_coverage_at_3": true
+        },
+        {
+          "question": "Which approved app is for annotating PDFs?",
+          "expected": [
+            [
+              "knowledge_base/software.md",
+              "Approved software"
+            ]
+          ],
+          "retrieved_sections": [
+            [
+              "knowledge_base/software.md",
+              "Approved software"
+            ],
+            [
+              "knowledge_base/software.md",
+              "Install an approved app"
+            ],
+            [
+              "knowledge_base/software.md",
+              "Request an app that is missing"
+            ],
+            [
+              "knowledge_base/support.md",
+              "Include details in your ticket"
+            ]
+          ],
+          "chunk_ids": [
+            "software-02",
+            "software-01",
+            "support-02"
+          ],
+          "top1_hit": false,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.25,
+          "full_coverage_at_3": true
+        },
+        {
+          "question": "How do I install approved software from the Start menu?",
+          "expected": [
+            [
+              "knowledge_base/software.md",
+              "Install an approved app"
+            ]
+          ],
+          "retrieved_sections": [
+            [
+              "knowledge_base/software.md",
+              "Approved software"
+            ],
+            [
+              "knowledge_base/software.md",
+              "Install an approved app"
+            ],
+            [
+              "knowledge_base/software.md",
+              "Report an installation error"
+            ],
+            [
+              "knowledge_base/software.md",
+              "Request an app that is missing"
+            ]
+          ],
+          "chunk_ids": [
+            "software-01",
+            "software-02",
+            "software-03"
+          ],
+          "top1_hit": true,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.25,
+          "full_coverage_at_3": true
+        },
+        {
+          "question": "How do I request software that will process company data?",
+          "expected": [
+            [
+              "knowledge_base/software.md",
+              "Request an app that is missing"
+            ]
+          ],
+          "retrieved_sections": [
+            [
+              "knowledge_base/onboarding.md",
+              "Finish device setup"
+            ],
+            [
+              "knowledge_base/onboarding.md",
+              "Verify access to work tools"
+            ],
+            [
+              "knowledge_base/software.md",
+              "Approved software"
+            ],
+            [
+              "knowledge_base/software.md",
+              "Install an approved app"
+            ],
+            [
+              "knowledge_base/software.md",
+              "Request an app that is missing"
+            ]
+          ],
+          "chunk_ids": [
+            "software-02",
+            "onboarding-02",
+            "software-01"
+          ],
+          "top1_hit": true,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.2,
+          "full_coverage_at_3": true
+        },
+        {
+          "question": "A Company Portal installation failed again after a restart. What should I send IT?",
+          "expected": [
+            [
+              "knowledge_base/software.md",
+              "Report an installation error"
+            ]
+          ],
+          "retrieved_sections": [
+            [
+              "knowledge_base/onboarding.md",
+              "Finish device setup"
+            ],
+            [
+              "knowledge_base/onboarding.md",
+              "Verify access to work tools"
+            ],
+            [
+              "knowledge_base/software.md",
+              "Report an installation error"
+            ],
+            [
+              "knowledge_base/software.md",
+              "Request an app that is missing"
+            ]
+          ],
+          "chunk_ids": [
+            "software-03",
+            "onboarding-02",
+            "software-02"
+          ],
+          "top1_hit": true,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.25,
+          "full_coverage_at_3": true
+        },
+        {
+          "question": "Which credentials do I use at the Windows setup screen on my first day?",
+          "expected": [
+            [
+              "knowledge_base/onboarding.md",
+              "Sign in to your laptop"
+            ]
+          ],
+          "retrieved_sections": [
+            [
+              "knowledge_base/onboarding.md",
+              "Finish device setup"
+            ],
+            [
+              "knowledge_base/onboarding.md",
+              "Get help on your first day"
+            ],
+            [
+              "knowledge_base/onboarding.md",
+              "Sign in to your laptop"
+            ],
+            [
+              "knowledge_base/onboarding.md",
+              "Verify access to work tools"
+            ]
+          ],
+          "chunk_ids": [
+            "onboarding-01",
+            "onboarding-03",
+            "onboarding-02"
+          ],
+          "top1_hit": true,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.25,
+          "full_coverage_at_3": true
+        },
+        {
+          "question": "How do I check that my new laptop is enrolled and ready?",
+          "expected": [
+            [
+              "knowledge_base/onboarding.md",
+              "Finish device setup"
+            ]
+          ],
+          "retrieved_sections": [
+            [
+              "knowledge_base/onboarding.md",
+              "Finish device setup"
+            ],
+            [
+              "knowledge_base/onboarding.md",
+              "Get help on your first day"
+            ],
+            [
+              "knowledge_base/onboarding.md",
+              "Sign in to your laptop"
+            ],
+            [
+              "knowledge_base/onboarding.md",
+              "Verify access to work tools"
+            ]
+          ],
+          "chunk_ids": [
+            "onboarding-03",
+            "onboarding-02",
+            "onboarding-01"
+          ],
+          "top1_hit": false,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.25,
+          "full_coverage_at_3": true
+        },
+        {
+          "question": "My orientation password expired. What should I have ready when calling?",
+          "expected": [
+            [
+              "knowledge_base/onboarding.md",
+              "Get help on your first day"
+            ]
+          ],
+          "retrieved_sections": [
+            [
+              "knowledge_base/onboarding.md",
+              "Get help on your first day"
+            ],
+            [
+              "knowledge_base/passwords.md",
+              "Recover access after losing an MFA device"
+            ],
+            [
+              "knowledge_base/passwords.md",
+              "Report a suspected account compromise"
+            ],
+            [
+              "knowledge_base/passwords.md",
+              "Reset a forgotten password"
+            ],
+            [
+              "knowledge_base/passwords.md",
+              "Sign back into work apps"
+            ]
+          ],
+          "chunk_ids": [
+            "passwords-02",
+            "passwords-01",
+            "onboarding-03"
+          ],
+          "top1_hit": false,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.2,
+          "full_coverage_at_3": true
+        },
+        {
+          "question": "What are the service desk hours and office extension?",
+          "expected": [
+            [
+              "knowledge_base/support.md",
+              "Contact the service desk"
+            ]
+          ],
+          "retrieved_sections": [
+            [
+              "knowledge_base/onboarding.md",
+              "Get help on your first day"
+            ],
+            [
+              "knowledge_base/support.md",
+              "Contact the service desk"
+            ],
+            [
+              "knowledge_base/support.md",
+              "Escalate urgent issues"
+            ],
+            [
+              "knowledge_base/support.md",
+              "Follow up on an open ticket"
+            ]
+          ],
+          "chunk_ids": [
+            "support-01",
+            "support-03",
+            "onboarding-03"
+          ],
+          "top1_hit": true,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.25,
+          "full_coverage_at_3": true
+        },
+        {
+          "question": "What details belong in a laptop support ticket, and which details should I omit?",
+          "expected": [
+            [
+              "knowledge_base/support.md",
+              "Include details in your ticket"
+            ]
+          ],
+          "retrieved_sections": [
+            [
+              "knowledge_base/onboarding.md",
+              "Get help on your first day"
+            ],
+            [
+              "knowledge_base/software.md",
+              "Report an installation error"
+            ],
+            [
+              "knowledge_base/support.md",
+              "Include details in your ticket"
+            ]
+          ],
+          "chunk_ids": [
+            "support-02",
+            "onboarding-03",
+            "software-03"
+          ],
+          "top1_hit": true,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "full_coverage_at_3": true
+        },
+        {
+          "question": "Who should I call if a company device is stolen after hours?",
+          "expected": [
+            [
+              "knowledge_base/support.md",
+              "Escalate urgent issues"
+            ]
+          ],
+          "retrieved_sections": [
+            [
+              "knowledge_base/onboarding.md",
+              "Get help on your first day"
+            ],
+            [
+              "knowledge_base/passwords.md",
+              "Recover access after losing an MFA device"
+            ],
+            [
+              "knowledge_base/passwords.md",
+              "Report a suspected account compromise"
+            ],
+            [
+              "knowledge_base/support.md",
+              "Escalate urgent issues"
+            ],
+            [
+              "knowledge_base/support.md",
+              "Follow up on an open ticket"
+            ]
+          ],
+          "chunk_ids": [
+            "support-03",
+            "passwords-02",
+            "onboarding-03"
+          ],
+          "top1_hit": true,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.2,
+          "full_coverage_at_3": true
+        },
+        {
+          "question": "How do I follow up when an open IT ticket starts blocking critical work?",
+          "expected": [
+            [
+              "knowledge_base/support.md",
+              "Follow up on an open ticket"
+            ]
+          ],
+          "retrieved_sections": [
+            [
+              "knowledge_base/onboarding.md",
+              "Get help on your first day"
+            ],
+            [
+              "knowledge_base/support.md",
+              "Escalate urgent issues"
+            ],
+            [
+              "knowledge_base/support.md",
+              "Follow up on an open ticket"
+            ],
+            [
+              "knowledge_base/support.md",
+              "Include details in your ticket"
+            ]
+          ],
+          "chunk_ids": [
+            "support-03",
+            "support-02",
+            "onboarding-03"
+          ],
+          "top1_hit": true,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.25,
+          "full_coverage_at_3": true
+        }
+      ]
+    },
+    "langchain_single": {
+      "metrics": {
+        "top1_hit": 0.8,
+        "recall_at_3": 0.95,
+        "full_coverage_at_3": 0.95,
+        "precision_at_3": 0.35,
+        "mean_chunking_seconds": 0.0037592266608650485,
+        "identical_runs": true
+      },
+      "runs": [
+        {
+          "seconds": 0.004505800025071949,
+          "sha256": "9f4a0b221b519c57a972d81c9fa044165e90f61ddc03967f12575e63600433a7",
+          "chunk_count": 20,
+          "mean_tokens": 63.75,
+          "max_tokens": 119,
+          "fallbacks": [],
+          "layout": {
+            "onboarding-01": [
+              "Sign in to your laptop"
+            ],
+            "onboarding-02": [
+              "Finish device setup"
+            ],
+            "onboarding-03": [
+              "Verify access to work tools"
+            ],
+            "onboarding-04": [
+              "Get help on your first day"
+            ],
+            "passwords-01": [
+              "Reset a forgotten password"
+            ],
+            "passwords-02": [
+              "Sign back into work apps"
+            ],
+            "passwords-03": [
+              "Recover access after losing an MFA device"
+            ],
+            "passwords-04": [
+              "Report a suspected account compromise"
+            ],
+            "software-01": [
+              "Approved software"
+            ],
+            "software-02": [
+              "Install an approved app"
+            ],
+            "software-03": [
+              "Request an app that is missing"
+            ],
+            "software-04": [
+              "Report an installation error"
+            ],
+            "support-01": [
+              "Contact the service desk"
+            ],
+            "support-02": [
+              "Include details in your ticket"
+            ],
+            "support-03": [
+              "Escalate urgent issues"
+            ],
+            "support-04": [
+              "Follow up on an open ticket"
+            ],
+            "vpn-01": [
+              "Set up the VPN"
+            ],
+            "vpn-02": [
+              "Check the connection"
+            ],
+            "vpn-03": [
+              "Fix common connection problems"
+            ],
+            "vpn-04": [
+              "Report a connection failure"
+            ]
+          }
+        },
+        {
+          "seconds": 0.0037802999722771347,
+          "sha256": "9f4a0b221b519c57a972d81c9fa044165e90f61ddc03967f12575e63600433a7",
+          "chunk_count": 20,
+          "mean_tokens": 63.75,
+          "max_tokens": 119,
+          "fallbacks": []
+        },
+        {
+          "seconds": 0.003723000001627952,
+          "sha256": "9f4a0b221b519c57a972d81c9fa044165e90f61ddc03967f12575e63600433a7",
+          "chunk_count": 20,
+          "mean_tokens": 63.75,
+          "max_tokens": 119,
+          "fallbacks": []
+        },
+        {
+          "seconds": 0.003751999989617616,
+          "sha256": "9f4a0b221b519c57a972d81c9fa044165e90f61ddc03967f12575e63600433a7",
+          "chunk_count": 20,
+          "mean_tokens": 63.75,
+          "max_tokens": 119,
+          "fallbacks": []
+        },
+        {
+          "seconds": 0.003639900009147823,
+          "sha256": "9f4a0b221b519c57a972d81c9fa044165e90f61ddc03967f12575e63600433a7",
+          "chunk_count": 20,
+          "mean_tokens": 63.75,
+          "max_tokens": 119,
+          "fallbacks": []
+        },
+        {
+          "seconds": 0.0035829999833367765,
+          "sha256": "9f4a0b221b519c57a972d81c9fa044165e90f61ddc03967f12575e63600433a7",
+          "chunk_count": 20,
+          "mean_tokens": 63.75,
+          "max_tokens": 119,
+          "fallbacks": []
+        },
+        {
+          "seconds": 0.0038522000540979207,
+          "sha256": "9f4a0b221b519c57a972d81c9fa044165e90f61ddc03967f12575e63600433a7",
+          "chunk_count": 20,
+          "mean_tokens": 63.75,
+          "max_tokens": 119,
+          "fallbacks": []
+        },
+        {
+          "seconds": 0.003576399991288781,
+          "sha256": "9f4a0b221b519c57a972d81c9fa044165e90f61ddc03967f12575e63600433a7",
+          "chunk_count": 20,
+          "mean_tokens": 63.75,
+          "max_tokens": 119,
+          "fallbacks": []
+        },
+        {
+          "seconds": 0.0035235999966971576,
+          "sha256": "9f4a0b221b519c57a972d81c9fa044165e90f61ddc03967f12575e63600433a7",
+          "chunk_count": 20,
+          "mean_tokens": 63.75,
+          "max_tokens": 119,
+          "fallbacks": []
+        },
+        {
+          "seconds": 0.0035799999604932964,
+          "sha256": "9f4a0b221b519c57a972d81c9fa044165e90f61ddc03967f12575e63600433a7",
+          "chunk_count": 20,
+          "mean_tokens": 63.75,
+          "max_tokens": 119,
+          "fallbacks": []
+        },
+        {
+          "seconds": 0.003631900006439537,
+          "sha256": "9f4a0b221b519c57a972d81c9fa044165e90f61ddc03967f12575e63600433a7",
+          "chunk_count": 20,
+          "mean_tokens": 63.75,
+          "max_tokens": 119,
+          "fallbacks": []
+        },
+        {
+          "seconds": 0.004331599979195744,
+          "sha256": "9f4a0b221b519c57a972d81c9fa044165e90f61ddc03967f12575e63600433a7",
+          "chunk_count": 20,
+          "mean_tokens": 63.75,
+          "max_tokens": 119,
+          "fallbacks": []
+        },
+        {
+          "seconds": 0.003875700000207871,
+          "sha256": "9f4a0b221b519c57a972d81c9fa044165e90f61ddc03967f12575e63600433a7",
+          "chunk_count": 20,
+          "mean_tokens": 63.75,
+          "max_tokens": 119,
+          "fallbacks": []
+        },
+        {
+          "seconds": 0.0035583999706432223,
+          "sha256": "9f4a0b221b519c57a972d81c9fa044165e90f61ddc03967f12575e63600433a7",
+          "chunk_count": 20,
+          "mean_tokens": 63.75,
+          "max_tokens": 119,
+          "fallbacks": []
+        },
+        {
+          "seconds": 0.003474599972832948,
+          "sha256": "9f4a0b221b519c57a972d81c9fa044165e90f61ddc03967f12575e63600433a7",
+          "chunk_count": 20,
+          "mean_tokens": 63.75,
+          "max_tokens": 119,
+          "fallbacks": []
+        }
+      ],
+      "predictions": [
+        {
+          "question": "How do I configure Grove Connect for remote access?",
+          "expected": [
+            [
+              "knowledge_base/vpn.md",
+              "Set up the VPN"
+            ]
+          ],
+          "retrieved_sections": [
+            [
+              "knowledge_base/vpn.md",
+              "Check the connection"
+            ],
+            [
+              "knowledge_base/vpn.md",
+              "Fix common connection problems"
+            ],
+            [
+              "knowledge_base/vpn.md",
+              "Set up the VPN"
+            ]
+          ],
+          "chunk_ids": [
+            "vpn-02",
+            "vpn-01",
+            "vpn-03"
+          ],
+          "top1_hit": false,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "full_coverage_at_3": true
+        },
+        {
+          "question": "How can I verify that the VPN connection works?",
+          "expected": [
+            [
+              "knowledge_base/vpn.md",
+              "Check the connection"
+            ]
+          ],
+          "retrieved_sections": [
+            [
+              "knowledge_base/vpn.md",
+              "Check the connection"
+            ],
+            [
+              "knowledge_base/vpn.md",
+              "Report a connection failure"
+            ],
+            [
+              "knowledge_base/vpn.md",
+              "Set up the VPN"
+            ]
+          ],
+          "chunk_ids": [
+            "vpn-04",
+            "vpn-01",
+            "vpn-02"
+          ],
+          "top1_hit": false,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "full_coverage_at_3": true
+        },
+        {
+          "question": "The VPN keeps reconnecting on guest Wi-Fi. What can I try?",
+          "expected": [
+            [
+              "knowledge_base/vpn.md",
+              "Fix common connection problems"
+            ]
+          ],
+          "retrieved_sections": [
+            [
+              "knowledge_base/vpn.md",
+              "Fix common connection problems"
+            ],
+            [
+              "knowledge_base/vpn.md",
+              "Report a connection failure"
+            ],
+            [
+              "knowledge_base/vpn.md",
+              "Set up the VPN"
+            ]
+          ],
+          "chunk_ids": [
+            "vpn-03",
+            "vpn-04",
+            "vpn-01"
+          ],
+          "top1_hit": true,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "full_coverage_at_3": true
+        },
+        {
+          "question": "What information should I send IT when my VPN fails?",
+          "expected": [
+            [
+              "knowledge_base/vpn.md",
+              "Report a connection failure"
+            ]
+          ],
+          "retrieved_sections": [
+            [
+              "knowledge_base/vpn.md",
+              "Check the connection"
+            ],
+            [
+              "knowledge_base/vpn.md",
+              "Report a connection failure"
+            ],
+            [
+              "knowledge_base/vpn.md",
+              "Set up the VPN"
+            ]
+          ],
+          "chunk_ids": [
+            "vpn-04",
+            "vpn-01",
+            "vpn-02"
+          ],
+          "top1_hit": true,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "full_coverage_at_3": true
+        },
+        {
+          "question": "On my first day working from home, how do I open the intranet and which VPN gateway should I enter?",
+          "expected": [
+            [
+              "knowledge_base/onboarding.md",
+              "Verify access to work tools"
+            ],
+            [
+              "knowledge_base/vpn.md",
+              "Set up the VPN"
+            ]
+          ],
+          "retrieved_sections": [
+            [
+              "knowledge_base/onboarding.md",
+              "Verify access to work tools"
+            ],
+            [
+              "knowledge_base/vpn.md",
+              "Check the connection"
+            ],
+            [
+              "knowledge_base/vpn.md",
+              "Set up the VPN"
+            ]
+          ],
+          "chunk_ids": [
+            "onboarding-03",
+            "vpn-02",
+            "vpn-01"
+          ],
+          "top1_hit": true,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.6666666666666666,
+          "full_coverage_at_3": true
+        },
+        {
+          "question": "I forgot my work password. What reset page and passphrase length do I use?",
+          "expected": [
+            [
+              "knowledge_base/passwords.md",
+              "Reset a forgotten password"
+            ]
+          ],
+          "retrieved_sections": [
+            [
+              "knowledge_base/passwords.md",
+              "Report a suspected account compromise"
+            ],
+            [
+              "knowledge_base/passwords.md",
+              "Reset a forgotten password"
+            ],
+            [
+              "knowledge_base/passwords.md",
+              "Sign back into work apps"
+            ]
+          ],
+          "chunk_ids": [
+            "passwords-01",
+            "passwords-02",
+            "passwords-04"
+          ],
+          "top1_hit": true,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "full_coverage_at_3": true
+        },
+        {
+          "question": "An app keeps prompting for my password after I changed it. What now?",
+          "expected": [
+            [
+              "knowledge_base/passwords.md",
+              "Sign back into work apps"
+            ]
+          ],
+          "retrieved_sections": [
+            [
+              "knowledge_base/passwords.md",
+              "Recover access after losing an MFA device"
+            ],
+            [
+              "knowledge_base/passwords.md",
+              "Report a suspected account compromise"
+            ],
+            [
+              "knowledge_base/passwords.md",
+              "Sign back into work apps"
+            ]
+          ],
+          "chunk_ids": [
+            "passwords-02",
+            "passwords-04",
+            "passwords-03"
+          ],
+          "top1_hit": true,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "full_coverage_at_3": true
+        },
+        {
+          "question": "What do I do if I lose the phone I use to approve sign-ins?",
+          "expected": [
+            [
+              "knowledge_base/passwords.md",
+              "Recover access after losing an MFA device"
+            ]
+          ],
+          "retrieved_sections": [
+            [
+              "knowledge_base/passwords.md",
+              "Recover access after losing an MFA device"
+            ],
+            [
+              "knowledge_base/passwords.md",
+              "Report a suspected account compromise"
+            ],
+            [
+              "knowledge_base/support.md",
+              "Include details in your ticket"
+            ]
+          ],
+          "chunk_ids": [
+            "passwords-03",
+            "passwords-04",
+            "support-02"
+          ],
+          "top1_hit": true,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "full_coverage_at_3": true
+        },
+        {
+          "question": "I got an unexpected MFA prompt outside office hours. How do I reach the on-call technician?",
+          "expected": [
+            [
+              "knowledge_base/passwords.md",
+              "Report a suspected account compromise"
+            ],
+            [
+              "knowledge_base/support.md",
+              "Escalate urgent issues"
+            ]
+          ],
+          "retrieved_sections": [
+            [
+              "knowledge_base/passwords.md",
+              "Recover access after losing an MFA device"
+            ],
+            [
+              "knowledge_base/passwords.md",
+              "Report a suspected account compromise"
+            ],
+            [
+              "knowledge_base/support.md",
+              "Escalate urgent issues"
+            ]
+          ],
+          "chunk_ids": [
+            "passwords-04",
+            "passwords-03",
+            "support-03"
+          ],
+          "top1_hit": true,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.6666666666666666,
+          "full_coverage_at_3": true
+        },
+        {
+          "question": "Which approved app is for annotating PDFs?",
+          "expected": [
+            [
+              "knowledge_base/software.md",
+              "Approved software"
+            ]
+          ],
+          "retrieved_sections": [
+            [
+              "knowledge_base/software.md",
+              "Approved software"
+            ],
+            [
+              "knowledge_base/software.md",
+              "Install an approved app"
+            ],
+            [
+              "knowledge_base/software.md",
+              "Request an app that is missing"
+            ]
+          ],
+          "chunk_ids": [
+            "software-03",
+            "software-01",
+            "software-02"
+          ],
+          "top1_hit": false,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "full_coverage_at_3": true
+        },
+        {
+          "question": "How do I install approved software from the Start menu?",
+          "expected": [
+            [
+              "knowledge_base/software.md",
+              "Install an approved app"
+            ]
+          ],
+          "retrieved_sections": [
+            [
+              "knowledge_base/software.md",
+              "Install an approved app"
+            ],
+            [
+              "knowledge_base/software.md",
+              "Report an installation error"
+            ],
+            [
+              "knowledge_base/software.md",
+              "Request an app that is missing"
+            ]
+          ],
+          "chunk_ids": [
+            "software-02",
+            "software-03",
+            "software-04"
+          ],
+          "top1_hit": true,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "full_coverage_at_3": true
+        },
+        {
+          "question": "How do I request software that will process company data?",
+          "expected": [
+            [
+              "knowledge_base/software.md",
+              "Request an app that is missing"
+            ]
+          ],
+          "retrieved_sections": [
+            [
+              "knowledge_base/onboarding.md",
+              "Verify access to work tools"
+            ],
+            [
+              "knowledge_base/software.md",
+              "Approved software"
+            ],
+            [
+              "knowledge_base/software.md",
+              "Request an app that is missing"
+            ]
+          ],
+          "chunk_ids": [
+            "software-03",
+            "software-01",
+            "onboarding-03"
+          ],
+          "top1_hit": true,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "full_coverage_at_3": true
+        },
+        {
+          "question": "A Company Portal installation failed again after a restart. What should I send IT?",
+          "expected": [
+            [
+              "knowledge_base/software.md",
+              "Report an installation error"
+            ]
+          ],
+          "retrieved_sections": [
+            [
+              "knowledge_base/onboarding.md",
+              "Verify access to work tools"
+            ],
+            [
+              "knowledge_base/software.md",
+              "Report an installation error"
+            ],
+            [
+              "knowledge_base/software.md",
+              "Request an app that is missing"
+            ]
+          ],
+          "chunk_ids": [
+            "software-04",
+            "onboarding-03",
+            "software-03"
+          ],
+          "top1_hit": true,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "full_coverage_at_3": true
+        },
+        {
+          "question": "Which credentials do I use at the Windows setup screen on my first day?",
+          "expected": [
+            [
+              "knowledge_base/onboarding.md",
+              "Sign in to your laptop"
+            ]
+          ],
+          "retrieved_sections": [
+            [
+              "knowledge_base/onboarding.md",
+              "Finish device setup"
+            ],
+            [
+              "knowledge_base/onboarding.md",
+              "Get help on your first day"
+            ],
+            [
+              "knowledge_base/onboarding.md",
+              "Sign in to your laptop"
+            ]
+          ],
+          "chunk_ids": [
+            "onboarding-01",
+            "onboarding-04",
+            "onboarding-02"
+          ],
+          "top1_hit": true,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "full_coverage_at_3": true
+        },
+        {
+          "question": "How do I check that my new laptop is enrolled and ready?",
+          "expected": [
+            [
+              "knowledge_base/onboarding.md",
+              "Finish device setup"
+            ]
+          ],
+          "retrieved_sections": [
+            [
+              "knowledge_base/onboarding.md",
+              "Finish device setup"
+            ],
+            [
+              "knowledge_base/onboarding.md",
+              "Get help on your first day"
+            ],
+            [
+              "knowledge_base/onboarding.md",
+              "Sign in to your laptop"
+            ]
+          ],
+          "chunk_ids": [
+            "onboarding-02",
+            "onboarding-04",
+            "onboarding-01"
+          ],
+          "top1_hit": true,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "full_coverage_at_3": true
+        },
+        {
+          "question": "My orientation password expired. What should I have ready when calling?",
+          "expected": [
+            [
+              "knowledge_base/onboarding.md",
+              "Get help on your first day"
+            ]
+          ],
+          "retrieved_sections": [
+            [
+              "knowledge_base/passwords.md",
+              "Recover access after losing an MFA device"
+            ],
+            [
+              "knowledge_base/passwords.md",
+              "Report a suspected account compromise"
+            ],
+            [
+              "knowledge_base/passwords.md",
+              "Sign back into work apps"
+            ]
+          ],
+          "chunk_ids": [
+            "passwords-03",
+            "passwords-04",
+            "passwords-02"
+          ],
+          "top1_hit": false,
+          "recall_at_3": 0.0,
+          "precision_at_3": 0.0,
+          "full_coverage_at_3": false
+        },
+        {
+          "question": "What are the service desk hours and office extension?",
+          "expected": [
+            [
+              "knowledge_base/support.md",
+              "Contact the service desk"
+            ]
+          ],
+          "retrieved_sections": [
+            [
+              "knowledge_base/software.md",
+              "Approved software"
+            ],
+            [
+              "knowledge_base/support.md",
+              "Contact the service desk"
+            ],
+            [
+              "knowledge_base/support.md",
+              "Escalate urgent issues"
+            ]
+          ],
+          "chunk_ids": [
+            "support-01",
+            "software-01",
+            "support-03"
+          ],
+          "top1_hit": true,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "full_coverage_at_3": true
+        },
+        {
+          "question": "What details belong in a laptop support ticket, and which details should I omit?",
+          "expected": [
+            [
+              "knowledge_base/support.md",
+              "Include details in your ticket"
+            ]
+          ],
+          "retrieved_sections": [
+            [
+              "knowledge_base/onboarding.md",
+              "Finish device setup"
+            ],
+            [
+              "knowledge_base/support.md",
+              "Follow up on an open ticket"
+            ],
+            [
+              "knowledge_base/support.md",
+              "Include details in your ticket"
+            ]
+          ],
+          "chunk_ids": [
+            "support-02",
+            "onboarding-02",
+            "support-04"
+          ],
+          "top1_hit": true,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "full_coverage_at_3": true
+        },
+        {
+          "question": "Who should I call if a company device is stolen after hours?",
+          "expected": [
+            [
+              "knowledge_base/support.md",
+              "Escalate urgent issues"
+            ]
+          ],
+          "retrieved_sections": [
+            [
+              "knowledge_base/onboarding.md",
+              "Get help on your first day"
+            ],
+            [
+              "knowledge_base/passwords.md",
+              "Recover access after losing an MFA device"
+            ],
+            [
+              "knowledge_base/support.md",
+              "Escalate urgent issues"
+            ]
+          ],
+          "chunk_ids": [
+            "support-03",
+            "passwords-03",
+            "onboarding-04"
+          ],
+          "top1_hit": true,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "full_coverage_at_3": true
+        },
+        {
+          "question": "How do I follow up when an open IT ticket starts blocking critical work?",
+          "expected": [
+            [
+              "knowledge_base/support.md",
+              "Follow up on an open ticket"
+            ]
+          ],
+          "retrieved_sections": [
+            [
+              "knowledge_base/support.md",
+              "Escalate urgent issues"
+            ],
+            [
+              "knowledge_base/support.md",
+              "Follow up on an open ticket"
+            ],
+            [
+              "knowledge_base/support.md",
+              "Include details in your ticket"
+            ]
+          ],
+          "chunk_ids": [
+            "support-04",
+            "support-03",
+            "support-02"
+          ],
+          "top1_hit": true,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "full_coverage_at_3": true
+        }
+      ]
+    },
+    "langchain_grouped": {
+      "metrics": {
+        "top1_hit": 0.75,
+        "recall_at_3": 1.0,
+        "full_coverage_at_3": 1,
+        "precision_at_3": 0.23583333333333334,
+        "mean_chunking_seconds": 0.005956779998571923,
+        "identical_runs": true
+      },
+      "runs": [
+        {
+          "seconds": 0.007959900016430765,
+          "sha256": "9352e82fdf7be568eefca12ef676c7e6cdfc60ae102a4441c29f192e4bf358c0",
+          "chunk_count": 13,
+          "mean_tokens": 94.23076923076923,
+          "max_tokens": 236,
+          "fallbacks": [],
+          "layout": {
+            "onboarding-01": [
+              "Sign in to your laptop"
+            ],
+            "onboarding-02": [
+              "Finish device setup",
+              "Verify access to work tools"
+            ],
+            "onboarding-03": [
+              "Get help on your first day"
+            ],
+            "passwords-01": [
+              "Reset a forgotten password",
+              "Sign back into work apps"
+            ],
+            "passwords-02": [
+              "Recover access after losing an MFA device",
+              "Report a suspected account compromise"
+            ],
+            "software-01": [
+              "Approved software",
+              "Install an approved app"
+            ],
+            "software-02": [
+              "Request an app that is missing"
+            ],
+            "software-03": [
+              "Report an installation error"
+            ],
+            "support-01": [
+              "Contact the service desk"
+            ],
+            "support-02": [
+              "Include details in your ticket"
+            ],
+            "support-03": [
+              "Escalate urgent issues",
+              "Follow up on an open ticket"
+            ],
+            "vpn-01": [
+              "Set up the VPN",
+              "Check the connection",
+              "Fix common connection problems"
+            ],
+            "vpn-02": [
+              "Report a connection failure"
+            ]
+          }
+        },
+        {
+          "seconds": 0.005672800005413592,
+          "sha256": "9352e82fdf7be568eefca12ef676c7e6cdfc60ae102a4441c29f192e4bf358c0",
+          "chunk_count": 13,
+          "mean_tokens": 94.23076923076923,
+          "max_tokens": 236,
+          "fallbacks": []
+        },
+        {
+          "seconds": 0.006269000004976988,
+          "sha256": "9352e82fdf7be568eefca12ef676c7e6cdfc60ae102a4441c29f192e4bf358c0",
+          "chunk_count": 13,
+          "mean_tokens": 94.23076923076923,
+          "max_tokens": 236,
+          "fallbacks": []
+        },
+        {
+          "seconds": 0.006628200004342943,
+          "sha256": "9352e82fdf7be568eefca12ef676c7e6cdfc60ae102a4441c29f192e4bf358c0",
+          "chunk_count": 13,
+          "mean_tokens": 94.23076923076923,
+          "max_tokens": 236,
+          "fallbacks": []
+        },
+        {
+          "seconds": 0.007501100015360862,
+          "sha256": "9352e82fdf7be568eefca12ef676c7e6cdfc60ae102a4441c29f192e4bf358c0",
+          "chunk_count": 13,
+          "mean_tokens": 94.23076923076923,
+          "max_tokens": 236,
+          "fallbacks": []
+        },
+        {
+          "seconds": 0.007418200024403632,
+          "sha256": "9352e82fdf7be568eefca12ef676c7e6cdfc60ae102a4441c29f192e4bf358c0",
+          "chunk_count": 13,
+          "mean_tokens": 94.23076923076923,
+          "max_tokens": 236,
+          "fallbacks": []
+        },
+        {
+          "seconds": 0.006681400001980364,
+          "sha256": "9352e82fdf7be568eefca12ef676c7e6cdfc60ae102a4441c29f192e4bf358c0",
+          "chunk_count": 13,
+          "mean_tokens": 94.23076923076923,
+          "max_tokens": 236,
+          "fallbacks": []
+        },
+        {
+          "seconds": 0.005664600001182407,
+          "sha256": "9352e82fdf7be568eefca12ef676c7e6cdfc60ae102a4441c29f192e4bf358c0",
+          "chunk_count": 13,
+          "mean_tokens": 94.23076923076923,
+          "max_tokens": 236,
+          "fallbacks": []
+        },
+        {
+          "seconds": 0.005754699988756329,
+          "sha256": "9352e82fdf7be568eefca12ef676c7e6cdfc60ae102a4441c29f192e4bf358c0",
+          "chunk_count": 13,
+          "mean_tokens": 94.23076923076923,
+          "max_tokens": 236,
+          "fallbacks": []
+        },
+        {
+          "seconds": 0.005196499987505376,
+          "sha256": "9352e82fdf7be568eefca12ef676c7e6cdfc60ae102a4441c29f192e4bf358c0",
+          "chunk_count": 13,
+          "mean_tokens": 94.23076923076923,
+          "max_tokens": 236,
+          "fallbacks": []
+        },
+        {
+          "seconds": 0.004978500015567988,
+          "sha256": "9352e82fdf7be568eefca12ef676c7e6cdfc60ae102a4441c29f192e4bf358c0",
+          "chunk_count": 13,
+          "mean_tokens": 94.23076923076923,
+          "max_tokens": 236,
+          "fallbacks": []
+        },
+        {
+          "seconds": 0.004774299974087626,
+          "sha256": "9352e82fdf7be568eefca12ef676c7e6cdfc60ae102a4441c29f192e4bf358c0",
+          "chunk_count": 13,
+          "mean_tokens": 94.23076923076923,
+          "max_tokens": 236,
+          "fallbacks": []
+        },
+        {
+          "seconds": 0.0051651999820023775,
+          "sha256": "9352e82fdf7be568eefca12ef676c7e6cdfc60ae102a4441c29f192e4bf358c0",
+          "chunk_count": 13,
+          "mean_tokens": 94.23076923076923,
+          "max_tokens": 236,
+          "fallbacks": []
+        },
+        {
+          "seconds": 0.004785400000400841,
+          "sha256": "9352e82fdf7be568eefca12ef676c7e6cdfc60ae102a4441c29f192e4bf358c0",
+          "chunk_count": 13,
+          "mean_tokens": 94.23076923076923,
+          "max_tokens": 236,
+          "fallbacks": []
+        },
+        {
+          "seconds": 0.004901899956166744,
+          "sha256": "9352e82fdf7be568eefca12ef676c7e6cdfc60ae102a4441c29f192e4bf358c0",
+          "chunk_count": 13,
+          "mean_tokens": 94.23076923076923,
+          "max_tokens": 236,
+          "fallbacks": []
+        }
+      ],
+      "predictions": [
+        {
+          "question": "How do I configure Grove Connect for remote access?",
+          "expected": [
+            [
+              "knowledge_base/vpn.md",
+              "Set up the VPN"
+            ]
+          ],
+          "retrieved_sections": [
+            [
+              "knowledge_base/onboarding.md",
+              "Sign in to your laptop"
+            ],
+            [
+              "knowledge_base/software.md",
+              "Approved software"
+            ],
+            [
+              "knowledge_base/software.md",
+              "Install an approved app"
+            ],
+            [
+              "knowledge_base/vpn.md",
+              "Check the connection"
+            ],
+            [
+              "knowledge_base/vpn.md",
+              "Fix common connection problems"
+            ],
+            [
+              "knowledge_base/vpn.md",
+              "Set up the VPN"
+            ]
+          ],
+          "chunk_ids": [
+            "vpn-01",
+            "onboarding-01",
+            "software-01"
+          ],
+          "top1_hit": true,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.16666666666666666,
+          "full_coverage_at_3": true
+        },
+        {
+          "question": "How can I verify that the VPN connection works?",
+          "expected": [
+            [
+              "knowledge_base/vpn.md",
+              "Check the connection"
+            ]
+          ],
+          "retrieved_sections": [
+            [
+              "knowledge_base/support.md",
+              "Escalate urgent issues"
+            ],
+            [
+              "knowledge_base/support.md",
+              "Follow up on an open ticket"
+            ],
+            [
+              "knowledge_base/vpn.md",
+              "Check the connection"
+            ],
+            [
+              "knowledge_base/vpn.md",
+              "Fix common connection problems"
+            ],
+            [
+              "knowledge_base/vpn.md",
+              "Report a connection failure"
+            ],
+            [
+              "knowledge_base/vpn.md",
+              "Set up the VPN"
+            ]
+          ],
+          "chunk_ids": [
+            "vpn-02",
+            "vpn-01",
+            "support-03"
+          ],
+          "top1_hit": false,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.16666666666666666,
+          "full_coverage_at_3": true
+        },
+        {
+          "question": "The VPN keeps reconnecting on guest Wi-Fi. What can I try?",
+          "expected": [
+            [
+              "knowledge_base/vpn.md",
+              "Fix common connection problems"
+            ]
+          ],
+          "retrieved_sections": [
+            [
+              "knowledge_base/onboarding.md",
+              "Sign in to your laptop"
+            ],
+            [
+              "knowledge_base/vpn.md",
+              "Check the connection"
+            ],
+            [
+              "knowledge_base/vpn.md",
+              "Fix common connection problems"
+            ],
+            [
+              "knowledge_base/vpn.md",
+              "Report a connection failure"
+            ],
+            [
+              "knowledge_base/vpn.md",
+              "Set up the VPN"
+            ]
+          ],
+          "chunk_ids": [
+            "vpn-01",
+            "vpn-02",
+            "onboarding-01"
+          ],
+          "top1_hit": true,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.2,
+          "full_coverage_at_3": true
+        },
+        {
+          "question": "What information should I send IT when my VPN fails?",
+          "expected": [
+            [
+              "knowledge_base/vpn.md",
+              "Report a connection failure"
+            ]
+          ],
+          "retrieved_sections": [
+            [
+              "knowledge_base/support.md",
+              "Escalate urgent issues"
+            ],
+            [
+              "knowledge_base/support.md",
+              "Follow up on an open ticket"
+            ],
+            [
+              "knowledge_base/vpn.md",
+              "Check the connection"
+            ],
+            [
+              "knowledge_base/vpn.md",
+              "Fix common connection problems"
+            ],
+            [
+              "knowledge_base/vpn.md",
+              "Report a connection failure"
+            ],
+            [
+              "knowledge_base/vpn.md",
+              "Set up the VPN"
+            ]
+          ],
+          "chunk_ids": [
+            "vpn-02",
+            "vpn-01",
+            "support-03"
+          ],
+          "top1_hit": true,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.16666666666666666,
+          "full_coverage_at_3": true
+        },
+        {
+          "question": "On my first day working from home, how do I open the intranet and which VPN gateway should I enter?",
+          "expected": [
+            [
+              "knowledge_base/onboarding.md",
+              "Verify access to work tools"
+            ],
+            [
+              "knowledge_base/vpn.md",
+              "Set up the VPN"
+            ]
+          ],
+          "retrieved_sections": [
+            [
+              "knowledge_base/onboarding.md",
+              "Finish device setup"
+            ],
+            [
+              "knowledge_base/onboarding.md",
+              "Verify access to work tools"
+            ],
+            [
+              "knowledge_base/vpn.md",
+              "Check the connection"
+            ],
+            [
+              "knowledge_base/vpn.md",
+              "Fix common connection problems"
+            ],
+            [
+              "knowledge_base/vpn.md",
+              "Report a connection failure"
+            ],
+            [
+              "knowledge_base/vpn.md",
+              "Set up the VPN"
+            ]
+          ],
+          "chunk_ids": [
+            "vpn-01",
+            "onboarding-02",
+            "vpn-02"
+          ],
+          "top1_hit": true,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "full_coverage_at_3": true
+        },
+        {
+          "question": "I forgot my work password. What reset page and passphrase length do I use?",
+          "expected": [
+            [
+              "knowledge_base/passwords.md",
+              "Reset a forgotten password"
+            ]
+          ],
+          "retrieved_sections": [
+            [
+              "knowledge_base/onboarding.md",
+              "Get help on your first day"
+            ],
+            [
+              "knowledge_base/passwords.md",
+              "Recover access after losing an MFA device"
+            ],
+            [
+              "knowledge_base/passwords.md",
+              "Report a suspected account compromise"
+            ],
+            [
+              "knowledge_base/passwords.md",
+              "Reset a forgotten password"
+            ],
+            [
+              "knowledge_base/passwords.md",
+              "Sign back into work apps"
+            ]
+          ],
+          "chunk_ids": [
+            "passwords-01",
+            "passwords-02",
+            "onboarding-03"
+          ],
+          "top1_hit": true,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.2,
+          "full_coverage_at_3": true
+        },
+        {
+          "question": "An app keeps prompting for my password after I changed it. What now?",
+          "expected": [
+            [
+              "knowledge_base/passwords.md",
+              "Sign back into work apps"
+            ]
+          ],
+          "retrieved_sections": [
+            [
+              "knowledge_base/onboarding.md",
+              "Get help on your first day"
+            ],
+            [
+              "knowledge_base/passwords.md",
+              "Recover access after losing an MFA device"
+            ],
+            [
+              "knowledge_base/passwords.md",
+              "Report a suspected account compromise"
+            ],
+            [
+              "knowledge_base/passwords.md",
+              "Reset a forgotten password"
+            ],
+            [
+              "knowledge_base/passwords.md",
+              "Sign back into work apps"
+            ]
+          ],
+          "chunk_ids": [
+            "passwords-02",
+            "passwords-01",
+            "onboarding-03"
+          ],
+          "top1_hit": false,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.2,
+          "full_coverage_at_3": true
+        },
+        {
+          "question": "What do I do if I lose the phone I use to approve sign-ins?",
+          "expected": [
+            [
+              "knowledge_base/passwords.md",
+              "Recover access after losing an MFA device"
+            ]
+          ],
+          "retrieved_sections": [
+            [
+              "knowledge_base/passwords.md",
+              "Recover access after losing an MFA device"
+            ],
+            [
+              "knowledge_base/passwords.md",
+              "Report a suspected account compromise"
+            ],
+            [
+              "knowledge_base/support.md",
+              "Escalate urgent issues"
+            ],
+            [
+              "knowledge_base/support.md",
+              "Follow up on an open ticket"
+            ],
+            [
+              "knowledge_base/support.md",
+              "Include details in your ticket"
+            ]
+          ],
+          "chunk_ids": [
+            "passwords-02",
+            "support-02",
+            "support-03"
+          ],
+          "top1_hit": true,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.2,
+          "full_coverage_at_3": true
+        },
+        {
+          "question": "I got an unexpected MFA prompt outside office hours. How do I reach the on-call technician?",
+          "expected": [
+            [
+              "knowledge_base/passwords.md",
+              "Report a suspected account compromise"
+            ],
+            [
+              "knowledge_base/support.md",
+              "Escalate urgent issues"
+            ]
+          ],
+          "retrieved_sections": [
+            [
+              "knowledge_base/onboarding.md",
+              "Get help on your first day"
+            ],
+            [
+              "knowledge_base/passwords.md",
+              "Recover access after losing an MFA device"
+            ],
+            [
+              "knowledge_base/passwords.md",
+              "Report a suspected account compromise"
+            ],
+            [
+              "knowledge_base/support.md",
+              "Escalate urgent issues"
+            ],
+            [
+              "knowledge_base/support.md",
+              "Follow up on an open ticket"
+            ]
+          ],
+          "chunk_ids": [
+            "passwords-02",
+            "support-03",
+            "onboarding-03"
+          ],
+          "top1_hit": true,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.4,
+          "full_coverage_at_3": true
+        },
+        {
+          "question": "Which approved app is for annotating PDFs?",
+          "expected": [
+            [
+              "knowledge_base/software.md",
+              "Approved software"
+            ]
+          ],
+          "retrieved_sections": [
+            [
+              "knowledge_base/software.md",
+              "Approved software"
+            ],
+            [
+              "knowledge_base/software.md",
+              "Install an approved app"
+            ],
+            [
+              "knowledge_base/software.md",
+              "Request an app that is missing"
+            ],
+            [
+              "knowledge_base/support.md",
+              "Include details in your ticket"
+            ]
+          ],
+          "chunk_ids": [
+            "software-02",
+            "software-01",
+            "support-02"
+          ],
+          "top1_hit": false,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.25,
+          "full_coverage_at_3": true
+        },
+        {
+          "question": "How do I install approved software from the Start menu?",
+          "expected": [
+            [
+              "knowledge_base/software.md",
+              "Install an approved app"
+            ]
+          ],
+          "retrieved_sections": [
+            [
+              "knowledge_base/software.md",
+              "Approved software"
+            ],
+            [
+              "knowledge_base/software.md",
+              "Install an approved app"
+            ],
+            [
+              "knowledge_base/software.md",
+              "Report an installation error"
+            ],
+            [
+              "knowledge_base/software.md",
+              "Request an app that is missing"
+            ]
+          ],
+          "chunk_ids": [
+            "software-01",
+            "software-02",
+            "software-03"
+          ],
+          "top1_hit": true,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.25,
+          "full_coverage_at_3": true
+        },
+        {
+          "question": "How do I request software that will process company data?",
+          "expected": [
+            [
+              "knowledge_base/software.md",
+              "Request an app that is missing"
+            ]
+          ],
+          "retrieved_sections": [
+            [
+              "knowledge_base/onboarding.md",
+              "Finish device setup"
+            ],
+            [
+              "knowledge_base/onboarding.md",
+              "Verify access to work tools"
+            ],
+            [
+              "knowledge_base/software.md",
+              "Approved software"
+            ],
+            [
+              "knowledge_base/software.md",
+              "Install an approved app"
+            ],
+            [
+              "knowledge_base/software.md",
+              "Request an app that is missing"
+            ]
+          ],
+          "chunk_ids": [
+            "software-02",
+            "onboarding-02",
+            "software-01"
+          ],
+          "top1_hit": true,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.2,
+          "full_coverage_at_3": true
+        },
+        {
+          "question": "A Company Portal installation failed again after a restart. What should I send IT?",
+          "expected": [
+            [
+              "knowledge_base/software.md",
+              "Report an installation error"
+            ]
+          ],
+          "retrieved_sections": [
+            [
+              "knowledge_base/onboarding.md",
+              "Finish device setup"
+            ],
+            [
+              "knowledge_base/onboarding.md",
+              "Verify access to work tools"
+            ],
+            [
+              "knowledge_base/software.md",
+              "Report an installation error"
+            ],
+            [
+              "knowledge_base/software.md",
+              "Request an app that is missing"
+            ]
+          ],
+          "chunk_ids": [
+            "software-03",
+            "onboarding-02",
+            "software-02"
+          ],
+          "top1_hit": true,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.25,
+          "full_coverage_at_3": true
+        },
+        {
+          "question": "Which credentials do I use at the Windows setup screen on my first day?",
+          "expected": [
+            [
+              "knowledge_base/onboarding.md",
+              "Sign in to your laptop"
+            ]
+          ],
+          "retrieved_sections": [
+            [
+              "knowledge_base/onboarding.md",
+              "Finish device setup"
+            ],
+            [
+              "knowledge_base/onboarding.md",
+              "Get help on your first day"
+            ],
+            [
+              "knowledge_base/onboarding.md",
+              "Sign in to your laptop"
+            ],
+            [
+              "knowledge_base/onboarding.md",
+              "Verify access to work tools"
+            ]
+          ],
+          "chunk_ids": [
+            "onboarding-01",
+            "onboarding-03",
+            "onboarding-02"
+          ],
+          "top1_hit": true,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.25,
+          "full_coverage_at_3": true
+        },
+        {
+          "question": "How do I check that my new laptop is enrolled and ready?",
+          "expected": [
+            [
+              "knowledge_base/onboarding.md",
+              "Finish device setup"
+            ]
+          ],
+          "retrieved_sections": [
+            [
+              "knowledge_base/onboarding.md",
+              "Finish device setup"
+            ],
+            [
+              "knowledge_base/onboarding.md",
+              "Get help on your first day"
+            ],
+            [
+              "knowledge_base/onboarding.md",
+              "Sign in to your laptop"
+            ],
+            [
+              "knowledge_base/onboarding.md",
+              "Verify access to work tools"
+            ]
+          ],
+          "chunk_ids": [
+            "onboarding-03",
+            "onboarding-02",
+            "onboarding-01"
+          ],
+          "top1_hit": false,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.25,
+          "full_coverage_at_3": true
+        },
+        {
+          "question": "My orientation password expired. What should I have ready when calling?",
+          "expected": [
+            [
+              "knowledge_base/onboarding.md",
+              "Get help on your first day"
+            ]
+          ],
+          "retrieved_sections": [
+            [
+              "knowledge_base/onboarding.md",
+              "Get help on your first day"
+            ],
+            [
+              "knowledge_base/passwords.md",
+              "Recover access after losing an MFA device"
+            ],
+            [
+              "knowledge_base/passwords.md",
+              "Report a suspected account compromise"
+            ],
+            [
+              "knowledge_base/passwords.md",
+              "Reset a forgotten password"
+            ],
+            [
+              "knowledge_base/passwords.md",
+              "Sign back into work apps"
+            ]
+          ],
+          "chunk_ids": [
+            "passwords-02",
+            "passwords-01",
+            "onboarding-03"
+          ],
+          "top1_hit": false,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.2,
+          "full_coverage_at_3": true
+        },
+        {
+          "question": "What are the service desk hours and office extension?",
+          "expected": [
+            [
+              "knowledge_base/support.md",
+              "Contact the service desk"
+            ]
+          ],
+          "retrieved_sections": [
+            [
+              "knowledge_base/onboarding.md",
+              "Get help on your first day"
+            ],
+            [
+              "knowledge_base/support.md",
+              "Contact the service desk"
+            ],
+            [
+              "knowledge_base/support.md",
+              "Escalate urgent issues"
+            ],
+            [
+              "knowledge_base/support.md",
+              "Follow up on an open ticket"
+            ]
+          ],
+          "chunk_ids": [
+            "support-01",
+            "support-03",
+            "onboarding-03"
+          ],
+          "top1_hit": true,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.25,
+          "full_coverage_at_3": true
+        },
+        {
+          "question": "What details belong in a laptop support ticket, and which details should I omit?",
+          "expected": [
+            [
+              "knowledge_base/support.md",
+              "Include details in your ticket"
+            ]
+          ],
+          "retrieved_sections": [
+            [
+              "knowledge_base/onboarding.md",
+              "Get help on your first day"
+            ],
+            [
+              "knowledge_base/software.md",
+              "Report an installation error"
+            ],
+            [
+              "knowledge_base/support.md",
+              "Include details in your ticket"
+            ]
+          ],
+          "chunk_ids": [
+            "support-02",
+            "onboarding-03",
+            "software-03"
+          ],
+          "top1_hit": true,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.3333333333333333,
+          "full_coverage_at_3": true
+        },
+        {
+          "question": "Who should I call if a company device is stolen after hours?",
+          "expected": [
+            [
+              "knowledge_base/support.md",
+              "Escalate urgent issues"
+            ]
+          ],
+          "retrieved_sections": [
+            [
+              "knowledge_base/onboarding.md",
+              "Get help on your first day"
+            ],
+            [
+              "knowledge_base/passwords.md",
+              "Recover access after losing an MFA device"
+            ],
+            [
+              "knowledge_base/passwords.md",
+              "Report a suspected account compromise"
+            ],
+            [
+              "knowledge_base/support.md",
+              "Escalate urgent issues"
+            ],
+            [
+              "knowledge_base/support.md",
+              "Follow up on an open ticket"
+            ]
+          ],
+          "chunk_ids": [
+            "support-03",
+            "passwords-02",
+            "onboarding-03"
+          ],
+          "top1_hit": true,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.2,
+          "full_coverage_at_3": true
+        },
+        {
+          "question": "How do I follow up when an open IT ticket starts blocking critical work?",
+          "expected": [
+            [
+              "knowledge_base/support.md",
+              "Follow up on an open ticket"
+            ]
+          ],
+          "retrieved_sections": [
+            [
+              "knowledge_base/onboarding.md",
+              "Get help on your first day"
+            ],
+            [
+              "knowledge_base/support.md",
+              "Escalate urgent issues"
+            ],
+            [
+              "knowledge_base/support.md",
+              "Follow up on an open ticket"
+            ],
+            [
+              "knowledge_base/support.md",
+              "Include details in your ticket"
+            ]
+          ],
+          "chunk_ids": [
+            "support-03",
+            "support-02",
+            "onboarding-03"
+          ],
+          "top1_hit": true,
+          "recall_at_3": 1.0,
+          "precision_at_3": 0.25,
+          "full_coverage_at_3": true
+        }
+      ]
+    }
+  },
+  "verified_section_count": 20,
+  "grouped_retrieval_tolerance_met": true,
+  "accepted_implementation": {
+    "runs": [
+      {
+        "seconds": 0.005449799995403737,
+        "sha256": "9f4a0b221b519c57a972d81c9fa044165e90f61ddc03967f12575e63600433a7"
+      },
+      {
+        "seconds": 0.004784099990502,
+        "sha256": "9f4a0b221b519c57a972d81c9fa044165e90f61ddc03967f12575e63600433a7"
+      },
+      {
+        "seconds": 0.004808700003195554,
+        "sha256": "9f4a0b221b519c57a972d81c9fa044165e90f61ddc03967f12575e63600433a7"
+      },
+      {
+        "seconds": 0.0034567000111564994,
+        "sha256": "9f4a0b221b519c57a972d81c9fa044165e90f61ddc03967f12575e63600433a7"
+      },
+      {
+        "seconds": 0.0033471000497229397,
+        "sha256": "9f4a0b221b519c57a972d81c9fa044165e90f61ddc03967f12575e63600433a7"
+      },
+      {
+        "seconds": 0.003370799997355789,
+        "sha256": "9f4a0b221b519c57a972d81c9fa044165e90f61ddc03967f12575e63600433a7"
+      },
+      {
+        "seconds": 0.003436499973759055,
+        "sha256": "9f4a0b221b519c57a972d81c9fa044165e90f61ddc03967f12575e63600433a7"
+      },
+      {
+        "seconds": 0.0034013999975286424,
+        "sha256": "9f4a0b221b519c57a972d81c9fa044165e90f61ddc03967f12575e63600433a7"
+      },
+      {
+        "seconds": 0.003362799994647503,
+        "sha256": "9f4a0b221b519c57a972d81c9fa044165e90f61ddc03967f12575e63600433a7"
+      },
+      {
+        "seconds": 0.0033076999825425446,
+        "sha256": "9f4a0b221b519c57a972d81c9fa044165e90f61ddc03967f12575e63600433a7"
+      },
+      {
+        "seconds": 0.003321399970445782,
+        "sha256": "9f4a0b221b519c57a972d81c9fa044165e90f61ddc03967f12575e63600433a7"
+      },
+      {
+        "seconds": 0.0034082999918609858,
+        "sha256": "9f4a0b221b519c57a972d81c9fa044165e90f61ddc03967f12575e63600433a7"
+      },
+      {
+        "seconds": 0.0033059000270441175,
+        "sha256": "9f4a0b221b519c57a972d81c9fa044165e90f61ddc03967f12575e63600433a7"
+      },
+      {
+        "seconds": 0.0033312999876216054,
+        "sha256": "9f4a0b221b519c57a972d81c9fa044165e90f61ddc03967f12575e63600433a7"
+      },
+      {
+        "seconds": 0.0032961000106297433,
+        "sha256": "9f4a0b221b519c57a972d81c9fa044165e90f61ddc03967f12575e63600433a7"
+      }
+    ],
+    "mean_chunking_seconds": 0.0036925733322277663,
+    "adapter_lines_excluding_blank_and_comments": 78,
+    "chunk_count": 20,
+    "mean_tokens": 63.75,
+    "max_tokens": 119,
+    "byte_identical_to_single_section_trial": true,
+    "legacy_section_ids_resolve": true,
+    "synchronization_checks": [
+      "initial",
+      "add",
+      "edit",
+      "remove",
+      "empty",
+      "citation after edit"
+    ]
+  },
+  "integrity_audit": {
+    "named_fixtures_passed": [
+      "formatting_and_horizontal_rule",
+      "indented_fence",
+      "shorter_fence",
+      "mixed_fence",
+      "unclosed_fence",
+      "tab_heading",
+      "repeat_headings",
+      "crlf",
+      "unicode_separator"
+    ],
+    "unadapted_citation_mismatches": [
+      "indented_fence",
+      "shorter_fence",
+      "mixed_fence",
+      "tab_heading",
+      "unicode_separator"
+    ],
+    "differential_cases_passed": 1500,
+    "markdown_header_preserved_indentation": false,
+    "experimental_preserved_indentation": true,
+    "experimental_emits_horizontal_rules": false
+  },
+  "decision": "Adopt ExperimentalMarkdownSyntaxTextSplitter with an offset-preserving adapter and one chunk per section."
+}

@@ -1,60 +1,114 @@
 # Knowledge Base AI Assistant
 
-A simple RAG-based IT helpdesk assistant that answers questions based on a knowledge base, runs locally and provides source citations.
+A code-first IT helpdesk assistant developed as a proof of concept for a hiring assignment. It answers questions about fictional company IT procedures and current public GitHub service status, provides sources for its answers, and declines to answer when verification fails.
 
-## Tech Stack
+**Start here:** [Architecture and design](docs/design.md) explains the proposed solution, the reasons behind its design, and how it could be extended for use in a bank. The prototype supports that proposal.
 
-- Python
-- ChromaDB
-- all-MiniLM-L6-v2 (embeddings)
-- Llama 3.2 3B via Ollama
+## Quick start
 
-## Design Decisions
+Requirements: Python 3.11 and [Ollama](https://docs.ollama.com/windows) running locally at `127.0.0.1:11434`.
 
-### Chunking
+From the project root in PowerShell:
 
-Since we don't have that many documents and they are already well structured, I didn't see a reason to use fixed-size chunking and risk cutting important information.
+```powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
+ollama pull qwen3:8b
+ollama pull llama3.2:3b
+python -m helpdesk.index
+python -m helpdesk.assistant
+```
 
-I considered three approaches: recursive splitting, document-structure-aware chunking and semantic chunking. Instead of choosing one, I let an AI agent analyze the documents and decide which approach makes the most sense.
+The repository includes the source documents and chunk manifest. The first index build downloads the MiniLM embedding files if needed and creates a local ChromaDB database. If PowerShell blocks activation, use `.\.venv\Scripts\python.exe` instead of `python`.
 
-### Embeddings and Vector Database
+Example questions (restart the assistant for each):
 
-I chose ChromaDB because it is simple to set up and supports persistent storage. I embed both the title and content of each chunk to give the embedding model more context.
+- What VPN gateway should I enter in Grove Connect?
+- What is the current status of GitHub Actions?
+- How do I contact IT, and is GitHub currently down?
+- What is the company's annual revenue? (Outside scope.)
 
-I separated indexing from retrieval so we don't have to generate document embeddings every time we ask a question.
+## Architecture
 
-### Retrieval
+```mermaid
+flowchart TD
+    MD[Markdown documents] --> CH[Section chunks]
+    CH --> DB[MiniLM embeddings in ChromaDB]
+    Q[Question] --> R[Qwen3 routing]
+    R -->|Internal or both| DB
+    R -->|External or both| GH[GitHub Status API]
+    R -->|Out of scope| STOP[Abstain]
+    DB --> E[Validated evidence]
+    GH --> E
+    E --> A[Qwen3 structured claims]
+    A --> C[Citation validation]
+    C --> J[Llama groundedness check]
+    J -->|All claims pass| OUT[Answer with sources]
+    C -->|Invalid citations| STOP
+    J -->|Unsupported claim or error| STOP
+```
 
-For now, I retrieve the top 3 most relevant chunks. Since the knowledge base is small, I don't think more complex retrieval methods are necessary at this stage.
+| Component | Implementation |
+| --- | --- |
+| Document ingestion | LangChain Markdown syntax splitter, with original source lines preserved |
+| Retrieval | MiniLM embeddings and persistent ChromaDB storage; top three matches |
+| Routing | Qwen3 8B identifies required sources; Python decides the route |
+| External data | HTTPX, fixed read-only GitHub Status endpoint |
+| Answer generation | Qwen3 8B returns claims with evidence IDs |
+| Verification | Python validates citations; Llama 3.2 3B checks each claim against its cited evidence |
 
-### LLM
+Both LLMs run locally through Ollama. Model defaults are defined in [`helpdesk/llm.py`](helpdesk/llm.py). `HELPDESK_MODEL` overrides the router and answer model (and the judge default); `HELPDESK_JUDGE_MODEL` overrides the judge explicitly.
 
-I chose Llama 3.2 3B because I was already familiar with Llama from my machine learning courses. It also allows the assistant to run locally without relying on external APIs.
+## Update the knowledge base
 
-### System Prompt
+Edit the Markdown files in `knowledge_base/`. Each section becomes a chunk, and its title and text must fit MiniLM's 256-token limit. Split oversized sections at meaningful headings.
 
-I adjusted the system prompt based on the answers I received during testing. The main goal was to prevent hallucinations, correct false assumptions and make sure the answers are supported by the knowledge base.
+Preview changes in a separate database:
 
-## How to Run
+```powershell
+python -m helpdesk.chunk
+$previewDb = Join-Path ([IO.Path]::GetTempPath()) ('helpdesk-preview-' + [guid]::NewGuid())
+python -m helpdesk.index --json-path data/knowledge_base_chunks.auto.json --db-path $previewDb
+python -m helpdesk.retrieve --db-path $previewDb
+```
 
-Install the dependencies:
+After reviewing, update the active index:
 
-    pip install chromadb ollama
+```powershell
+python -m helpdesk.chunk --output data/knowledge_base_chunks.json
+python -m helpdesk.index
+```
 
-Install Ollama and download the model:
+Indexing updates current records and deletes absent ones. An empty manifest clears the selected collection. Run only one indexer per collection at a time; if interrupted, rerun with the same manifest. Keep the original Markdown available for citation checks.
 
-    ollama pull llama3.2:3b
+## Tests and evaluation
 
-Index the knowledge base:
+```powershell
+python -m unittest -v
+python -m evaluations.evaluate_routing
+```
 
-    python index.py
+Use `python -m helpdesk.retrieve` to inspect retrieval results independently.
 
-Run the assistant:
+The regression tests cover ingestion, routing, external API failures, citations and abstention. The routing evaluator checks the current router on 24 original cases. The [evaluation guide](evaluations/README.md) contains the detailed comparisons, historical results and groundedness evaluation instructions.
 
-    python assistant.py
+## Security and limitations
 
-## Limitations
+Inference runs locally. The GitHub request sends no user questions, internal content or credentials; its endpoint is fixed, with redirects disabled, a five-second network timeout and a one-megabyte response limit.
 
-The model can still produce inconsistent or unnecessarily long answers. More systematic testing would be needed to evaluate its reliability.
+This is a single-user prototype with five fictional documents, not a production service. Retrieval, routing and the groundedness judge can make mistakes. Authentication, document-level permissions, production monitoring and larger-scale evaluation are proposed in the [design document](docs/design.md), not implemented.
 
-Overall, I wanted to keep the implementation simple and readable rather than introduce complexity that might not be necessary for this use case.
+## Repository layout
+
+```text
+helpdesk/          Application modules
+knowledge_base/    Source Markdown documents
+data/              Chunk manifest; ignored local database
+tests/             Regression tests
+evaluations/       Evaluation scripts, datasets and results
+  results/         Historical reports
+  runs/            Ignored local evaluation reports
+docs/              Architecture and design
+requirements.txt   Pinned Python dependencies
+```

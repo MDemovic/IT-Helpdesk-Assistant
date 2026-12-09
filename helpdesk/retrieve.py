@@ -6,14 +6,16 @@ import chromadb
 from chromadb.errors import NotFoundError
 from chromadb.utils.embedding_functions import DefaultEmbeddingFunction
 
-DEFAULT_DB_PATH = "chroma_db"
+from . import DATA_DIR
+
+DEFAULT_DB_PATH = str(DATA_DIR / "chroma_db")
 DEFAULT_COLLECTION = "helpdesk"
 
 
 def open_collection(db_path, collection_name):
     not_indexed = (
         f"Collection {collection_name!r} at {db_path!r} has not been indexed. "
-        "Run index.py first with the same --db-path and --collection."
+        "Run python -m helpdesk.index first with the same --db-path and --collection."
     )
     if not (Path(db_path) / "chroma.sqlite3").is_file():
         raise NotFoundError(not_indexed)
