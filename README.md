@@ -1,8 +1,8 @@
 # Knowledge Base AI Assistant
 
-A code-first IT helpdesk assistant developed as a proof of concept for a hiring assignment. It answers questions about fictional company IT procedures and current public GitHub service status, provides sources for its answers, and declines to answer when verification fails.
+A code-first IT helpdesk assistant developed as a proof of concept. It answers questions about fictional company IT procedures and current public GitHub service status, provides sources for its answers, and declines to answer when verification fails.
 
-**Start here:** [Architecture and design](docs/design.md) explains the proposed solution, the reasons behind its design, and how it could be extended for use in a bank. The prototype supports that proposal.
+**Start here:** [Architecture and design](docs/design.md) explains the proposed solution, the reasons behind its design.
 
 ## Quick start
 
@@ -26,7 +26,7 @@ Example questions (restart the assistant for each):
 
 - What VPN gateway should I enter in Grove Connect?
 - What is the current status of GitHub Actions?
-- How do I contact IT, and is GitHub currently down?
+- How do I contact IT?
 - What is the company's annual revenue? (Outside scope.)
 
 ## Architecture
@@ -93,11 +93,11 @@ Use `python -m helpdesk.retrieve` to inspect retrieval results independently.
 
 The regression tests cover ingestion, routing, external API failures, citations and abstention. The routing evaluator checks the current router on 24 original cases. The [evaluation guide](evaluations/README.md) contains the detailed comparisons, historical results and groundedness evaluation instructions.
 
-## Security and limitations
+## Limitations
 
 Inference runs locally. The GitHub request sends no user questions, internal content or credentials; its endpoint is fixed, with redirects disabled, a five-second network timeout and a one-megabyte response limit.
 
-This is a single-user prototype with five fictional documents, not a production service. Retrieval, routing and the groundedness judge can make mistakes. Authentication, document-level permissions, production monitoring and larger-scale evaluation are proposed in the [design document](docs/design.md), not implemented.
+Retrieval, routing and the groundedness judge can make mistakes.
 
 ## Repository layout
 
