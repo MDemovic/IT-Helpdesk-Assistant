@@ -39,7 +39,7 @@ Since the documents are already well-structured, I chose to use their existing h
 
 When documents change, the index is rebuilt from the current collection, including additions, edits and deletions. The assistant checks retrieved text and line ranges against the original documents before using them.
 
-For a real enterprise knowledge base, We would have to consider different document types, so probably its own preprocessing layer. We would assign a responsible owner to each source, and track versions, approval status, effective dates and access permissions. Updates should be validated before publication, with the ability to roll back to a previous index. 
+For a real enterprise knowledge base, we would have to consider different document types, so probably its own preprocessing layer. We would assign a responsible owner to each source, and track versions, approval status, effective dates and access permissions. Updates should be validated before publication, with the ability to roll back to a previous index. 
 
 Larger collections would also require further evaluation of both chunking strategies and retrieval methods.
 

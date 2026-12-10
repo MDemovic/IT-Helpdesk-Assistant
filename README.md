@@ -2,7 +2,7 @@
 
 A code-first IT helpdesk assistant developed as a proof of concept. It answers questions about fictional company IT procedures and current public GitHub service status, provides sources for its answers, and declines to answer when verification fails.
 
-**Start here:** [Architecture and design](docs/design.md) explains the proposed solution, the reasons behind its design.
+**Start here:** [Architecture and design](docs/design.md) explains the proposed solution and the reasons behind its design.
 
 ## Quick start
 
